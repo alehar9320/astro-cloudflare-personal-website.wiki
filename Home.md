@@ -1,1 +1,35 @@
-Welcome to the astro-cloudflare-personal-website wiki!
+# Documentation map
+
+Where truth lives for [alehar9320/astro-cloudflare-personal-website](https://github.com/alehar9320/astro-cloudflare-personal-website). This wiki is a map only. Do not put visitor copy or engineering SoT here.
+
+## Live site (visitors)
+
+Primary product: [https://me.alehar.workers.dev/](https://me.alehar.workers.dev/)
+
+- Home, Work, Biography, Contact, What's New
+- Hire path: [LinkedIn](https://www.linkedin.com/in/alehar/) only (no public email, no CV PDF)
+- Chat docked at the bottom: Alexander's digital twin (AI with his context; it can be wrong)
+
+Upcoming visitor pages land as scored issues on the repo roadmap, not as wiki essays.
+
+## Repo (engineering)
+
+| Doc | Role |
+| --- | --- |
+| [README.md](https://github.com/alehar9320/astro-cloudflare-personal-website/blob/main/README.md) | Human front door: what this is, how to run, how prod deploys |
+| [AGENTS.md](https://github.com/alehar9320/astro-cloudflare-personal-website/blob/main/AGENTS.md) | AI / agent source of truth |
+| [docs/](https://github.com/alehar9320/astro-cloudflare-personal-website/tree/main/docs) | ADRs, Zod, MCP, inspirations |
+| [SECURITY.md](https://github.com/alehar9320/astro-cloudflare-personal-website/blob/main/SECURITY.md) | Vulnerability reports via LinkedIn |
+| GitHub Releases | Canonical changelog (not `CHANGELOG.md`) |
+
+**Production:** Cloudflare Workers only ([ADR 0001](https://github.com/alehar9320/astro-cloudflare-personal-website/blob/main/docs/adr/0001-cloudflare-production-render-jules.md)). Render is the Jules test env, not failover.
+
+## Explicitly not here
+
+- **GitHub Pages** — off. No second public site next to Workers.
+- **Visitor essays** — live on the site, reviewed like any other product PR.
+- **Agent journals** (`.Jules/`, etc.) — private working notes, not documentation.
+
+## Build queue
+
+Product work is ordered on [issue #617](https://github.com/alehar9320/astro-cloudflare-personal-website/issues/617) and labeled `roadmap` issues. Do not invent a parallel queue in this wiki.
