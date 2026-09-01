@@ -2,6 +2,14 @@
 
 Where truth lives for [alehar9320/astro-cloudflare-personal-website](https://github.com/alehar9320/astro-cloudflare-personal-website). This wiki is a map only. Do not put visitor copy or engineering SoT here.
 
+## Exec summary
+
+- Wiki = map. Visitor writing lives on the live site. Engineering SoT lives in the repo (`README`, `AGENTS.md`, `docs/`).
+- GitHub Pages stays off. No second public site.
+- Write to this wiki with the [UX writing bar](UX-Writing): exec summary first, details collapsed.
+- Product work stays on [issue #617](https://github.com/alehar9320/astro-cloudflare-personal-website/issues/617). Do not invent a parallel queue here.
+
+
 ## How to write here
 
 | Page | Role |
