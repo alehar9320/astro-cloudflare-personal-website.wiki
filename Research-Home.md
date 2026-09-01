@@ -12,6 +12,8 @@ Sequencing questions of the form: *can a hiring manager or technical recruiter p
 
 Findings are written for **Matt's roadmap**. They are not tickets. Do not open GitHub issues, PRs, or comments from these pages. Stay off issue #800. Overlay `69ca717` is a standing engineering constraint; do not recommend undoing it here.
 
+Writing shape: [Wiki UX writing bar](UX-Writing) — exec summary first; collapse transcripts.
+
 ## How pages are maintained
 
 | Page | Cadence |

@@ -26,7 +26,8 @@ Live hire path confirmed 1 Sep 2026 on home, `/contact`, `/work`, `/work/ifs-des
 
 ---
 
-## Executive finding (SYNTHETIC)
+## Exec summary
+
 
 Retitle **worked**. `/contact` **did not replace a hire path**. In 90 seconds, all six evaluators could *place* Alexander as a Product Manager, Developer Experience at IFS — nobody had to translate “Strategic Product Leader.” **0/6 could start a hire conversation from the site:** there is still no email, no CV, no calendar, no form. `/contact` is a 200 that repeats the title and points at LinkedIn, with the same digital twin. **0/6 used chat as a hiring channel.** Modal seniority is still **Senior PM, platform/DevEx**; two people will say Staff-shaped; **0/6 screen Head or Principal.** Email + CV above the fold would still change the call for **3/6** (take or send a screen) and unblock packets for **2/6** more. LinkedIn-only Contact did not make hire-path unnecessary. It documented the current door.
 
@@ -46,6 +47,9 @@ Retitle **worked**. `/contact` **did not replace a hire path**. In 90 seconds, a
 The August recommendation was: ship hire-path **and** retitle in the same release. Half of that release shipped. Proof-on-home also shipped. Hire-path did not.
 
 ---
+
+<details>
+<summary>Counted answers (optional)</summary>
 
 ## Counted answers (SYNTHETIC)
 
@@ -124,6 +128,12 @@ This is the retitle working. August was 0 helps / 6 hurts / 2 mixed. Do not undo
 
 ---
 
+
+</details>
+
+<details>
+<summary>Themes with transcript evidence (optional)</summary>
+
 ## Themes (with transcript evidence)
 
 ### T1 — Retitle did the job the August pack asked for. Placement is no longer the incident.
@@ -161,6 +171,9 @@ Nobody argued to keep the twin as the CTA. Nobody argued that LinkedIn-only is e
 If the team ships nothing else, this sample predicts: InMails, almost no site-native screens, continued down-level to Senior PM, Staff only from the generous DevEx HM and the Nordic recruiter *if* a PDF appears.
 
 ---
+
+
+</details>
 
 ## Direct recommendation (SYNTHETIC)
 
@@ -212,6 +225,9 @@ That is the research call. It is **not** an instruction to open a GitHub issue, 
 **Unmoderated 90-second first-click test, n≈12 real hiring managers/recruiters who have hired Staff PM DevEx or Head of Platform in the last two years, on two prototypes only:** (A) current live copy (title + LinkedIn-only contact + twin) + a CV download above the fold; (B) the same plus email and the twin moved below. Primary metrics: job/seniority they type, whether they download the CV, whether they say yes to a 30-minute screen. Do not add a third prototype. Do not A/B the title; it already won. This pack already predicts A unblocks packets and still down-levels; B is the hypothesis that is worth paying humans to falsify *if* the Hire LinkedIn lock lifts.
 
 ---
+
+<details>
+<summary>Protocol + analysis plan (optional)</summary>
 
 ## Protocol
 
@@ -332,6 +348,12 @@ Read `participants.md` for who “spoke.” Read `transcripts.md` before `synthe
 
 ---
 
+
+</details>
+
+<details>
+<summary>Participant dossiers (optional)</summary>
+
 ## Participants
 
 
@@ -410,6 +432,12 @@ All six are invented. Names, companies, and hiring histories are plausible ficti
 These people will not agree. That is the point of the sample.
 
 ---
+
+
+</details>
+
+<details>
+<summary>Full transcripts (optional)</summary>
 
 ## Transcripts
 
@@ -617,3 +645,6 @@ Partial. I could *open* a file. I would still not book a hiring-manager screen u
 ## Moderator close (all sessions)
 
 No participant sent a chatbot message as a hiring action. No participant found an email, a CV, a calendar, or a form. Four of six opened `/contact` and found LinkedIn plus the same twin (P1, P4, P5, P6). One opened the design-system case (P3). One opened chat and closed it (P2); she did not need the case click because 2x / 30x / Zeroheight already sat on the homepage. All six were looking at the same live copy on 1 September 2026. Disagreement is about *level* and *whether hire-path is enough* — not about whether a hire path exists on the site. It does not. The hire path is LinkedIn. Retitle is no longer the fight.
+
+</details>
+

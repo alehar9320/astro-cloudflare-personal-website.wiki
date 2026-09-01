@@ -14,6 +14,9 @@ Follow-up (title has since shipped; hire-path has not): [1 Sep 2026 post-retitle
 
 ---
 
+<details>
+<summary>Protocol + stimulus detail (optional)</summary>
+
 ## Protocol summary
 
 Homepage only, 90 seconds, think-aloud. Six fixed questions. One optional click after Q4 (work URLs only). LinkedIn not opened. Chatbot optional. Q6 (email+CV counterfactual) last so it cannot contaminate Q1–Q5.
@@ -36,11 +39,19 @@ Homepage only, 90 seconds, think-aloud. Six fixed questions. One optional click 
 
 ---
 
+
+</details>
+
+## Exec summary
+
 ## Executive finding (SYNTHETIC)
 
 In 90 seconds, **none of the eight evaluators could start a hire conversation from the live site**: no email, no CV, no calendar, `/contact` 404s, and the only “Available” signal sat on a chatbot that **0/8 used as a hiring channel**. They did not map Alexander to Head of DevEx or Principal; the modal read was **Senior PM, platform/DevEx**, with two people willing to say Staff, one refusing to screen at all, and three who would not put him on their open Head/Principal req. **“Strategic Product Leader” hurt 6/8** versus “Product Manager, Developer Experience at IFS.” Hire-path was **necessary** (conversion structurally zero) and **not sufficient**: 3/8 would take or send a screen if email + CV were above the fold; 3/8 would only *reach* him; 2/8 would still say no until title and receipts match.
 
 ---
+
+<details>
+<summary>Counts and themes (optional)</summary>
 
 ## Counted answers (SYNTHETIC)
 
@@ -102,6 +113,9 @@ Hire-path lift: 0 calls → 3 calls (plus 3 unblocked packets that still fail th
 6. **Hire-path necessary and not sufficient.** Split is about *level*, not about *whether to add email*.
 
 ---
+
+
+</details>
 
 ## Recommendation as of 14 Aug (do not pretend this is still the live site)
 

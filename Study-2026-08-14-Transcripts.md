@@ -1,5 +1,12 @@
 # Transcripts — 14 Aug 2026 hiring-manager 90s (SYNTHETIC)
 
+## Exec summary
+
+**SYNTHETIC** transcripts for [14 Aug hiring-manager 90s](Study-2026-08-14-Hiring-Manager-90s). Open only for quote-level evidence.
+
+<details>
+<summary>Full transcripts (optional)</summary>
+
 Parent study: [Study-2026-08-14-Hiring-Manager-90s](Study-2026-08-14-Hiring-Manager-90s). These are authored interviews, not recordings.
 
 # Transcripts — SYNTHETIC moderated interviews (n=8)
@@ -309,3 +316,5 @@ Yes, if the CV title matches LinkedIn. I would still position him as Senior PM, 
 ## Moderator close (all sessions)
 
 No participant sent a chatbot message as a hiring action. No participant found an email, a CV, a calendar, or a working `/contact`. All eight were looking at the same live copy. Disagreement is about *level* and *whether hire-path is enough* — not about whether a hire path exists. It does not.
+
+</details>
