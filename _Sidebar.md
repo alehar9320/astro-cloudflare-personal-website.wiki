@@ -4,6 +4,16 @@
 - [Repo](https://github.com/alehar9320/astro-cloudflare-personal-website)
 - [Build queue (#617)](https://github.com/alehar9320/astro-cloudflare-personal-website/issues/617)
 
+**Visitor journey**
+
+- [Service Design Blueprint](Service-Design-Blueprint)
+
+**Taste & practice**
+
+- [Taste Radar](Taste-Radar)
+- [Taste Log](Taste-Log)
+- [Live Taste Audit](Live-Taste-Audit)
+
 **Research**
 
 - [Research home](Research-Home)
