@@ -1,5 +1,7 @@
 **[Documentation map](Home)**
 
+- [Wiki UX writing bar](UX-Writing)
+
 - [Live site](https://me.alehar.workers.dev/)
 - [Repo](https://github.com/alehar9320/astro-cloudflare-personal-website)
 - [Build queue (#617)](https://github.com/alehar9320/astro-cloudflare-personal-website/issues/617)

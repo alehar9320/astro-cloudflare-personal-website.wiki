@@ -2,6 +2,12 @@
 
 Where truth lives for [alehar9320/astro-cloudflare-personal-website](https://github.com/alehar9320/astro-cloudflare-personal-website). This wiki is a map only. Do not put visitor copy or engineering SoT here.
 
+## How to write here
+
+| Page | Role |
+| --- | --- |
+| [Wiki UX writing bar](UX-Writing) | **Eden:** exec summary first, details collapsed; human + agent friendly. Use on every page. |
+
 ## Visitor journey (Josephine)
 
 | Page | Role |
