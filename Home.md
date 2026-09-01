@@ -13,6 +13,7 @@ Where truth lives for [alehar9320/astro-cloudflare-personal-website](https://git
 Primary product: [https://me.alehar.workers.dev/](https://me.alehar.workers.dev/)
 
 - Home, Work, Biography, Contact, What's New
+- Title (as of 1 Sep 2026): Product Manager, Developer Experience at IFS
 - Hire path: [LinkedIn](https://www.linkedin.com/in/alehar/) only (no public email, no CV PDF)
 - Chat docked at the bottom: Alexander's digital twin (AI with his context; it can be wrong)
 
@@ -57,3 +58,14 @@ Discovery input when present. Not the journey SoT (that is the Service Design Bl
 ## Build queue
 
 Product work is ordered on [issue #617](https://github.com/alehar9320/astro-cloudflare-personal-website/issues/617) and labeled `roadmap` issues. Do not invent a parallel queue in this wiki.
+
+## Research
+
+Directional, **SYNTHETIC** hire-path studies. Not visitor copy. Not the build queue. Not a place to file repo issues.
+
+- [Research home](Research-Home) — what this corpus is, how it is maintained, last updated
+- [Recommendations](Research-Recommendations) — living, dated, sourced to studies (for Matt's roadmap)
+- [Open questions](Research-Open-Questions)
+- Studies: [14 Aug 2026 hiring-manager 90s](Study-2026-08-14-Hiring-Manager-90s) · [1 Sep 2026 post-retitle 90s](Study-2026-09-01-Post-Retitle-90s)
+
+**Current recommendation (1 Sep 2026 CEST):** Keep the shipped title. Live hire path is LinkedIn-only (no public email, no CV PDF). Email+CV would still change conversion; that finding lives here for Matt's roadmap — do not file it as a repo issue. Do not undo overlay 69ca717.

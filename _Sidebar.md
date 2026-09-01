@@ -1,0 +1,13 @@
+**[Documentation map](Home)**
+
+- [Live site](https://me.alehar.workers.dev/)
+- [Repo](https://github.com/alehar9320/astro-cloudflare-personal-website)
+- [Build queue (#617)](https://github.com/alehar9320/astro-cloudflare-personal-website/issues/617)
+
+**Research**
+
+- [Research home](Research-Home)
+- [Recommendations](Research-Recommendations)
+- [Open questions](Research-Open-Questions)
+- [14 Aug 2026 — hiring-manager 90s](Study-2026-08-14-Hiring-Manager-90s)
+- [1 Sep 2026 — post-retitle 90s](Study-2026-09-01-Post-Retitle-90s)

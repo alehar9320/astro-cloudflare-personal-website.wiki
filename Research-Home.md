@@ -1,0 +1,51 @@
+# Research home
+
+**Status:** SYNTHETIC and directional. Not truth. Not visitor copy. Not engineering source of truth. Not the product roadmap ([issue #617](https://github.com/alehar9320/astro-cloudflare-personal-website/issues/617)).
+
+**Last updated:** 1 September 2026, CEST.
+
+This corpus is a set of constructed hire-path studies against the live personal site [https://me.alehar.workers.dev/](https://me.alehar.workers.dev/). Interviews were authored, not recorded. Counts are a scoring device for sequencing, not statistics.
+
+## What this is for
+
+Sequencing questions of the form: *can a hiring manager or technical recruiter place this person, trust the claims, and start a hire conversation in 90 seconds — and if not, what is the blocker.*
+
+Findings are written for **Matt's roadmap**. They are not tickets. Do not open GitHub issues, PRs, or comments from these pages. Stay off issue #800. Overlay `69ca717` is a standing engineering constraint; do not recommend undoing it here.
+
+## How pages are maintained
+
+| Page | Cadence |
+| --- | --- |
+| This index | Update the date and the one-line recommendation when a study lands |
+| [Recommendations](Research-Recommendations) | Living. New dated rows; do not silently rewrite history. Mark shipped vs still open |
+| [Open questions](Research-Open-Questions) | Living. Close questions only when a study actually answered them |
+| `Study-YYYY-MM-DD-*.md` | Immutable once published, except factual corrections. Label **SYNTHETIC** in the first screen |
+| Local backup packs | `/workspace/research/YYYY-MM-DD-*/` (protocol, participants, transcripts, synthesis) |
+
+Ground live-site claims on a fetch of the visitor host, plus the engineering commit when known. Current live ground: commit `b34ed05b` (1 Sep 2026; freeze line includes “Overlay 69ca717. Hire LinkedIn.”).
+
+## Studies
+
+| Date | Page | Stimulus | Decision asked |
+| --- | --- | --- | --- |
+| 14 Aug 2026 | [Hiring-manager 90s](Study-2026-08-14-Hiring-Manager-90s) | Homepage titled “Strategic Product Leader”; no `/contact` | Ship hire-path now, or fix proof/positioning first? |
+| 1 Sep 2026 | [Post-retitle 90s](Study-2026-09-01-Post-Retitle-90s) | Homepage titled “Product Manager, Developer Experience at IFS”; `/contact` exists, LinkedIn-only | Is hire-path still next, or did retitle + `/contact` change the sequence? |
+
+## Current recommendation (one line)
+
+**Keep the shipped title. Live hire path is LinkedIn-only. Email+CV would still change conversion (3/6 callable in the Sep 1 SYNTHETIC pack); that is a wiki finding for Matt, not a repo issue. Do not undo overlay 69ca717. Do not restore “Strategic Product Leader.”**
+
+## Live hire path (fact, 1 Sep 2026)
+
+Confirmed on home, `/contact`, `/work`, `/work/ifs-design-system`, `/biography`, `/whats-new`:
+
+- No `mailto:`
+- No CV / résumé / PDF
+- CTA is LinkedIn (“Get in touch”, “Get in touch on LinkedIn”, “LinkedIn · replies from me”)
+- Chat twin still docked (“Live” · “Alexander's digital twin” · “I can get things wrong.”)
+
+## Explicitly not this corpus
+
+- Visitor essays, biography copy, or case rewrite drafts
+- Engineering ADRs, flags, or Jules journals
+- A second roadmap next to issue #617
