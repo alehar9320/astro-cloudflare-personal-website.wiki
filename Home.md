@@ -60,6 +60,7 @@ Weekly PostHog snapshot of the live host. Production only. Not a roadmap.
 | [AGENTS.md](https://github.com/alehar9320/astro-cloudflare-personal-website/blob/main/AGENTS.md) | AI / agent source of truth |
 | [docs/](https://github.com/alehar9320/astro-cloudflare-personal-website/tree/main/docs) | ADRs, Zod, MCP, inspirations |
 | [SECURITY.md](https://github.com/alehar9320/astro-cloudflare-personal-website/blob/main/SECURITY.md) | Vulnerability reports via LinkedIn |
+| [Tech Radar](Tech-Radar) | ThoughtWorks-style Adopt / Trial / Assess / Hold for the live stack. Free-only + OSS personal-use. Sweep 2026-09-01 CEST. Distinct from [Taste Radar](Taste-Radar). |
 | GitHub Releases | Canonical changelog (not `CHANGELOG.md`) |
 
 **Production:** Cloudflare Workers only ([ADR 0001](https://github.com/alehar9320/astro-cloudflare-personal-website/blob/main/docs/adr/0001-cloudflare-production-render-jules.md)). Render is the Jules test env, not failover.
