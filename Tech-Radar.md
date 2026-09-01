@@ -5,7 +5,7 @@
 
 ## Exec summary
 
-**Free-only OSS personal-use stack.** Adopt = what live `origin/main` actually runs. No paid seats, no mandatory credit card. Workers + Static Assets only (not Pages). Hire LinkedIn. Overlay `69ca717`. Stay off **#800**. Do not Adopt GitHub / PostHog / Sentry MCP.
+**2026-09-01 CEST · free-only · no ring flips** (first engineering radar). Adopt = what live `origin/main` (`b34ed05b`) actually runs. No paid seats, no mandatory credit card. Workers + Static Assets only (not Pages). Hire LinkedIn. Overlay `69ca717`. Stay off **#800**. Do not Adopt GitHub / PostHog / Sentry MCP.
 
 | Ring | This sweep (compact) |
 | --- | --- |
