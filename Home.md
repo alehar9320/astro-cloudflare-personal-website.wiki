@@ -1,6 +1,6 @@
 # Documentation map
 
-Where truth lives for [alehar9320/astro-cloudflare-personal-website](https://github.com/alehar9320/astro-cloudflare-personal-website). This wiki is a map only. Do not put visitor copy or engineering SoT here.
+Where truth lives for [alehar9320/astro-cloudflare-personal-website](https://github.com/alehar9320/astro-cloudflare-personal-website).
 
 ## Live site (visitors)
 
@@ -11,6 +11,18 @@ Primary product: [https://me.alehar.workers.dev/](https://me.alehar.workers.dev/
 - Chat docked at the bottom: Alexander's digital twin (AI with his context; it can be wrong)
 
 Upcoming visitor pages land as scored issues on the repo roadmap, not as wiki essays.
+
+## Taste & practice (Sage)
+
+Horizon-scan, tech radar, and live taste debt for this site. **Sage** owns these pages and keeps them current (weekday morning scan). Advisory only — not the eng queue.
+
+| Page | Role |
+| --- | --- |
+| [Taste Radar](Taste-Radar) | Current Adopt / Trial / Assess / Hold + this week's max-3 |
+| [Taste Log](Taste-Log) | Dated quiet / material scan notes |
+| [Live Taste Audit](Live-Taste-Audit) | Baseline visual audit (2026-08-28) |
+
+Radar recommendations do **not** jump Dan's queue (Nick lock). Dual-CLOSED then Dan ONE unless Nick reorders.
 
 ## Repo (engineering)
 
@@ -29,6 +41,7 @@ Upcoming visitor pages land as scored issues on the repo roadmap, not as wiki es
 - **GitHub Pages** — off. No second public site next to Workers.
 - **Visitor essays** — live on the site, reviewed like any other product PR.
 - **Agent journals** (`.Jules/`, etc.) — private working notes, not documentation.
+- **Parallel eng queue** — product work stays on [issue #617](https://github.com/alehar9320/astro-cloudflare-personal-website/issues/617) and `roadmap` issues.
 
 ## Build queue
 
