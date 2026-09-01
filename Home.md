@@ -2,6 +2,12 @@
 
 Where truth lives for [alehar9320/astro-cloudflare-personal-website](https://github.com/alehar9320/astro-cloudflare-personal-website).
 
+## Visitor journey (Josephine)
+
+| Page | Role |
+| --- | --- |
+| [Service Design Blueprint](Service-Design-Blueprint) | **Visitor journey SoT:** current (as-is) journey + end-state (to-be) blueprint. Owned by Josephine. Weekly sweep keeps it current. |
+
 ## Live site (visitors)
 
 Primary product: [https://me.alehar.workers.dev/](https://me.alehar.workers.dev/)
@@ -24,6 +30,10 @@ Horizon-scan, tech radar, and live taste debt for this site. **Sage** owns these
 
 Radar recommendations do **not** jump Dan's queue (Nick lock). Dual-CLOSED then Dan ONE unless Nick reorders.
 
+## Research (Sara)
+
+Discovery input when present. Not the journey SoT (that is the Service Design Blueprint).
+
 ## Repo (engineering)
 
 | Doc | Role |
@@ -41,6 +51,7 @@ Radar recommendations do **not** jump Dan's queue (Nick lock). Dual-CLOSED then 
 - **GitHub Pages** — off. No second public site next to Workers.
 - **Visitor essays** — live on the site, reviewed like any other product PR.
 - **Agent journals** (`.Jules/`, etc.) — private working notes, not documentation.
+- **Engineering SoT** — stays in the repo (`AGENTS.md`, ADRs, code).
 - **Parallel eng queue** — product work stays on [issue #617](https://github.com/alehar9320/astro-cloudflare-personal-website/issues/617) and `roadmap` issues.
 
 ## Build queue
