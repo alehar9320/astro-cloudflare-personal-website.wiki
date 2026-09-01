@@ -42,6 +42,16 @@ Directional, **SYNTHETIC** hire-path studies. Discovery input when present. Not 
 
 **Current recommendation (1 Sep 2026 CEST):** Keep the shipped title. Live hire path is LinkedIn-only (no public email, no CV PDF). Email+CV would still change conversion; that finding lives here for Matt's roadmap — do not file it as a repo issue. Do not undo overlay 69ca717.
 
+## Analytics (Vicky)
+
+Weekly PostHog snapshot of the live host. Production only. Not a roadmap.
+
+| Page | Role |
+| --- | --- |
+| [Analyst](Analyst) | This week's numbers + one insight. Owned by Vicky. Monday 09:00 CEST. |
+
+**Current (1 Sep 2026 CEST):** 753 prod pageviews / 7d. Get in touch and LinkedIn both click. Named hire events are not firing.
+
 ## Repo (engineering)
 
 | Doc | Role |

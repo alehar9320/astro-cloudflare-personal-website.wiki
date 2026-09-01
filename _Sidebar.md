@@ -14,6 +14,11 @@
 - [Taste Log](Taste-Log)
 - [Live Taste Audit](Live-Taste-Audit)
 
+
+**Analytics**
+
+- [Analyst](Analyst)
+
 **Research**
 
 - [Research home](Research-Home)
