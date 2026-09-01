@@ -1,43 +1,44 @@
 # Service Design Blueprint
 
-**Owner:** Josephine (service design)  
+Visitor journey SoT for the personal site: **current (as-is)** and **end-state (to-be)**. Owned by Josephine.
+
 **Live:** https://me.alehar.workers.dev/  
-**Repo:** [alehar9320/astro-cloudflare-personal-website](https://github.com/alehar9320/astro-cloudflare-personal-website)  
 **Last verified:** 2026-09-01 (Europe/Stockholm)
 
-This page is the team source of truth for the **visitor journey**: what happens today, and the end-state we are building toward. It is not visitor copy. Pixel craft stays in UX specs under `/workspace/ux-specs/`; scored work stays on GitHub issues.
+## Exec summary
 
----
+**Visitor job:** A hiring manager lands, knows who Alexander is, trusts one strong proof, can talk to the twin, and reaches LinkedIn without brand risk.
 
-## Purpose
+**Top as-is → to-be gaps**
 
-A hiring manager (or peer) should land, understand who Alexander is, trust the proof, talk to the twin if they want, and get to LinkedIn without friction or brand risk.
+| # | As-is | To-be |
+| --- | --- | --- |
+| 1 | Open chat is a tall overlay that blurs/covers H1 + Get in touch | Conversation stage; composer bottom; no scrim over first breath |
+| 2 | Work card in thread exists; LinkedIn still mostly chips / page CTA | In-thread suggestion cards + structured LinkedIn confirm (one primary) |
+| 3 | IFS Design System case: award/metrics as text only | Outbound proof link (e.g. Zeroheight) on the case |
+| 4 | Work / hire second actions still product-sensitive (bounce, continue) | Clear second actions; CTAs never covered by dock |
+| 5 | Contact twin quieter (good) — keep it | Contact stays hire-first; twin stays demoted |
 
-Primary audience: **site visitors**. Alexander is secondary.
+Product order stays on labeled `roadmap` issues / [#617](https://github.com/alehar9320/astro-cloudflare-personal-website/issues/617). This page is not a queue.
 
----
-
-## Hard locks (do not reopen here)
+## Hard locks
 
 | Lock | Rule |
 | --- | --- |
-| Hire path | LinkedIn only: https://www.linkedin.com/in/alehar/ |
-| No public email | Never invent or ship a hire mailbox |
-| No CV PDF | No placeholder or public CV download |
-| Title | Product Manager, Developer Experience at IFS (no inflation) |
-| Twin honesty | AI with his context; it can get things wrong |
-| Chat geometry | Bottom of the screen; stage is page **or** conversation; use horizontal space; no tall sheet eating the first breath |
-| First view | Identity + hire visible before chat takes the stage |
-| Overlay frost | Menu overlay craft baseline stays (`69ca717` era); do not casually revert |
-| Queue | Product order lives on labeled `roadmap` issues / [#617](https://github.com/alehar9320/astro-cloudflare-personal-website/issues/617), not in this wiki |
+| Hire | LinkedIn only: https://www.linkedin.com/in/alehar/ |
+| No email / no CV | Never invent a hire mailbox or CV PDF |
+| Title | Product Manager, Developer Experience at IFS |
+| Twin | Honest AI with his context; can be wrong |
+| Chat | Bottom of screen; stage is page **or** conversation; no tall sheet eating first breath |
+| First view | Identity + hire before chat takes the stage |
+| Overlay | Frost baseline stays (`69ca717` era); do not casually revert |
 
----
-
-## Current journey (as-is)
+<details>
+<summary>Current journey (as-is) — full steps</summary>
 
 Verified against live https://me.alehar.workers.dev/ (desktop ~1280 and phone ~375).
 
-### 1. Cold land on Home
+### Cold land on Home
 
 1. Visitor opens `/`.
 2. **First breath:** H1 “Product Manager, Developer Experience at IFS”, short hireable line, **Get in touch** → LinkedIn, quiet line “LinkedIn · replies from me”.
@@ -45,34 +46,31 @@ Verified against live https://me.alehar.workers.dev/ (desktop ~1280 and phone ~3
 4. Proof block for **IFS Design System** sits in or near the first scroll (“From the first version to IFS Cloud”, up-to metrics, Read the case).
 5. Nav offers Work, Biography, What’s New, Contact (+ external LinkedIn / IFS Blog / GitHub).
 
-**Phone:** same story — identity + hire first; chat docked; not 100dvh talking until they open.
+**Phone:** identity + hire first; chat docked; not 100dvh talking until they open.
 
-### 2. Explore proof
+### Explore proof
 
-1. Visitor follows **Read the case** → `/work/ifs-design-system/` (or via `/work/`).
-2. `/work/` features one case card (IFS Design System) and quieter “Earlier work” entries (copilots, analytics, thesis).
+1. **Read the case** → `/work/ifs-design-system/` (or via `/work/`).
+2. `/work/` features one case card (IFS Design System) and quieter “Earlier work” (copilots, analytics, thesis).
 3. Case page is a PM narrative (problem / approach / outcome + metrics) with LinkedIn hire.
-4. **Gap on live:** award/metrics are text; no outbound Zeroheight (or other) proof link on the case itself.
+4. **Gap:** no outbound Zeroheight (or other) proof link on the case itself.
 
-### 3. Talk to the twin
+### Talk to the twin
 
 1. Visitor focuses the docked input or opens chat.
-2. A **sheet/panel** expands upward; page behind blurs. Welcome: “Alexander’s digital twin” + honest AI line. Starter chips (design system / PM craft / Industrial AI).
-3. User bubbles (right, accent), assistant bubbles (left), brief thinking, then reply.
-4. **In-chat card** can appear (e.g. IFS Design System title + one line + Open → case URL). Follow-up chips include LinkedIn.
-5. **Gap on live:** open chat still behaves as a tall overlay that can blur/cover H1 and Get in touch, instead of a clean conversation stage. Rate-limit copy (“N of 20 questions left”) is visible to visitors.
+2. A **sheet/panel** expands upward; page behind blurs. Welcome + honest AI line + starter chips.
+3. User bubbles (right), assistant bubbles (left), brief thinking, then reply.
+4. **In-chat card** can appear (e.g. IFS Design System + Open). Follow-up chips include LinkedIn.
+5. **Gap:** open chat still a tall overlay that can blur/cover H1 and Get in touch. Rate-limit copy is visitor-visible.
 
-### 4. Hire / Contact
+### Hire / Contact
 
-1. Hire CTAs everywhere resolve to LinkedIn (trailing-slash inconsistency in header icon is trivial).
-2. `/contact` is quiet hire LinkedIn (twin demoted on Contact after quieter-twin work). No email. No CV.
+1. Hire CTAs resolve to LinkedIn.
+2. `/contact` is quiet hire LinkedIn (twin demoted). No email. No CV.
 
-### 5. Orient / meta
+### Orient / meta
 
-1. `/this-site/` explains the twin and points at What’s New.
-2. What’s New / roadmap / OKR pages exist for transparency; they are not the hire path.
-
-### As-is journey map (hiring manager)
+`/this-site/`, What’s New, roadmap / OKR are available; they are not the hire path.
 
 ```mermaid
 flowchart LR
@@ -87,32 +85,40 @@ flowchart LR
   Talk --> Hire
 ```
 
----
+</details>
 
-## End-state journey (to-be blueprint)
+<details>
+<summary>End-state journey (to-be) — full blueprint</summary>
 
-The north star the team is building toward. Craft detail lives in UX specs (`chat-journey.md`, `chat-layout.md`, `blended-conversational-stage.md`, `first-view-quality.md`, contact/work takeability specs). This section is the **service** outcome, not pixel dump.
+Craft detail lives in UX specs (`chat-journey.md`, `chat-layout.md`, `blended-conversational-stage.md`, `first-view-quality.md`, contact/work takeability). This is the **service** outcome.
 
 ### Visitor outcomes
 
-1. **Recognize** — In one breath: who he is, that he is hireable, how to reach him (LinkedIn).
-2. **Trust** — Proof is one strong case (IFS Design System) with honest metrics and a real outbound proof link where the award/system lives.
-3. **Converse** — Talking to the twin feels like **one surface** (chat + UI): cards and confirms live in the conversation stage with the composer; not a floating sheet over a blurred hire path.
-4. **Act** — When ready, a structured **Continue on LinkedIn** step appears in the thread (one primary), while the page hire path remains LinkedIn-only. Never email or CV.
-5. **Orient without noise** — Meta pages (this site, what’s new) stay available but never compete with hire or proof.
+1. **Recognize** — Who he is, that he is hireable, how to reach him (LinkedIn) in one breath.
+2. **Trust** — One strong case (IFS Design System) with honest metrics and a real outbound proof link.
+3. **Converse** — Twin feels like **one surface** (chat + UI); cards/confirms in the conversation stage with the composer.
+4. **Act** — Structured **Continue on LinkedIn** in the thread (one primary); page hire stays LinkedIn-only.
+5. **Orient without noise** — Meta pages available; never compete with hire or proof.
 
-### End-state stages
+### Stages
 
-| Stage | Frontstage (visitor) | What “good” feels like |
+| Stage | Frontstage | Good feels like |
 | --- | --- | --- |
-| Land | Identity + LinkedIn + docked twin invitation | Hire never covered; chat does not steal first paint |
+| Land | Identity + LinkedIn + docked twin | Hire never covered; chat does not steal first paint |
 | Orient proof | One featured case + honest earlier work | Clear next: read case or ask twin |
 | Converse | Bottom-anchored conversation stage | Page **or** talk is the stage; no tall overlay scrim over H1 |
-| Guide | In-thread suggestion cards (case / proof) | Open proof without dumping them out of the talk |
-| Commit | In-thread LinkedIn confirm (one primary) | Same LinkedIn URL; no cloned Get in touch primary in the panel |
+| Guide | In-thread suggestion cards | Open proof without dumping them out of the talk |
+| Commit | In-thread LinkedIn confirm (one primary) | Same LinkedIn URL; no cloned Get in touch in the panel |
 | Recover | 404 / empty states | Still LinkedIn + way home; visitor voice |
 
-### To-be journey map
+### Principles
+
+- One hire channel (LinkedIn).
+- One face (twin portrait in chat).
+- One stage at a time (content or conversation).
+- Conversation carries objects (cases / next steps as in-thread UI).
+- Visitor voice; no gap-apology; no title inflation.
+- Proof is takeable (outbound when we claim an external award/system).
 
 ```mermaid
 flowchart LR
@@ -128,59 +134,32 @@ flowchart LR
   First --> LinkedIn
 ```
 
-### End-state principles
+</details>
 
-- **One hire channel.** LinkedIn only, everywhere.
-- **One face.** Twin portrait in chat; no competing hero headshot.
-- **One stage at a time.** Content stage or conversation stage — not a half-sheet blurring both.
-- **Conversation carries objects.** Cases and next steps appear as in-thread UI, then may deep-link.
-- **Visitor voice.** No gap-apology, no agent journals, no title inflation.
-- **Proof is takeable.** Metrics are not orphan text; outbound proof exists when we claim an external award/system.
-
----
-
-## Gaps: current → end state
-
-Track these until closed; weekly sweep refreshes this list from live + open `roadmap` issues.
-
-| Gap | As-is | To-be | Notes |
-| --- | --- | --- | --- |
-| Open-chat geometry | Tall overlay sheet blurs/covers H1 + hire | Conversation stage; composer bottom; no scrim over first breath | Aligns with chat-layout / one-sheet direction |
-| Blended stage | Work card in thread exists; LinkedIn still mostly chips/page CTA | Suggestion cards + structured LinkedIn confirm in-thread | [#741](https://github.com/alehar9320/astro-cloudflare-personal-website/issues/741) family / craft bar |
-| Case proof link | Zeroheight (etc.) not outbound on case | Real proof link on IFS DS case | Trust / takeability |
-| Work / hire takeability | Hire present; bounce and continue paths still product-sensitive | Clear second actions without covering CTAs | O1 bounce / work hire specs |
-| Contact twin | Quieter twin shipped; keep hire quiet | Contact stays hire-first, twin demoted | Do not re-loud the twin on Contact |
-
-Do not invent a parallel product queue here. Gaps above should map to labeled GitHub issues.
-
----
-
-## Touchpoints (service blueprint slice)
+<details>
+<summary>Touchpoints + related sources</summary>
 
 | Layer | Land | Proof | Talk | Hire |
 | --- | --- | --- | --- | --- |
 | Visitor actions | Open `/`, scan H1 | Open case / Work | Send chip or message | Click LinkedIn |
-| Frontstage | Hero, docked composer | Case narrative, Work index | Twin sheet/stage, bubbles, cards | Get in touch / confirm card |
-| Backstage | Astro/Workers site, analytics | Case content, honest metrics | Twin model + rate limits | LinkedIn profile |
-| Support | Brand locks, AGENTS.md | Remy identity / proof honesty | Johan craft, Josephine journey | Nick brand gate |
-
----
-
-## Related sources
+| Frontstage | Hero, docked composer | Case narrative, Work index | Twin stage, bubbles, cards | Get in touch / confirm card |
+| Backstage | Astro/Workers, analytics | Case content, honest metrics | Twin model + rate limits | LinkedIn profile |
+| Support | Brand locks | Remy identity / proof honesty | Johan craft, Josephine journey | Nick brand gate |
 
 | Source | Role |
 | --- | --- |
-| This page | Journey as-is + to-be SoT for the team |
-| [Wiki Home](Home) | Documentation map |
-| Sara’s research wiki pages (when present) | Discovery input, not journey SoT |
-| UX specs (`chat-journey`, `chat-layout`, `blended-conversational-stage`, …) | Interaction craft bars |
-| GitHub `roadmap` / `now` / `next` issues | What ships next |
+| This page | Journey as-is + to-be SoT |
+| [UX Writing](UX-Writing) | Wiki writing bar |
+| [Research home](Research-Home) | Discovery input (Sara), not journey SoT |
+| UX specs on the box | Interaction craft bars |
+| GitHub `roadmap` / `now` / `next` | What ships next |
 | Live site | Only proof of as-is |
 
----
+</details>
 
 ## Maintenance
 
-- **Josephine** owns this page.
-- **Weekly** (Monday morning): walk live, diff locks and open journey-relevant specs, update as-is / gaps / last-verified. Stay quiet to Alexander if nothing material changed; still commit wiki updates when the blueprint drifts.
-- **Weekdays:** review open scored specs for journey fit; leave concise GitHub comments as `alehar9320-bot` when a change or alert is needed. Do not spam. Do not use the personal `alehar9320` GitHub account on this repo.
+- **Owner:** Josephine  
+- **Weekly (Mon):** refresh **Exec summary** and gap table first from a live walk + unblocked specs; then patch collapsed detail if it drifted. Stay quiet to Alexander if nothing material changed.  
+- **Weekdays:** review open specs for journey fit; `CHANGE:` / `ALERT:` comments as `alehar9320-bot` when needed.  
+- Writing shape: follow [UX Writing](UX-Writing).
