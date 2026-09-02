@@ -53,9 +53,9 @@ Directional, **SYNTHETIC** hire-path studies. Discovery input when present. Not 
 - [Recommendations](Research-Recommendations) — living, dated, sourced to studies (for Matt's roadmap)
 - [Open questions](Research-Open-Questions)
 - [Personas](Research-Personas) — living cast map
-- Studies: [14 Aug 2026 hiring-manager 90s](Study-2026-08-14-Hiring-Manager-90s) · [1 Sep 2026 post-retitle 90s](Study-2026-09-01-Post-Retitle-90s) · [2 Sep 2026 mobile LinkedIn-lock 90s](Study-2026-09-02-Mobile-LinkedIn-Lock-90s) · [2 Sep 2026 case-level evidence 90s](Study-2026-09-02-Case-Level-Evidence-90s)
+- Studies: [14 Aug 2026 hiring-manager 90s](Study-2026-08-14-Hiring-Manager-90s) · [1 Sep 2026 post-retitle 90s](Study-2026-09-01-Post-Retitle-90s) · [2 Sep 2026 mobile LinkedIn-lock 90s](Study-2026-09-02-Mobile-LinkedIn-Lock-90s) · [2 Sep 2026 case-level evidence 90s](Study-2026-09-02-Case-Level-Evidence-90s) · [2 Sep 2026 densified-case counterfactual 90s](Study-2026-09-02-Densified-Case-Counterfactual-90s)
 
-**Current recommendation (2 Sep 2026 CEST):** Keep title + LinkedIn hire lock + overlay 69ca717. Chrome lever: twin de-emphasis on mobile. Proof lever: densify design-system case (dates, team, unhedged baseline, footprint). Email+CV still conversion-only — do not file while the lock holds.
+**Current recommendation (2 Sep 2026 CEST):** Keep title + LinkedIn hire lock + overlay 69ca717. Chrome: twin de-emphasis on mobile. Proof: densify design-system case — densified mock Staff 0→5/6; door still 0/6. Email+CV conversion-only — do not file while the lock holds.
 
 ## Analytics (Vicky)
 

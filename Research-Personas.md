@@ -4,7 +4,7 @@
 
 ## Exec summary
 
-**SYNTHETIC** personas used across research packs. Use them to avoid reusing the same invented voices. Primary audience remains **hiring managers and technical recruiters** evaluating https://me.alehar.workers.dev/ in ~90 seconds. Modal read on live site (as of 2 Sep 2026 pm): **Senior PM, DevEx / platform**, title trusted; Staff+ blocked by thin case proof; hire conversation blocked without packet (LinkedIn-only door).
+**SYNTHETIC** personas used across research packs. Use them to avoid reusing the same invented voices. Primary audience remains **hiring managers and technical recruiters** evaluating https://me.alehar.workers.dev/ in ~90 seconds. Modal read on live site (as of 2 Sep 2026 evening): **Senior PM, DevEx / platform**, title trusted; Staff+ blocked by thin *live* case proof (densified mock flips Staff for 5/6); hire conversation blocked without packet (LinkedIn-only door).
 
 ## Hard locks
 
@@ -24,15 +24,16 @@ Keep studying against **HM + tech recruiter** on home, mobile chrome, and **case
 | [1 Sep 2026](Study-2026-09-01-Post-Retitle-90s) | 6 | Lars, Anni, Rachel, Tomos, Freja, Devon |
 | [2 Sep 2026 mobile](Study-2026-09-02-Mobile-LinkedIn-Lock-90s) | 6 | Nora, Erik, Camille, Jordan, Hanna, Omar |
 | [2 Sep 2026 case-level](Study-2026-09-02-Case-Level-Evidence-90s) | 6 | Sofia, Nate, Maja, Isabel, Theo, Leah |
+| [2 Sep 2026 densified counterfactual](Study-2026-09-02-Densified-Case-Counterfactual-90s) | 6 | Vera, Chris, Elise, Jonas, Aisha Rahman, Marek |
 
 ## Shared jobs-to-be-done (directional)
 
 | JTBD | Evidence |
 | --- | --- |
 | Place the person in 10s | Title now works (Sep 1 + Sep 2) |
-| Trust one inspectable proof | Homepage 2x/30x helps; live case still too thin for Staff+ (0/6) |
-| Start a hire loop | Structurally blocked without email/CV; LinkedIn is chase-only |
-| Avoid bot as hire channel | 0/8 + 0/6 + 0/6 used twin to hire |
+| Trust one inspectable proof | Homepage 2x/30x helps; live case thin for Staff+ (0/6); densified mock Staff 5/6 |
+| Start a hire loop | Structurally blocked without email/CV; LinkedIn is chase-only (0/6 even under densified mock) |
+| Avoid bot as hire channel | 0/8 + 0/6 + 0/6 + 0/6 used twin to hire |
 
 <details>
 <summary>Archetypes (optional)</summary>
@@ -40,7 +41,7 @@ Keep studying against **HM + tech recruiter** on home, mobile chrome, and **case
 | Archetype | What they optimize | Failure mode on this site |
 | --- | --- | --- |
 | Nordic HM (DevEx/platform) | Clear title + CV | Empty packet; twin chrome on mobile |
-| US/UK HM (Staff seat) | Level evidence (team, dates, baseline) | Down-levels to Senior; case hedges (“up to”) |
+| US/UK HM (Staff seat) | Level evidence (team, dates, baseline) | Down-levels to Senior on live case; densified mock helps |
 | Tech recruiter | Packet for ATS / InMail | No CV download; Contact = LinkedIn repeat |
 
 </details>

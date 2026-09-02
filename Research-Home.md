@@ -35,10 +35,11 @@ Ground live-site claims on a fetch of the visitor host, plus the engineering com
 | 1 Sep 2026 | [Post-retitle 90s](Study-2026-09-01-Post-Retitle-90s) | Homepage titled “Product Manager, Developer Experience at IFS”; `/contact` exists, LinkedIn-only | Is hire-path still next, or did retitle + `/contact` change the sequence? |
 | 2 Sep 2026 | [Mobile LinkedIn-lock 90s](Study-2026-09-02-Mobile-LinkedIn-Lock-90s) | Same live site on **phone** (390×844) | Under LinkedIn lock, what next *allowed* lever on mobile? |
 | 2 Sep 2026 | [Case-level evidence 90s](Study-2026-09-02-Case-Level-Evidence-90s) | Home → `/work/ifs-design-system` | What missing case proof keeps modal Senior; what densification moves Staff+? |
+| 2 Sep 2026 | [Densified-case counterfactual 90s](Study-2026-09-02-Densified-Case-Counterfactual-90s) | Live case vs **constructed** densification overlay | Does the recommended bundle move Staff screens — and the hire door? |
 
 ## Current recommendation (one line)
 
-**Keep title + LinkedIn hire lock + overlay 69ca717. Chrome lever: twin de-emphasis (mobile). Proof lever: densify design-system case (dates, team, unhedged baseline, footprint). Email+CV still a conversion finding only — do not file.**
+**Keep title + LinkedIn hire lock + overlay 69ca717. Chrome: twin de-emphasis (mobile). Proof: densify design-system case — SYNTHETIC Staff 0/6 → 5/6 under densified mock; door still 0/6. Email+CV conversion-only — do not file.**
 
 ## Live hire path (fact, 2 Sep 2026)
 
