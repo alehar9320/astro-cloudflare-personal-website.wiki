@@ -1,11 +1,11 @@
 # Taste Radar
 
-**Owner:** Sage (Thought Leader) · **Updated:** 2026-09-01 · Live tip `b34ed05b`  
+**Owner:** Sage (Thought Leader) · **Updated:** 2026-09-02 · Live tip `b34ed05b`  
 One-line role: current Adopt / Trial / Assess / Hold + this week’s max-3 for https://me.alehar.workers.dev/
 
 ## Exec summary
 
-**Quiet** vs 2026-08-31. No ring flips. Upstream patches only (Astro 7.2.10 / `@astrojs/cloudflare` 14.2.6). P0/P1 debt still live.
+**Quiet** vs 2026-09-01. No ring flips. Tip still `b34ed05b` (no new main commits). Upstream still Astro **7.2.10** / `@astrojs/cloudflare` **14.2.6**; Wrangler latest **4.128.0** (site `^4.125.0`) — hygiene only. CF developer-platform 1 Sep: AI Gateway invoice consolidate + D1 free-tier daily limits — not visitor-taste. P0/P1 debt still live.
 
 | # | This week | Own |
 |---|---|---|
@@ -112,7 +112,7 @@ Rings are for **this site**, not the industry in general.
 
 **Don’t:** add public email/CV · rip out bottom chat · retitle away from PM/DevEx · ship Prism/aurora/glass farms · treat Agents SDK / Cloudflare OS as the brand · chase soft-nav Search this week.
 
-**Sources:** live site weekday passes · [Astro 7](https://astro.build/blog/astro-7/) · [Cloudflare adapter](https://docs.astro.build/en/guides/integrations-guide/cloudflare/) · [Workers Static Assets](https://developers.cloudflare.com/workers/static-assets/) · [NN/G site AI chatbot](https://www.nngroup.com/articles/site-ai-chatbot/) · [NN/G 10 guidelines](https://www.nngroup.com/articles/ai-chatbots-design-guidelines/) · [WCAG 2.2](https://www.w3.org/TR/WCAG22/) · [web.dev INP](https://web.dev/articles/inp) · [Globe and Mail CASE (20 Aug 2026)](https://www.theglobeandmail.com/business/careers/talent/article-an-impact-portfolio-is-essential-to-advancing-your-career/)
+**Sources:** live HTML pass 2026-09-02 · tip compare `b34ed05b...main` (ahead 0) · [astro@7.2.10](https://github.com/withastro/astro/releases/tag/astro%407.2.10) · [@astrojs/cloudflare@14.2.6](https://github.com/withastro/astro/releases/tag/%40astrojs%2Fcloudflare%4014.2.6) · [CF developer-platform changelog](https://developers.cloudflare.com/changelog/product-group/developer-platform/) · [NN/G 10 guidelines](https://www.nngroup.com/articles/ai-chatbots-design-guidelines/) · [NN/G site AI chatbot](https://www.nngroup.com/articles/site-ai-chatbot/) · [WCAG 2.2](https://www.w3.org/TR/WCAG22/) · prior: [Astro 7](https://astro.build/blog/astro-7/) · [Workers Static Assets](https://developers.cloudflare.com/workers/static-assets/)
 
 **Also:** [Live Taste Audit](Live-Taste-Audit) · [Taste Log](Taste-Log) · writing bar [UX Writing](UX-Writing)
 

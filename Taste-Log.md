@@ -4,9 +4,13 @@
 
 ## Exec summary
 
-Latest: **2026-09-01 quiet** — no ring flips; this week’s three unchanged; tip `b34ed05b` polish only. Still red: dock @900px, stock case art, identical chips, sitewide aurora, public DoD/WoW chrome.
+Latest: **2026-09-02 quiet** — no ring flips; tip still `b34ed05b`; this week’s three unchanged. Still red: dock @900px, stock case art, identical chips, sitewide aurora, public DoD/WoW chrome.
 
 ## Entries
+
+### 2026-09-02 — quiet
+
+No ring flips. Tip still `b34ed05b` (no new main since 1 Sep). Upstream unchanged (Astro 7.2.10 / adapter 14.2.6). CF 1 Sep notes are billing/D1 free-tier, not taste. No Alexander brief.
 
 ### 2026-09-01 — quiet
 
