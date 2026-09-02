@@ -52,9 +52,10 @@ Directional, **SYNTHETIC** hire-path studies. Discovery input when present. Not 
 - [Research home](Research-Home) — what this corpus is, how it is maintained, last updated
 - [Recommendations](Research-Recommendations) — living, dated, sourced to studies (for Matt's roadmap)
 - [Open questions](Research-Open-Questions)
-- Studies: [14 Aug 2026 hiring-manager 90s](Study-2026-08-14-Hiring-Manager-90s) · [1 Sep 2026 post-retitle 90s](Study-2026-09-01-Post-Retitle-90s)
+- [Personas](Research-Personas) — living cast map
+- Studies: [14 Aug 2026 hiring-manager 90s](Study-2026-08-14-Hiring-Manager-90s) · [1 Sep 2026 post-retitle 90s](Study-2026-09-01-Post-Retitle-90s) · [2 Sep 2026 mobile LinkedIn-lock 90s](Study-2026-09-02-Mobile-LinkedIn-Lock-90s)
 
-**Current recommendation (1 Sep 2026 CEST):** Keep the shipped title. Live hire path is LinkedIn-only (no public email, no CV PDF). Email+CV would still change conversion; that finding lives here for Matt's roadmap — do not file it as a repo issue. Do not undo overlay 69ca717.
+**Current recommendation (2 Sep 2026 CEST):** Keep title + LinkedIn hire lock + overlay 69ca717. Next *allowed* lever for Matt: de-emphasize the digital twin on mobile (wiki finding, not a ticket). Email+CV still changes conversion in counterfactuals — do not file while the lock holds.
 
 ## Analytics (Vicky)
 

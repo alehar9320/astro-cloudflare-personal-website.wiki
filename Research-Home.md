@@ -2,7 +2,7 @@
 
 **Status:** SYNTHETIC and directional. Not truth. Not visitor copy. Not engineering source of truth. Not the product roadmap ([issue #617](https://github.com/alehar9320/astro-cloudflare-personal-website/issues/617)).
 
-**Last updated:** 1 September 2026, CEST.
+**Last updated:** 2 September 2026, CEST.
 
 This corpus is a set of constructed hire-path studies against the live personal site [https://me.alehar.workers.dev/](https://me.alehar.workers.dev/). Interviews were authored, not recorded. Counts are a scoring device for sequencing, not statistics.
 
@@ -21,10 +21,11 @@ Writing shape: [Wiki UX writing bar](UX-Writing) — exec summary first; collaps
 | This index | Update the date and the one-line recommendation when a study lands |
 | [Recommendations](Research-Recommendations) | Living. New dated rows; do not silently rewrite history. Mark shipped vs still open |
 | [Open questions](Research-Open-Questions) | Living. Close questions only when a study actually answered them |
+| [Personas](Research-Personas) | Living cast map; refresh when a study adds voices |
 | `Study-YYYY-MM-DD-*.md` | Immutable once published, except factual corrections. Label **SYNTHETIC** in the first screen |
 | Local backup packs | `/workspace/research/YYYY-MM-DD-*/` (protocol, participants, transcripts, synthesis) |
 
-Ground live-site claims on a fetch of the visitor host, plus the engineering commit when known. Current live ground: commit `b34ed05b` (1 Sep 2026; freeze line includes “Overlay 69ca717. Hire LinkedIn.”).
+Ground live-site claims on a fetch of the visitor host, plus the engineering commit when known. Current live ground: commit `b34ed05b` (1 Sep 2026 tip still live 2 Sep; freeze line includes “Overlay 69ca717. Hire LinkedIn.”).
 
 ## Studies
 
@@ -32,12 +33,13 @@ Ground live-site claims on a fetch of the visitor host, plus the engineering com
 | --- | --- | --- | --- |
 | 14 Aug 2026 | [Hiring-manager 90s](Study-2026-08-14-Hiring-Manager-90s) | Homepage titled “Strategic Product Leader”; no `/contact` | Ship hire-path now, or fix proof/positioning first? |
 | 1 Sep 2026 | [Post-retitle 90s](Study-2026-09-01-Post-Retitle-90s) | Homepage titled “Product Manager, Developer Experience at IFS”; `/contact` exists, LinkedIn-only | Is hire-path still next, or did retitle + `/contact` change the sequence? |
+| 2 Sep 2026 | [Mobile LinkedIn-lock 90s](Study-2026-09-02-Mobile-LinkedIn-Lock-90s) | Same live site on **phone** (390×844) | Under LinkedIn lock, what next *allowed* lever on mobile? |
 
 ## Current recommendation (one line)
 
-**Keep the shipped title. Live hire path is LinkedIn-only. Email+CV would still change conversion (3/6 callable in the Sep 1 SYNTHETIC pack); that is a wiki finding for Matt, not a repo issue. Do not undo overlay 69ca717. Do not restore “Strategic Product Leader.”**
+**Keep title + LinkedIn hire lock + overlay 69ca717. Next allowed conversion lever (wiki → Matt): de-emphasize the digital twin on mobile. Email+CV still changes conversion in counterfactuals — report only, do not file.**
 
-## Live hire path (fact, 1 Sep 2026)
+## Live hire path (fact, 2 Sep 2026)
 
 Confirmed on home, `/contact`, `/work`, `/work/ifs-design-system`, `/biography`, `/whats-new`:
 
