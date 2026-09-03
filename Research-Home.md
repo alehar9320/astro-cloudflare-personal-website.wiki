@@ -2,7 +2,7 @@
 
 **Status:** SYNTHETIC and directional. Not truth. Not visitor copy. Not engineering source of truth. Not the product roadmap ([issue #617](https://github.com/alehar9320/astro-cloudflare-personal-website/issues/617)).
 
-**Last updated:** 2 September 2026, CEST.
+**Last updated:** 3 September 2026, CEST.
 
 This corpus is a set of constructed hire-path studies against the live personal site [https://me.alehar.workers.dev/](https://me.alehar.workers.dev/). Interviews were authored, not recorded. Counts are a scoring device for sequencing, not statistics.
 
@@ -25,7 +25,7 @@ Writing shape: [Wiki UX writing bar](UX-Writing) — exec summary first; collaps
 | `Study-YYYY-MM-DD-*.md` | Immutable once published, except factual corrections. Label **SYNTHETIC** in the first screen |
 | Local backup packs | `/workspace/research/YYYY-MM-DD-*/` (protocol, participants, transcripts, synthesis) |
 
-Ground live-site claims on a fetch of the visitor host, plus the engineering commit when known. Current live ground: commit `b34ed05b` (1 Sep 2026 tip still live 2 Sep; freeze line includes “Overlay 69ca717. Hire LinkedIn.”).
+Ground live-site claims on a fetch of the visitor host, plus the engineering commit when known. Current live ground: tip `0d75a3c` (3 Sep prod; hire path + twin chrome unchanged since `b34ed05b` / `d7f5ef6` packs). Freeze line: Overlay 69ca717. Hire LinkedIn.
 
 ## Studies
 
@@ -36,14 +36,15 @@ Ground live-site claims on a fetch of the visitor host, plus the engineering com
 | 2 Sep 2026 | [Mobile LinkedIn-lock 90s](Study-2026-09-02-Mobile-LinkedIn-Lock-90s) | Same live site on **phone** (390×844) | Under LinkedIn lock, what next *allowed* lever on mobile? |
 | 2 Sep 2026 | [Case-level evidence 90s](Study-2026-09-02-Case-Level-Evidence-90s) | Home → `/work/ifs-design-system` | What missing case proof keeps modal Senior; what densification moves Staff+? |
 | 2 Sep 2026 | [Densified-case counterfactual 90s](Study-2026-09-02-Densified-Case-Counterfactual-90s) | Live case vs **constructed** densification overlay | Does the recommended bundle move Staff screens — and the hire door? |
+| 2 Sep 2026 | [Twin-quieting counterfactual 90s](Study-2026-09-02-Twin-Quieting-Counterfactual-90s) | Live mobile twin vs **constructed** quiet-twin chrome | Does quieting the twin move attention / door under LinkedIn lock? |
 
 ## Current recommendation (one line)
 
-**Keep title + LinkedIn hire lock + overlay 69ca717. Chrome: twin de-emphasis (mobile). Proof: densify design-system case — SYNTHETIC Staff 0/6 → 5/6 under densified mock; door still 0/6. Email+CV conversion-only — do not file.**
+**Keep title + LinkedIn hire lock + overlay 69ca717. Chrome: twin de-emphasis validated (attention 6/6→1/6). Proof: densify design-system case (Staff 0→5/6 under densified mock). Door still LinkedIn-blocked. Email+CV conversion-only — do not file.**
 
-## Live hire path (fact, 2 Sep 2026)
+## Live hire path (fact, 3 Sep 2026)
 
-Confirmed on home, `/contact`, `/work`, `/work/ifs-design-system`, `/biography`, `/whats-new`:
+Confirmed on home, `/contact`, `/work`, `/work/ifs-design-system`, `/biography` (tip `0d75a3c`):
 
 - No `mailto:`
 - No CV / résumé / PDF

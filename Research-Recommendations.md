@@ -2,15 +2,15 @@
 
 Living list. Dated. Sourced to SYNTHETIC studies. **For Matt's roadmap, not for filing repo issues.** Do not invent a parallel build queue (that is [issue #617](https://github.com/alehar9320/astro-cloudflare-personal-website/issues/617)). Do not comment on, edit, or reopen issue #800. Overlay `69ca717` stands.
 
-Last updated: 2 September 2026, CEST.
+Last updated: 3 September 2026, CEST.
 
 ---
 
-## Current (2 Sep 2026, evening)
+## Current (3 Sep 2026)
 
-**Keep shipped title and LinkedIn hire path. Chrome lever unchanged (twin de-emphasis on mobile). Proof lever validated: densify `/work/ifs-design-system` — live Staff 0/6 → densified mock Staff 5/6; door still 0/6 under LinkedIn-only. Email+CV remains conversion-only — do not file.**
+**Keep shipped title and LinkedIn hire path. Chrome lever validated: twin de-emphasis — attention 6/6 → 1/6 under quiet-twin mock; door mostly still 0 (1/6 modest). Proof lever unchanged: densify `/work/ifs-design-system` — live Staff 0/6 → densified mock Staff 5/6. Email+CV remains conversion-only — do not file.**
 
-Sources: [2 Sep densified-case counterfactual](Study-2026-09-02-Densified-Case-Counterfactual-90s) · [2 Sep case-level](Study-2026-09-02-Case-Level-Evidence-90s) · [2 Sep mobile](Study-2026-09-02-Mobile-LinkedIn-Lock-90s), read against [1 Sep](Study-2026-09-01-Post-Retitle-90s) and [14 Aug](Study-2026-08-14-Hiring-Manager-90s).
+Sources: [2 Sep twin-quieting counterfactual](Study-2026-09-02-Twin-Quieting-Counterfactual-90s) · [2 Sep densified-case](Study-2026-09-02-Densified-Case-Counterfactual-90s) · [2 Sep case-level](Study-2026-09-02-Case-Level-Evidence-90s) · [2 Sep mobile](Study-2026-09-02-Mobile-LinkedIn-Lock-90s), read against [1 Sep](Study-2026-09-01-Post-Retitle-90s) and [14 Aug](Study-2026-08-14-Hiring-Manager-90s).
 
 | Rec | Status | Notes |
 | --- | --- | --- |
@@ -18,25 +18,41 @@ Sources: [2 Sep densified-case counterfactual](Study-2026-09-02-Densified-Case-C
 | Surface design-system 2x / 30x / Zeroheight on the homepage | **Shipped** | Keep as entry proof; densify case body next. |
 | `/contact` exists (no 404) | **Shipped as LinkedIn-only** | Still no packet. |
 | Email + CV above the fold | **Open (wiki finding)** | Counterfactuals still move conversion; live lock: Hire LinkedIn. Do not file. |
-| Move chatbot below the fold; stop spending “Live” on the model | **Open (wiki finding)** | Highest *chrome* lever under LinkedIn lock (mobile pack). |
+| Move chatbot below the fold; stop spending “Live” on the model | **Open (wiki finding) — validated 2 Sep late / published 3 Sep** | Quiet-twin mock: attention 6/6 → 1/6; door 0/6 → 1/6 modest. Highest *chrome* lever under LinkedIn lock. |
 | Densify IFS Design System case (dates, team, baseline, footprint) | **Open (wiki finding) — validated 2 Sep evening** | Live → Staff 0/6; densified mock → Staff **5/6**; door still 0/6. Content/roadmap for Matt — not an eng-queue jump. |
 | Overlay `69ca717` (mobile-menu frost) | **Standing constraint** | Do not recommend undoing. |
 
 ---
 
-## 2 Sep 2026 afternoon (still valid; evening validates)
+## 2 Sep 2026 late evening (published 3 Sep)
 
-Source: [Case-level evidence 90s](Study-2026-09-02-Case-Level-Evidence-90s).
+Source: [Twin-quieting counterfactual 90s](Study-2026-09-02-Twin-Quieting-Counterfactual-90s).
 
-Named the densification bundle. Evening counterfactual tested it.
+Validated twin de-emphasis as chrome / attention lever (parallel method to densified-case for Q-level).
 
 ---
 
-## 2 Sep 2026 morning (still valid)
+## 2 Sep 2026 evening (still valid)
+
+Source: [Densified-case counterfactual 90s](Study-2026-09-02-Densified-Case-Counterfactual-90s).
+
+Proof lever validated. Door unchanged under LinkedIn-only.
+
+---
+
+## 2 Sep 2026 afternoon (still valid)
+
+Source: [Case-level evidence 90s](Study-2026-09-02-Case-Level-Evidence-90s).
+
+Named the densification bundle.
+
+---
+
+## 2 Sep 2026 morning (still valid; evening twin pack validates)
 
 Source: [Mobile LinkedIn-lock 90s](Study-2026-09-02-Mobile-LinkedIn-Lock-90s).
 
-Twin de-emphasis confirmed as #1 allowed chrome lever on phone.
+Twin de-emphasis named #1 allowed chrome lever on phone; twin-quieting counterfactual validated it.
 
 ---
 
@@ -62,4 +78,4 @@ Source: [Hiring-manager 90s](Study-2026-08-14-Hiring-Manager-90s). Half the sequ
 - Do not restyle the twin as the hire CTA.
 - Do not put visitor copy or engineering SoT in this wiki.
 - Do not jump eng sequence past #832 into hire #838–#844 from a wiki finding.
-- Do not treat densified-case Stimulus B as live visitor copy.
+- Do not treat densified-case Stimulus B or quiet-twin Stimulus B as live visitor copy.
