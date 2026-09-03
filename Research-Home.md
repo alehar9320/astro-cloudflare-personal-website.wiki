@@ -37,10 +37,11 @@ Ground live-site claims on a fetch of the visitor host, plus the engineering com
 | 2 Sep 2026 | [Case-level evidence 90s](Study-2026-09-02-Case-Level-Evidence-90s) | Home → `/work/ifs-design-system` | What missing case proof keeps modal Senior; what densification moves Staff+? |
 | 2 Sep 2026 | [Densified-case counterfactual 90s](Study-2026-09-02-Densified-Case-Counterfactual-90s) | Live case vs **constructed** densification overlay | Does the recommended bundle move Staff screens — and the hire door? |
 | 2 Sep 2026 | [Twin-quieting counterfactual 90s](Study-2026-09-02-Twin-Quieting-Counterfactual-90s) | Live mobile twin vs **constructed** quiet-twin chrome | Does quieting the twin move attention / door under LinkedIn lock? |
+| 3 Sep 2026 | [Biography secondary-path 90s](Study-2026-09-03-Biography-Secondary-Path-90s) | Live home → `/biography` → case glance | Does live bio close Q-level enough that case densification can wait? |
 
 ## Current recommendation (one line)
 
-**Keep title + LinkedIn hire lock + overlay 69ca717. Chrome: twin de-emphasis validated (attention 6/6→1/6). Proof: densify design-system case (Staff 0→5/6 under densified mock). Door still LinkedIn-blocked. Email+CV conversion-only — do not file.**
+**Keep title + LinkedIn hire lock + overlay 69ca717. Chrome: twin de-emphasis. Proof: densify design-system case — live bio path does not substitute (Staff still 0/6 after home→bio→case). Door LinkedIn-blocked. Email+CV conversion-only — do not file.**not** substitute — Staff still 0/6 after home→bio→case). Door LinkedIn-blocked. Email+CV conversion-only — do not file.**
 
 ## Live hire path (fact, 3 Sep 2026)
 

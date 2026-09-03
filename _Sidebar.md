@@ -37,3 +37,4 @@
 - [2 Sep 2026 — case-level evidence 90s](Study-2026-09-02-Case-Level-Evidence-90s)
 - [2 Sep 2026 — densified-case counterfactual 90s](Study-2026-09-02-Densified-Case-Counterfactual-90s)
 - [2 Sep 2026 — twin-quieting counterfactual 90s](Study-2026-09-02-Twin-Quieting-Counterfactual-90s)
+- [3 Sep 2026 — biography secondary-path 90s](Study-2026-09-03-Biography-Secondary-Path-90s)
