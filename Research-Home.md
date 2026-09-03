@@ -2,7 +2,7 @@
 
 **Status:** SYNTHETIC and directional. Not truth. Not visitor copy. Not engineering source of truth. Not the product roadmap ([issue #617](https://github.com/alehar9320/astro-cloudflare-personal-website/issues/617)).
 
-**Last updated:** 3 September 2026, CEST.
+**Last updated:** 3 September 2026 evening, CEST.
 
 This corpus is a set of constructed hire-path studies against the live personal site [https://me.alehar.workers.dev/](https://me.alehar.workers.dev/). Interviews were authored, not recorded. Counts are a scoring device for sequencing, not statistics.
 
@@ -25,7 +25,7 @@ Writing shape: [Wiki UX writing bar](UX-Writing) — exec summary first; collaps
 | `Study-YYYY-MM-DD-*.md` | Immutable once published, except factual corrections. Label **SYNTHETIC** in the first screen |
 | Local backup packs | `/workspace/research/YYYY-MM-DD-*/` (protocol, participants, transcripts, synthesis) |
 
-Ground live-site claims on a fetch of the visitor host, plus the engineering commit when known. Current live ground: tip `0d75a3c` (3 Sep prod; hire path + twin chrome unchanged since `b34ed05b` / `d7f5ef6` packs). Freeze line: Overlay 69ca717. Hire LinkedIn.
+Ground live-site claims on a fetch of the visitor host, plus the engineering commit when known. Current live ground: tip `ed231dd` (3 Sep evening; hire path + work/case content unchanged since `0d75a3c` / `b34ed05b` packs). Freeze line: Overlay 69ca717. Hire LinkedIn.
 
 ## Studies
 
@@ -38,14 +38,15 @@ Ground live-site claims on a fetch of the visitor host, plus the engineering com
 | 2 Sep 2026 | [Densified-case counterfactual 90s](Study-2026-09-02-Densified-Case-Counterfactual-90s) | Live case vs **constructed** densification overlay | Does the recommended bundle move Staff screens — and the hire door? |
 | 2 Sep 2026 | [Twin-quieting counterfactual 90s](Study-2026-09-02-Twin-Quieting-Counterfactual-90s) | Live mobile twin vs **constructed** quiet-twin chrome | Does quieting the twin move attention / door under LinkedIn lock? |
 | 3 Sep 2026 | [Biography secondary-path 90s](Study-2026-09-03-Biography-Secondary-Path-90s) | Live home → `/biography` → case glance | Does live bio close Q-level enough that case densification can wait? |
+| 3 Sep 2026 | [Work-index / earlier-work 90s](Study-2026-09-03-Work-Index-Earlier-Work-90s) | Live home → `/work/` → copilots/analytics → DS case | Does work-index breadth substitute for DS case densification? |
 
 ## Current recommendation (one line)
 
-**Keep title + LinkedIn hire lock + overlay 69ca717. Chrome: twin de-emphasis. Proof: densify design-system case — live bio path does not substitute (Staff still 0/6 after home→bio→case). Door LinkedIn-blocked. Email+CV conversion-only — do not file.**not** substitute — Staff still 0/6 after home→bio→case). Door LinkedIn-blocked. Email+CV conversion-only — do not file.**
+**Keep title + LinkedIn hire lock + overlay 69ca717. Chrome: twin de-emphasis. Proof: densify design-system case — live bio and work-index/earlier-work do not substitute (Staff still 0/6; thin stubs tax AI trust 5/6). Door LinkedIn-blocked. Email+CV conversion-only — do not file.**
 
-## Live hire path (fact, 3 Sep 2026)
+## Live hire path (fact, 3 Sep 2026 evening)
 
-Confirmed on home, `/contact`, `/work`, `/work/ifs-design-system`, `/biography` (tip `0d75a3c`):
+Confirmed on home, `/contact`, `/work`, `/work/ifs-design-system`, `/work/ai-coding-copilots`, `/biography` (tip `ed231dd`):
 
 - No `mailto:`
 - No CV / résumé / PDF

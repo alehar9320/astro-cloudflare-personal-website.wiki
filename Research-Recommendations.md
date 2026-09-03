@@ -2,15 +2,15 @@
 
 Living list. Dated. Sourced to SYNTHETIC studies. **For Matt's roadmap, not for filing repo issues.** Do not invent a parallel build queue (that is [issue #617](https://github.com/alehar9320/astro-cloudflare-personal-website/issues/617)). Do not comment on, edit, or reopen issue #800. Overlay `69ca717` stands.
 
-Last updated: 3 September 2026 midday, CEST.
+Last updated: 3 September 2026 evening, CEST.
 
 ---
 
-## Current (3 Sep 2026 midday)
+## Current (3 Sep 2026 evening)
 
-**Keep shipped title and LinkedIn hire path. Chrome: twin de-emphasis (validated). Proof: densify `/work/ifs-design-system` — still required; live `/biography` does not substitute (Staff 0/6 after home→bio→case). Densified mock remains Staff 5/6. Email+CV conversion-only — do not file.**
+**Keep shipped title and LinkedIn hire path. Chrome: twin de-emphasis (validated). Proof: densify `/work/ifs-design-system` — still required; live `/biography` and live `/work/` + earlier-work stubs do not substitute (Staff 0/6 both paths; thin stubs tax AI trust 5/6). Densified mock remains Staff 5/6. Email+CV conversion-only — do not file.**
 
-Sources: [3 Sep biography secondary-path](Study-2026-09-03-Biography-Secondary-Path-90s) · [2 Sep twin-quieting](Study-2026-09-02-Twin-Quieting-Counterfactual-90s) · [2 Sep densified-case](Study-2026-09-02-Densified-Case-Counterfactual-90s) · [2 Sep case-level](Study-2026-09-02-Case-Level-Evidence-90s) · [2 Sep mobile](Study-2026-09-02-Mobile-LinkedIn-Lock-90s), read against [1 Sep](Study-2026-09-01-Post-Retitle-90s) and [14 Aug](Study-2026-08-14-Hiring-Manager-90s).
+Sources: [3 Sep work-index / earlier-work](Study-2026-09-03-Work-Index-Earlier-Work-90s) · [3 Sep biography secondary-path](Study-2026-09-03-Biography-Secondary-Path-90s) · [2 Sep twin-quieting](Study-2026-09-02-Twin-Quieting-Counterfactual-90s) · [2 Sep densified-case](Study-2026-09-02-Densified-Case-Counterfactual-90s) · [2 Sep case-level](Study-2026-09-02-Case-Level-Evidence-90s) · [2 Sep mobile](Study-2026-09-02-Mobile-LinkedIn-Lock-90s), read against [1 Sep](Study-2026-09-01-Post-Retitle-90s) and [14 Aug](Study-2026-08-14-Hiring-Manager-90s).
 
 | Rec | Status | Notes |
 | --- | --- | --- |
@@ -19,8 +19,16 @@ Sources: [3 Sep biography secondary-path](Study-2026-09-03-Biography-Secondary-P
 | `/contact` exists (no 404) | **Shipped as LinkedIn-only** | Still no packet. |
 | Email + CV above the fold | **Open (wiki finding)** | Counterfactuals still move conversion; live lock: Hire LinkedIn. Do not file. |
 | Move chatbot below the fold; stop spending “Live” on the model | **Open (wiki finding) — validated 2 Sep late / published 3 Sep** | Quiet-twin mock: attention 6/6 → 1/6; door 0/6 → 1/6 modest. Highest *chrome* lever under LinkedIn lock. |
-| Densify IFS Design System case (dates, team, baseline, footprint) | **Open (wiki finding) — validated 2 Sep; bio path does not substitute (3 Sep)** | Live → Staff 0/6; densified mock → Staff **5/6**; live bio path still Staff **0/6**. Content/roadmap for Matt — not an eng-queue jump. |
+| Densify IFS Design System case (dates, team, baseline, footprint) | **Open (wiki finding) — validated 2 Sep; bio path (midday) and work-index path (evening) do not substitute** | Live → Staff 0/6; densified mock → Staff **5/6**; bio and earlier-work paths still Staff **0/6**. Thin earlier-work can tax AI claim (**5/6**). Content/roadmap for Matt — not an eng-queue jump. |
 | Overlay `69ca717` (mobile-menu frost) | **Standing constraint** | Do not recommend undoing. |
+
+---
+
+## 3 Sep 2026 evening
+
+Source: [Work-index / earlier-work breadth 90s](Study-2026-09-03-Work-Index-Earlier-Work-90s).
+
+Live `/work/` + copilots/analytics stubs do not close Q-level; thin stubs tax Industrial AI trust. Case densification stays the proof lever; optional note to densify featured case before expanding stubs.
 
 ---
 
@@ -29,7 +37,6 @@ Sources: [3 Sep biography secondary-path](Study-2026-09-03-Biography-Secondary-P
 Source: [Biography secondary-path 90s](Study-2026-09-03-Biography-Secondary-Path-90s).
 
 Live `/biography` helps tenure/placement but does not close Q-level; case densification stays the proof lever.
-
 
 ---
 
@@ -88,3 +95,4 @@ Source: [Hiring-manager 90s](Study-2026-08-14-Hiring-Manager-90s). Half the sequ
 - Do not put visitor copy or engineering SoT in this wiki.
 - Do not jump eng sequence past #832 into hire #838–#844 from a wiki finding.
 - Do not treat densified-case Stimulus B or quiet-twin Stimulus B as live visitor copy.
+- Do not treat `/work/` keyword breadth or thin earlier-work stubs as a substitute for featured-case densification.
