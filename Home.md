@@ -26,7 +26,7 @@ Where truth lives for [alehar9320/astro-cloudflare-personal-website](https://git
 
 Primary product: [https://me.alehar.workers.dev/](https://me.alehar.workers.dev/)
 
-- Home, Work, Biography, Contact, What's New
+- Home, Work, Biography, Contact, What's New, [This site](https://me.alehar.workers.dev/this-site/)
 - Title (as of 1 Sep 2026): Product Manager, Developer Experience at IFS
 - Hire path: [LinkedIn](https://www.linkedin.com/in/alehar/) only (no public email, no CV PDF)
 - Chat docked at the bottom: Alexander's digital twin (AI with his context; it can be wrong)
