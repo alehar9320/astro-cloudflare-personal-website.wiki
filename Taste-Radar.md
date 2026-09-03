@@ -1,11 +1,11 @@
 # Taste Radar
 
-**Owner:** Sage (Thought Leader) · **Updated:** 2026-09-02 · Live tip `b34ed05b`  
+**Owner:** Sage (Thought Leader) · **Updated:** 2026-09-03 · Live tip `0d75a3cc`  
 One-line role: current Adopt / Trial / Assess / Hold + this week’s max-3 for https://me.alehar.workers.dev/
 
 ## Exec summary
 
-**Quiet** vs 2026-09-01. No ring flips. Tip still `b34ed05b` (no new main commits). Upstream still Astro **7.2.10** / `@astrojs/cloudflare` **14.2.6**; Wrangler latest **4.128.0** (site `^4.125.0`) — hygiene only. CF developer-platform 1 Sep: AI Gateway invoice consolidate + D1 free-tier daily limits — not visitor-taste. P0/P1 debt still live.
+**Quiet** vs 2026-09-02. No ring flips. Tip moved `b34ed05b` → `0d75a3cc` (a11y/focus polish, PostHog code-split, title fallback — not taste/ring). Upstream unchanged: Astro **7.2.10** / `@astrojs/cloudflare` **14.2.6**; Wrangler latest **4.128.0** (site `^4.125.0`) — hygiene only. CF Images 2 Sep: `.text()` + hosted binding helpers — reinforces Trial for real proof images, not a flip. P0/P1 debt still live.
 
 | # | This week | Own |
 |---|---|---|
@@ -34,11 +34,11 @@ Hand material changes to **Nick**. Advise only — no implement/merge. Radar doe
 | **Assess** | Live collections as backbone · route/CDN cache · soft-nav as Search · WCAG 3.0 · Agents SDK as brand · voice chat |
 | **Hold** | Chat-as-homepage · fake email/CV · title inflation · Pages / Workers Sites · ungrounded bots · mesh SaaS chrome · Prism/aurora farms · public DoD/WoW unless Matt owns |
 
-## Live debt (still red @ 1440×900)
+## Live debt (still red @ HTML pass)
 
-1. Dock occludes home proof/bio and Work “Earlier work”  
+1. Dock clearance craft rule still open (prior 900px occlusion; overnight PRs did not close it)  
 2. Collapsed dock is “Message…” with no AI label  
-3. Chips identical across pages · aurora sitewide · case still stock · public traffic deltas in footer  
+3. Chips identical across pages · aurora sitewide · case still `stock-2.jpg` · public traffic deltas in footer  
 
 <details>
 <summary>How to read rings</summary>
@@ -112,7 +112,7 @@ Rings are for **this site**, not the industry in general.
 
 **Don’t:** add public email/CV · rip out bottom chat · retitle away from PM/DevEx · ship Prism/aurora/glass farms · treat Agents SDK / Cloudflare OS as the brand · chase soft-nav Search this week.
 
-**Sources:** live HTML pass 2026-09-02 · tip compare `b34ed05b...main` (ahead 0) · [astro@7.2.10](https://github.com/withastro/astro/releases/tag/astro%407.2.10) · [@astrojs/cloudflare@14.2.6](https://github.com/withastro/astro/releases/tag/%40astrojs%2Fcloudflare%4014.2.6) · [CF developer-platform changelog](https://developers.cloudflare.com/changelog/product-group/developer-platform/) · [NN/G 10 guidelines](https://www.nngroup.com/articles/ai-chatbots-design-guidelines/) · [NN/G site AI chatbot](https://www.nngroup.com/articles/site-ai-chatbot/) · [WCAG 2.2](https://www.w3.org/TR/WCAG22/) · prior: [Astro 7](https://astro.build/blog/astro-7/) · [Workers Static Assets](https://developers.cloudflare.com/workers/static-assets/)
+**Sources:** live HTML pass 2026-09-03 (home / work / IFS case) · tip `0d75a3cc` · [astro@7.2.10](https://github.com/withastro/astro/releases/tag/astro%407.2.10) · [@astrojs/cloudflare@14.2.6](https://github.com/withastro/astro/releases/tag/%40astrojs%2Fcloudflare%4014.2.6) · [CF Images changelog 2 Sep 2026](https://developers.cloudflare.com/changelog/product/images/) · [NN/G 10 guidelines](https://www.nngroup.com/articles/ai-chatbots-design-guidelines/) · [NN/G site AI chatbot](https://www.nngroup.com/articles/site-ai-chatbot/) · [WCAG 2.2](https://www.w3.org/TR/WCAG22/) · prior: [Astro 7](https://astro.build/blog/astro-7/) · [Workers Static Assets](https://developers.cloudflare.com/workers/static-assets/)
 
 **Also:** [Live Taste Audit](Live-Taste-Audit) · [Taste Log](Taste-Log) · writing bar [UX Writing](UX-Writing)
 

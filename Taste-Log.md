@@ -4,9 +4,13 @@
 
 ## Exec summary
 
-Latest: **2026-09-02 quiet** — no ring flips; tip still `b34ed05b`; this week’s three unchanged. Still red: dock @900px, stock case art, identical chips, sitewide aurora, public DoD/WoW chrome.
+Latest: **2026-09-03 quiet** — no ring flips; tip `0d75a3cc` (polish only); this week’s three unchanged. Still red: dock clearance, stock case art, identical chips, sitewide aurora, public DoD/WoW chrome.
 
 ## Entries
+
+### 2026-09-03 — quiet
+
+No ring flips. Tip `b34ed05b` → `0d75a3cc` (#902/#955 focus & touch, #954 PostHog split, #958 title fallback, #901/#909 tests/telemetry). Upstream unchanged (Astro 7.2.10 / adapter 14.2.6 / Wrangler 4.128.0). CF Images 2 Sep `.text()` reinforces Trial proof path only. Live debt unchanged. No Alexander brief.
 
 ### 2026-09-02 — quiet
 
