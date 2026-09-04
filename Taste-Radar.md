@@ -1,11 +1,11 @@
 # Taste Radar
 
-**Owner:** Sage (Thought Leader) · **Updated:** 2026-09-03 · Live tip `0d75a3cc`  
+**Owner:** Sage (Thought Leader) · **Updated:** 2026-09-04 · Live tip `94d23920`  
 One-line role: current Adopt / Trial / Assess / Hold + this week’s max-3 for https://me.alehar.workers.dev/
 
 ## Exec summary
 
-**Quiet** vs 2026-09-02. No ring flips. Tip moved `b34ed05b` → `0d75a3cc` (a11y/focus polish, PostHog code-split, title fallback — not taste/ring). Upstream unchanged: Astro **7.2.10** / `@astrojs/cloudflare` **14.2.6**; Wrangler latest **4.128.0** (site `^4.125.0`) — hygiene only. CF Images 2 Sep: `.text()` + hosted binding helpers — reinforces Trial for real proof images, not a flip. P0/P1 debt still live.
+**Quiet** vs 2026-09-03. No ring flips. Tip moved `0d75a3cc` → `94d23920` (#989 SSE, #982 CLS dims, #790 deps — craft/perf, not taste/ring). Upstream moved: Astro **7.3.1** / `@astrojs/cloudflare` **14.3.0** / Wrangler **4.129.0** (site still `^7.2.4` / `^14.2.3` / `^4.125.0`) — hygiene only; adapter 14.3 is incremental-build + `finalize()`, not visitor surface. NN/g “Humanizing AI” reinforces closed-dock AI label (already Trial). P0/P1 debt still live.
 
 | # | This week | Own |
 |---|---|---|
@@ -112,7 +112,7 @@ Rings are for **this site**, not the industry in general.
 
 **Don’t:** add public email/CV · rip out bottom chat · retitle away from PM/DevEx · ship Prism/aurora/glass farms · treat Agents SDK / Cloudflare OS as the brand · chase soft-nav Search this week.
 
-**Sources:** live HTML pass 2026-09-03 (home / work / IFS case) · tip `0d75a3cc` · [astro@7.2.10](https://github.com/withastro/astro/releases/tag/astro%407.2.10) · [@astrojs/cloudflare@14.2.6](https://github.com/withastro/astro/releases/tag/%40astrojs%2Fcloudflare%4014.2.6) · [CF Images changelog 2 Sep 2026](https://developers.cloudflare.com/changelog/product/images/) · [NN/G 10 guidelines](https://www.nngroup.com/articles/ai-chatbots-design-guidelines/) · [NN/G site AI chatbot](https://www.nngroup.com/articles/site-ai-chatbot/) · [WCAG 2.2](https://www.w3.org/TR/WCAG22/) · prior: [Astro 7](https://astro.build/blog/astro-7/) · [Workers Static Assets](https://developers.cloudflare.com/workers/static-assets/)
+**Sources:** live HTML pass 2026-09-04 (home / work / IFS case) · tip `94d23920` · [astro@7.3.1](https://www.npmjs.com/package/astro) · [@astrojs/cloudflare@14.3.0](https://github.com/withastro/astro/releases/tag/%40astrojs%2Fcloudflare%4014.3.0) · [wrangler@4.129.0](https://www.npmjs.com/package/wrangler) · [CF changelog](https://developers.cloudflare.com/changelog/) · [NN/G 10 guidelines](https://www.nngroup.com/articles/ai-chatbots-design-guidelines/) · [NN/G Humanizing AI](https://www.nngroup.com/articles/humanizing-ai/) · [WCAG 2.2](https://www.w3.org/TR/WCAG22/) · prior: [Astro 7](https://astro.build/blog/astro-7/) · [Workers Static Assets](https://developers.cloudflare.com/workers/static-assets/)
 
 **Also:** [Live Taste Audit](Live-Taste-Audit) · [Taste Log](Taste-Log) · writing bar [UX Writing](UX-Writing)
 

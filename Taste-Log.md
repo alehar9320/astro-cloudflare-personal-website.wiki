@@ -4,9 +4,13 @@
 
 ## Exec summary
 
-Latest: **2026-09-03 quiet** — no ring flips; tip `0d75a3cc` (polish only); this week’s three unchanged. Still red: dock clearance, stock case art, identical chips, sitewide aurora, public DoD/WoW chrome.
+Latest: **2026-09-04 quiet** — no ring flips; tip `94d23920` (SSE/CLS/deps hygiene); upstream Astro **7.3.1** / adapter **14.3.0** / Wrangler **4.129.0** available (hygiene). This week’s three unchanged. Still red: dock clearance, stock case art, identical chips, sitewide aurora, public DoD/WoW chrome.
 
 ## Entries
+
+### 2026-09-04 — quiet
+
+No ring flips. Tip `0d75a3cc` → `94d23920` (#989 SSE parser, #982 icon dims/CLS, #790 dep bump). Upstream: Astro **7.3.1** / `@astrojs/cloudflare` **14.3.0** / Wrangler **4.129.0** (site pins unchanged). Adapter 14.3 = incremental-build concurrency + `finalize()` — not visitor. NN/G “Humanizing AI” reinforces closed-dock AI label (already Trial). Live debt unchanged. No Alexander brief.
 
 ### 2026-09-03 — quiet
 
