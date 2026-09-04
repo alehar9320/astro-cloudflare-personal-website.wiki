@@ -26,7 +26,7 @@ Where truth lives for [alehar9320/astro-cloudflare-personal-website](https://git
 
 Primary product: [https://me.alehar.workers.dev/](https://me.alehar.workers.dev/)
 
-- Home, Work, Biography, Contact, What's New, [This site](https://me.alehar.workers.dev/this-site/), [What's next](https://me.alehar.workers.dev/roadmap/), [Site success](https://me.alehar.workers.dev/okr/)
+- [Home](https://me.alehar.workers.dev/), [Work](https://me.alehar.workers.dev/work/), [Biography](https://me.alehar.workers.dev/biography/), [Contact](https://me.alehar.workers.dev/contact/), [What's New](https://me.alehar.workers.dev/whats-new/), [This site](https://me.alehar.workers.dev/this-site/), [What's next](https://me.alehar.workers.dev/roadmap/), [Site success](https://me.alehar.workers.dev/okr/)
 - Title (as of 1 Sep 2026): Product Manager, Developer Experience at IFS
 - Hire path: [LinkedIn](https://www.linkedin.com/in/alehar/) only (no public email, no CV PDF)
 - Chat docked at the bottom: Alexander's digital twin (AI with his context; it can be wrong)
@@ -73,10 +73,15 @@ Weekly PostHog snapshot of the live host. Production only. Not a roadmap.
 | --- | --- |
 | [README.md](https://github.com/alehar9320/astro-cloudflare-personal-website/blob/main/README.md) | Human front door: what this is, how to run, how prod deploys |
 | [AGENTS.md](https://github.com/alehar9320/astro-cloudflare-personal-website/blob/main/AGENTS.md) | AI / agent source of truth |
-| [docs/](https://github.com/alehar9320/astro-cloudflare-personal-website/tree/main/docs) | ADRs, Zod, MCP, inspirations |
+| [docs/](https://github.com/alehar9320/astro-cloudflare-personal-website/tree/main/docs) | Engineering docs folder (index PR [#911](https://github.com/alehar9320/astro-cloudflare-personal-website/pull/911) still open) |
+| [ADR 0001](https://github.com/alehar9320/astro-cloudflare-personal-website/blob/main/docs/adr/0001-cloudflare-production-render-jules.md) | Cloudflare Workers = prod; Render = Jules test only |
+| [docs/mcp.md](https://github.com/alehar9320/astro-cloudflare-personal-website/blob/main/docs/mcp.md) | MCP setup (`astro-docs`, `render`, `context7`) |
+| [docs/zod-guidelines.md](https://github.com/alehar9320/astro-cloudflare-personal-website/blob/main/docs/zod-guidelines.md) | Zod schema / validation bar |
+| [docs/inspirations.md](https://github.com/alehar9320/astro-cloudflare-personal-website/blob/main/docs/inspirations.md) | Reference personal sites (taste, not queue) |
 | [SECURITY.md](https://github.com/alehar9320/astro-cloudflare-personal-website/blob/main/SECURITY.md) | Vulnerability reports via LinkedIn |
+| [CHANGELOG.md](https://github.com/alehar9320/astro-cloudflare-personal-website/blob/main/CHANGELOG.md) | Stub only — do not maintain; Releases are canonical |
 | [Tech Radar](Tech-Radar) | ThoughtWorks-style Adopt / Trial / Assess / Hold for the live stack. Free-only + OSS personal-use. Sweep 2026-09-01 CEST. Distinct from [Taste Radar](Taste-Radar). |
-| GitHub Releases | Canonical changelog (not `CHANGELOG.md`) |
+| GitHub Releases | Canonical changelog (`/whats-new/` is the visitor rewrite) |
 
 **Production:** Cloudflare Workers only ([ADR 0001](https://github.com/alehar9320/astro-cloudflare-personal-website/blob/main/docs/adr/0001-cloudflare-production-render-jules.md)). Render is the Jules test env, not failover.
 
