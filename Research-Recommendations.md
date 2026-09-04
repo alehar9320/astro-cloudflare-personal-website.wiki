@@ -2,15 +2,15 @@
 
 Living list. Dated. Sourced to SYNTHETIC studies. **For Matt's roadmap, not for filing repo issues.** Do not invent a parallel build queue (that is [issue #617](https://github.com/alehar9320/astro-cloudflare-personal-website/issues/617)). Do not comment on, edit, or reopen issue #800. Overlay `69ca717` stands.
 
-Last updated: 4 September 2026 morning, CEST.
+Last updated: 4 September 2026 midday, CEST.
 
 ---
 
-## Current (4 Sep 2026 morning)
+## Current (4 Sep 2026 midday)
 
-**Keep shipped title and LinkedIn hire path. Chrome: twin de-emphasis (validated). Proof: densify `/work/ifs-design-system` — still required; live `/biography`, live `/work/` + earlier-work stubs, and live meta/colophon (`/this-site/`, `/okr/`, `/whats-new/`, `/roadmap/`) do not substitute (Staff 0/6 all paths; meta taxes trust 4/6). Densified mock remains Staff 5/6. Treat meta pages as builder visibility, not a hire lever. Email+CV conversion-only — do not file.**
+**Keep shipped title and LinkedIn hire path. Ship densify + twin de-emphasis in parallel (stack validates complementarity: Staff 5/6, attention 6→1/6, door only 2/6). Secondary paths (bio, work-index, meta) do not substitute. Meta remains builder visibility, not a hire lever. Email+CV conversion-only — do not file.**
 
-Sources: [4 Sep meta-colophon](Study-2026-09-04-Meta-Colophon-90s) · [3 Sep work-index / earlier-work](Study-2026-09-03-Work-Index-Earlier-Work-90s) · [3 Sep biography secondary-path](Study-2026-09-03-Biography-Secondary-Path-90s) · [2 Sep twin-quieting](Study-2026-09-02-Twin-Quieting-Counterfactual-90s) · [2 Sep densified-case](Study-2026-09-02-Densified-Case-Counterfactual-90s) · [2 Sep case-level](Study-2026-09-02-Case-Level-Evidence-90s) · [2 Sep mobile](Study-2026-09-02-Mobile-LinkedIn-Lock-90s), read against [1 Sep](Study-2026-09-01-Post-Retitle-90s) and [14 Aug](Study-2026-08-14-Hiring-Manager-90s).
+Sources: [4 Sep stacked densify + twin](Study-2026-09-04-Stacked-Densify-Twin-90s) · [4 Sep meta-colophon](Study-2026-09-04-Meta-Colophon-90s) · [3 Sep work-index / earlier-work](Study-2026-09-03-Work-Index-Earlier-Work-90s) · [3 Sep biography secondary-path](Study-2026-09-03-Biography-Secondary-Path-90s) · [2 Sep twin-quieting](Study-2026-09-02-Twin-Quieting-Counterfactual-90s) · [2 Sep densified-case](Study-2026-09-02-Densified-Case-Counterfactual-90s) · [2 Sep case-level](Study-2026-09-02-Case-Level-Evidence-90s) · [2 Sep mobile](Study-2026-09-02-Mobile-LinkedIn-Lock-90s), read against [1 Sep](Study-2026-09-01-Post-Retitle-90s) and [14 Aug](Study-2026-08-14-Hiring-Manager-90s).
 
 | Rec | Status | Notes |
 | --- | --- | --- |
@@ -18,10 +18,18 @@ Sources: [4 Sep meta-colophon](Study-2026-09-04-Meta-Colophon-90s) · [3 Sep wor
 | Surface design-system 2x / 30x / Zeroheight on the homepage | **Shipped** | Keep as entry proof; densify case body next. |
 | `/contact` exists (no 404) | **Shipped as LinkedIn-only** | Still no packet. |
 | Email + CV above the fold | **Open (wiki finding)** | Counterfactuals still move conversion; live lock: Hire LinkedIn. Do not file. |
-| Move chatbot below the fold; stop spending “Live” on the model | **Open (wiki finding) — validated 2 Sep late / published 3 Sep** | Quiet-twin mock: attention 6/6 → 1/6; door 0/6 → 1/6 modest. Highest *chrome* lever under LinkedIn lock. |
-| Densify IFS Design System case (dates, team, baseline, footprint) | **Open (wiki finding) — validated 2 Sep; bio / work-index / meta paths (3–4 Sep) do not substitute** | Live → Staff 0/6; densified mock → Staff **5/6**; secondary paths still Staff **0/6**. Meta taxes trust **4/6**. Content/roadmap for Matt — not an eng-queue jump. |
+| Move chatbot below the fold; stop spending “Live” on the model | **Open (wiki finding) — validated 2 Sep; stack 4 Sep midday confirms** | Quiet-twin: attention 6→1/6 alone; stack keeps that lift. Highest *chrome* lever under LinkedIn lock. |
+| Densify IFS Design System case (dates, team, baseline, footprint) | **Open (wiki finding) — validated 2 Sep; bio/work-index/meta no; stack 4 Sep confirms parallel with twin** | Live Staff 0/6; densify alone / stack Staff **5/6**. Door stack only **2/6**. Content/roadmap for Matt — not an eng-queue jump. |
 | Meta/colophon as hire lever | **Not recommended (4 Sep)** | Builder visibility OK; not Staff proof or door opener. |
 | Overlay `69ca717` (mobile-menu frost) | **Standing constraint** | Do not recommend undoing. |
+
+---
+
+## 4 Sep 2026 midday
+
+Source: [Stacked densify + quiet-twin counterfactual 90s](Study-2026-09-04-Stacked-Densify-Twin-90s).
+
+Shipping both open bets together keeps Staff + attention lifts; door only modest (2/6). Treat as parallel bets, not a door unlock. Email+CV still conversion-only.
 
 ---
 
@@ -106,3 +114,4 @@ Source: [Hiring-manager 90s](Study-2026-08-14-Hiring-Manager-90s). Half the sequ
 - Do not treat densified-case Stimulus B or quiet-twin Stimulus B as live visitor copy.
 - Do not treat `/work/` keyword breadth or thin earlier-work stubs as a substitute for featured-case densification.
 - Do not treat `/whats-new/`, `/okr/`, `/this-site/`, or `/roadmap/` as hire-conversion substitutes for densify + twin quieting.
+- Do not expect stacking densify + twin quieting to unlock the LinkedIn-only door (door still mostly closed at 2/6).

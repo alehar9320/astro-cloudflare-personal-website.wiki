@@ -2,7 +2,7 @@
 
 **Status:** SYNTHETIC and directional. Not truth. Not visitor copy. Not engineering source of truth. Not the product roadmap ([issue #617](https://github.com/alehar9320/astro-cloudflare-personal-website/issues/617)).
 
-**Last updated:** 4 September 2026 morning, CEST.
+**Last updated:** 4 September 2026 midday, CEST.
 
 This corpus is a set of constructed hire-path studies against the live personal site [https://me.alehar.workers.dev/](https://me.alehar.workers.dev/). Interviews were authored, not recorded. Counts are a scoring device for sequencing, not statistics.
 
@@ -40,12 +40,13 @@ Ground live-site claims on a fetch of the visitor host, plus the engineering com
 | 3 Sep 2026 | [Biography secondary-path 90s](Study-2026-09-03-Biography-Secondary-Path-90s) | Live home → `/biography` → case glance | Does live bio close Q-level enough that case densification can wait? |
 | 3 Sep 2026 | [Work-index / earlier-work 90s](Study-2026-09-03-Work-Index-Earlier-Work-90s) | Live home → `/work/` → copilots/analytics → DS case | Does work-index breadth substitute for DS case densification? |
 | 4 Sep 2026 | [Meta-colophon 90s](Study-2026-09-04-Meta-Colophon-90s) | Live home → `/this-site/` → `/okr/` → `/whats-new/` → optional `/roadmap/` | Do meta/colophon pages help Staff or door vs densify + twin? |
+| 4 Sep 2026 | [Stacked densify + twin 90s](Study-2026-09-04-Stacked-Densify-Twin-90s) | Live home+DS case vs **constructed** densify **and** quiet-twin stack | Do both levers together move Staff/door more than either alone? |
 
 ## Current recommendation (one line)
 
-**Keep title + LinkedIn hire lock + overlay 69ca717. Chrome: twin de-emphasis. Proof: densify design-system case — bio, work-index, and meta/colophon paths do not substitute (Staff still 0/6; meta taxes trust 4/6). Door LinkedIn-blocked. Email+CV conversion-only — do not file.**
+**Keep title + LinkedIn hire lock + overlay 69ca717. Ship densify + twin quieting in parallel (stack: Staff 5/6, attention 6→1/6, door only 2/6). Bio/work-index/meta do not substitute. Door still LinkedIn-blocked. Email+CV conversion-only — do not file.**
 
-## Live hire path (fact, 4 Sep 2026 morning)
+## Live hire path (fact, 4 Sep 2026 midday)
 
 Confirmed on home, `/contact`, `/work`, `/work/ifs-design-system`, `/this-site`, `/okr`, `/whats-new`, `/roadmap` (tip `94d2392`):
 

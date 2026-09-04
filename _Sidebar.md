@@ -40,3 +40,4 @@
 - [3 Sep 2026 — biography secondary-path 90s](Study-2026-09-03-Biography-Secondary-Path-90s)
 - [3 Sep 2026 — work-index / earlier-work 90s](Study-2026-09-03-Work-Index-Earlier-Work-90s)
 - [4 Sep 2026 — meta-colophon 90s](Study-2026-09-04-Meta-Colophon-90s)
+- [4 Sep 2026 — stacked densify + twin 90s](Study-2026-09-04-Stacked-Densify-Twin-90s)
