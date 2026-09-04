@@ -2,7 +2,7 @@
 
 **Status:** SYNTHETIC and directional. Not truth. Not visitor copy. Not engineering source of truth. Not the product roadmap ([issue #617](https://github.com/alehar9320/astro-cloudflare-personal-website/issues/617)).
 
-**Last updated:** 4 September 2026 midday, CEST.
+**Last updated:** 4 September 2026 evening, CEST.
 
 This corpus is a set of constructed hire-path studies against the live personal site [https://me.alehar.workers.dev/](https://me.alehar.workers.dev/). Interviews were authored, not recorded. Counts are a scoring device for sequencing, not statistics.
 
@@ -25,7 +25,7 @@ Writing shape: [Wiki UX writing bar](UX-Writing) — exec summary first; collaps
 | `Study-YYYY-MM-DD-*.md` | Immutable once published, except factual corrections. Label **SYNTHETIC** in the first screen |
 | Local backup packs | `/workspace/research/YYYY-MM-DD-*/` (protocol, participants, transcripts, synthesis) |
 
-Ground live-site claims on a fetch of the visitor host, plus the engineering commit when known. Current live ground: tip `94d2392` (4 Sep morning Sentry release on live = main HEAD; hire path + work/case content unchanged since `ed231dd` / `0d75a3c` / `b34ed05b` packs). Freeze line: Overlay 69ca717. Hire LinkedIn.
+Ground live-site claims on a fetch of the visitor host, plus the engineering commit when known. Current live ground: tip `94d2392` (4 Sep Sentry release on live = main HEAD; hire path + work/case content unchanged since `ed231dd` / `0d75a3c` / `b34ed05b` packs). Freeze line: Overlay 69ca717. Hire LinkedIn.
 
 ## Studies
 
@@ -41,20 +41,21 @@ Ground live-site claims on a fetch of the visitor host, plus the engineering com
 | 3 Sep 2026 | [Work-index / earlier-work 90s](Study-2026-09-03-Work-Index-Earlier-Work-90s) | Live home → `/work/` → copilots/analytics → DS case | Does work-index breadth substitute for DS case densification? |
 | 4 Sep 2026 | [Meta-colophon 90s](Study-2026-09-04-Meta-Colophon-90s) | Live home → `/this-site/` → `/okr/` → `/whats-new/` → optional `/roadmap/` | Do meta/colophon pages help Staff or door vs densify + twin? |
 | 4 Sep 2026 | [Stacked densify + twin 90s](Study-2026-09-04-Stacked-Densify-Twin-90s) | Live home+DS case vs **constructed** densify **and** quiet-twin stack | Do both levers together move Staff/door more than either alone? |
+| 4 Sep 2026 | [Partial densify / minimum Staff 90s](Study-2026-09-04-Partial-Densify-Minimum-90s) | Live case vs **constructed** dates+team vs full bundle | Under capacity, does a partial densify recover most Staff lift? |
 
 ## Current recommendation (one line)
 
-**Keep title + LinkedIn hire lock + overlay 69ca717. Ship densify + twin quieting in parallel (stack: Staff 5/6, attention 6→1/6, door only 2/6). Bio/work-index/meta do not substitute. Door still LinkedIn-blocked. Email+CV conversion-only — do not file.**
+**Keep title + LinkedIn hire lock + overlay 69ca717. Ship densify + twin quieting in parallel. Under capacity, sequence densify: dates+team first (Staff 3/6), then baseline+footprint (5/6) — do not stop at the first slice. Bio/work-index/meta do not substitute. Door LinkedIn-blocked. Email+CV conversion-only — do not file.**
 
-## Live hire path (fact, 4 Sep 2026 midday)
+## Live hire path (fact, 4 Sep 2026 evening)
 
-Confirmed on home, `/contact`, `/work`, `/work/ifs-design-system`, `/this-site`, `/okr`, `/whats-new`, `/roadmap` (tip `94d2392`):
+Confirmed on home, `/contact`, `/work`, `/work/ifs-design-system` (tip `94d2392`):
 
 - No `mailto:`
 - No CV / résumé / PDF
 - CTA is LinkedIn (“Get in touch”, “Get in touch on LinkedIn”, “LinkedIn · replies from me”)
 - Chat twin still docked (“Live” · “Alexander's digital twin” · “I can get things wrong.”)
-- OKR page states “Hire path stays LinkedIn only” (hire events 0 vs target 5 as of this fetch)
+- Case still thin: “up to” 2x/30x; no dates/team/unhedged baseline/footprint on the case body
 
 ## Explicitly not this corpus
 
