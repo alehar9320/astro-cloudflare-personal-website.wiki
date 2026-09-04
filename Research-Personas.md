@@ -4,7 +4,7 @@
 
 ## Exec summary
 
-**SYNTHETIC** personas used across research packs. Use them to avoid reusing the same invented voices. Primary audience remains **hiring managers and technical recruiters** evaluating https://me.alehar.workers.dev/ in ~90 seconds. Modal read on live site (as of 4 Sep 2026 evening): **Senior PM, DevEx / platform**, title trusted; Staff+ blocked by thin *live* case proof (dates+team alone Staff 3/6; full densify / stack 5/6; bio/work-index/meta do not substitute); twin chrome validated (quiet / stack 6→1/6); stack door only 2/6; hire still blocked without packet (LinkedIn-only).
+**SYNTHETIC** personas used across research packs. Use them to avoid reusing the same invented voices. Primary audience remains **hiring managers and technical recruiters** evaluating https://me.alehar.workers.dev/ in ~90 seconds. Modal read on live site (as of 4 Sep 2026 late evening): **Senior PM, DevEx / platform**, title trusted; Staff+ blocked by thin *live* case proof (case dates+team Staff 3/6; home dates+team firm 1/6; full densify / stack 5/6; bio/work-index/meta do not substitute); twin chrome validated (quiet / stack 6→1/6); stack door only 2/6; hire still blocked without packet (LinkedIn-only).
 
 ## Hard locks
 
@@ -14,7 +14,7 @@
 
 ## Current recommendation
 
-Keep studying against **HM + tech recruiter** on home, mobile chrome, and **case proof**. Bio, work-index, and meta/colophon paths checked — not densify substitutes. Partial densify: sequence dates+team → baseline → footprint. Stack confirms densify + twin are parallel, not door openers. Do not expand into “curious visitors” as a hire-conversion sample. Refresh this page when a new study adds a cast.
+Keep studying against **HM + tech recruiter** on home, mobile chrome, and **case proof**. Bio, work-index, and meta/colophon paths checked — not densify substitutes. Partial densify: sequence **case body** dates+team → baseline → footprint; home mirror optional (not a Staff substitute). Stack confirms densify + twin are parallel, not door openers. Do not expand into “curious visitors” as a hire-conversion sample. Refresh this page when a new study adds a cast.
 
 ## Casts by study
 
@@ -31,13 +31,14 @@ Keep studying against **HM + tech recruiter** on home, mobile chrome, and **case
 | [4 Sep 2026 meta-colophon](Study-2026-09-04-Meta-Colophon-90s) | 6 | Sigrid Nilsen, Malcolm Reeves, Fatima Al-Hassan, Björn Lindqvist, Clare Whitfield, Rohan Mehta |
 | [4 Sep 2026 stacked densify + twin](Study-2026-09-04-Stacked-Densify-Twin-90s) | 6 | Helena Voss, David Park, Camila Ruiz, Oskar Brandt, Mei Chen, Nils Andersson |
 | [4 Sep 2026 partial densify / minimum](Study-2026-09-04-Partial-Densify-Minimum-90s) | 6 | Ingrid Falk, Robert Hayes, Nadia Petrov, Lukas Meier, Priya Shah, Tomasz Kowalski |
+| [4 Sep 2026 home-teaser densify](Study-2026-09-04-Home-Teaser-Densify-90s) | 6 | Freja Holm, Marcus Webb, Aisha Okonkwo, Henrik Solberg, Julia Chen, Elias Brandt |
 
 ## Shared jobs-to-be-done (directional)
 
 | JTBD | Evidence |
 | --- | --- |
 | Place the person in 10s | Title now works (Sep 1 + Sep 2+) |
-| Trust one inspectable proof | Homepage 2x/30x helps; live case thin for Staff+ (0/6); dates+team alone 3/6; densified mock / stack Staff 5/6; live bio, work-index, and meta paths still Staff 0/6; meta can tax (4/6) |
+| Trust one inspectable proof | Homepage 2x/30x helps; live case thin for Staff+ (0/6); case dates+team 3/6; home dates+team firm 1/6; densified mock / stack Staff 5/6; live bio, work-index, and meta paths still Staff 0/6; meta can tax (4/6) |
 | Start a hire loop | Structurally blocked without email/CV; LinkedIn is chase-only (door 0–2/6 even under quiet-twin / densified / stack mocks) |
 | Avoid bot as hire channel | 0/8 + 0/6×… used twin to hire; quieting helps *attention*, not hire channel; `/this-site/` clarifies AI |
 
@@ -52,4 +53,4 @@ Keep studying against **HM + tech recruiter** on home, mobile chrome, and **case
 
 </details>
 
-Last updated: 4 September 2026 evening, CEST. Owner: Sara.
+Last updated: 4 September 2026 late evening, CEST. Owner: Sara.

@@ -42,3 +42,4 @@
 - [4 Sep 2026 — meta-colophon 90s](Study-2026-09-04-Meta-Colophon-90s)
 - [4 Sep 2026 — stacked densify + twin 90s](Study-2026-09-04-Stacked-Densify-Twin-90s)
 - [4 Sep 2026 — partial densify / minimum Staff 90s](Study-2026-09-04-Partial-Densify-Minimum-90s)
+- [4 Sep 2026 — home-teaser densify 90s](Study-2026-09-04-Home-Teaser-Densify-90s)
