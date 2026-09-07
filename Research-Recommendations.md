@@ -2,15 +2,15 @@
 
 Living list. Dated. Sourced to SYNTHETIC studies. **For Matt's roadmap, not for filing repo issues.** Do not invent a parallel build queue (that is [issue #617](https://github.com/alehar9320/astro-cloudflare-personal-website/issues/617)). Do not comment on, edit, or reopen issue #800. Overlay `69ca717` stands.
 
-Last updated: 4 September 2026 late evening, CEST.
+Last updated: 7 September 2026 morning, CEST.
 
 ---
 
-## Current (4 Sep 2026 late evening)
+## Current (7 Sep 2026 morning)
 
-Keep shipped title and LinkedIn hire path. Ship densify + twin de-emphasis in parallel. Under capacity, densify **case body** first (dates+team → baseline → footprint). Home-card dates+team alone is **not** a Staff substitute (firm 1/6; recruiter blurb 3/6) — optional mirror after/with case. Secondary paths (bio, work-index, meta) do not substitute. Email+CV conversion-only — do not file.
+Keep shipped title and LinkedIn hire path. Ship densify + twin de-emphasis in parallel. Under capacity, densify **case body** first (dates+team → baseline incl. unhedge → footprint). Unhedge-alone is **not** a Staff first slice (firm 0/6; blurb 2/6). Home-card dates+team alone is **not** a Staff substitute (firm 1/6) — optional mirror after/with case. Secondary paths (bio, work-index, meta) do not substitute. Email+CV conversion-only — do not file.
 
-Sources: 4 Sep home-teaser densify· 4 Sep partial densify / minimum· 4 Sep stacked densify + twin· 4 Sep meta-colophon· 3 Sep work-index / earlier-work· 3 Sep biography secondary-path· 2 Sep twin-quieting· 2 Sep densified-case· 2 Sep case-level· 2 Sep mobile, read against 1 Sep and 14 Aug.
+Sources: 7 Sep hedged-metrics / unhedge-first· 4 Sep home-teaser densify· 4 Sep partial densify / minimum· 4 Sep stacked densify + twin· 4 Sep meta-colophon· 3 Sep work-index / earlier-work· 3 Sep biography secondary-path· 2 Sep twin-quieting· 2 Sep densified-case· 2 Sep case-level· 2 Sep mobile, read against 1 Sep and 14 Aug.
 
 
 | Rec | Status | Notes |
@@ -20,9 +20,17 @@ Sources: 4 Sep home-teaser densify· 4 Sep partial densify / minimum· 4 Sep sta
 | `/contact` exists (no 404) | **Shipped as LinkedIn-only** | Still no packet. |
 | Email + CV above the fold | **Open (wiki finding)** | Counterfactuals still move conversion; live lock: Hire LinkedIn. Do not file. |
 | Move chatbot below the fold; stop spending “Live” on the model | **Open (wiki finding) — validated 2 Sep; stack 4 Sep midday confirms** | Quiet-twin: attention 6→1/6 alone; stack keeps that lift. Highest *chrome* lever under LinkedIn lock. |
-| Densify IFS Design System case (dates, team, baseline, footprint) | **Open (wiki finding) — validated 2 Sep; sequenced 4 Sep; surface 4 Sep late** | Live Staff 0/6; **case** dates+team **3/6**; home dates+team firm **1/6**; full bundle **5/6**. Under capacity: **case body** dates+team → baseline → footprint; home mirror optional. Door still LinkedIn-blocked. Content/roadmap for Matt — not an eng-queue jump. |
+| Densify IFS Design System case (dates, team, baseline, footprint) | **Open (wiki finding) — validated 2 Sep; sequenced 4 Sep; surface 4 Sep late; unhedge order 7 Sep** | Live Staff 0/6; **case** dates+team **3/6**; unhedge-alone firm **0/6**; home dates+team firm **1/6**; full bundle **5/6**. Under capacity: **case body** dates+team → baseline (incl. drop “up to”) → footprint; home mirror optional. Door still LinkedIn-blocked. Content/roadmap for Matt — not an eng-queue jump. |
 | Meta/colophon as hire lever | **Not recommended (4 Sep)** | Builder visibility OK; not Staff proof or door opener. |
 | Overlay `69ca717` (mobile-menu frost) | **Standing constraint** | Do not recommend undoing. |
+
+---
+
+## 7 Sep 2026 morning
+
+Source: [Hedged-metrics / unhedge-first 90s](Study-2026-09-07-Hedged-Metrics-Unhedge-90s).
+
+Unhedge-alone is not a Staff first slice (firm 0/6). Keep dates+team first; fold unhedge into the baseline slice. Door unchanged.
 
 ---
 
@@ -134,3 +142,4 @@ Source: [Hiring-manager 90s](Study-2026-08-14-Hiring-Manager-90s). Half the sequ
 - Do not expect stacking densify + twin quieting to unlock the LinkedIn-only door (door still mostly closed at 2/6).
 - Do not treat dates+team alone as Q-level closed (Staff only 3/6; full bundle still 5/6).
 - Do not treat home-card dates+team alone as a Staff substitute for case densify (firm Staff 1/6; blurb 3/6).
+- Do not treat dropping “up to” alone as the first densify / Staff slice (firm Staff 0/6; blurb 2/6).

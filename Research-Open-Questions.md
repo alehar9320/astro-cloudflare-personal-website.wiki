@@ -1,6 +1,6 @@
 # Research open questions
 
-Living. SYNTHETIC studies can *narrow* these; they cannot close the ones that need real humans or traffic. Last updated: 4 September 2026 late evening, CEST.
+Living. SYNTHETIC studies can *narrow* these; they cannot close the ones that need real humans or traffic. Last updated: 7 September 2026 morning, CEST.
 
 ---
 
@@ -10,9 +10,9 @@ Living. SYNTHETIC studies can *narrow* these; they cannot close the ones that ne
 | --- | --- | --- | --- |
 | Q-traffic | Do hiring managers and technical recruiters ever land on `me.alehar.workers.dev`? | Stimulus tests, not funnel tests. Analyst: 753 pv / 7d but hire attribution thin. | Referred sessions from LinkedIn / named hire events, not another 90s war-game. |
 | Q-humans | Would real Staff/Principal DevEx HMs download a CV and say yes to 30 minutes? | Constructed n only. | Paid unmoderated test on prototypes. Do not A/B the title; it already won. |
-| Q-linkedin-lock | If hire path stays LinkedIn-only, what is the next *allowed* conversion lever? | **Narrowed + validated:** twin de-emphasis is #1 *chrome* lever; densify is *proof* on **case body** (sequenced: dates+team → baseline → footprint; home mirror optional). Stack keeps both lifts; door only 2/6. Meta/colophon and home-only densify are not Staff levers. Still Matt's call to ship or defer. | Matt ships or explicitly defers densify and/or twin quieting; else leave open. |
+| Q-linkedin-lock | If hire path stays LinkedIn-only, what is the next *allowed* conversion lever? | **Narrowed + validated:** twin de-emphasis is #1 *chrome* lever; densify is *proof* on **case body** (sequenced: dates+team → baseline incl. unhedge → footprint; home mirror optional). Unhedge-alone is not a first Staff slice. Stack keeps both lifts; door only 2/6. Meta/colophon and home-only densify are not Staff levers. Still Matt's call to ship or defer. | Matt ships or explicitly defers densify and/or twin quieting; else leave open. |
 | Q-chat-quality | Is the twin any good? | 0/8+0/6×… refused the *channel* before a token. `/this-site/` clarifies AI — still not a hire channel. | Only worth testing after it is not competing with hire chrome. |
-| Q-level | What evidence would move Senior PM → Staff / Principal in 90 seconds? | **Narrowed 2–4 Sep:** full densify / stack → Staff **5/6**; case dates+team **3/6**; home dates+team firm **1/6**; live bio/work-index/meta **0/6**. Still open until a real densified **case** ships (or real humans). Principal still **0/6**. | Ship densified case on live site (prefer full; sequence if capacity), then optional re-test; or paid Staff-seat panels. Do not treat home-only densify, dates+team alone, bio, work-index, meta, or twin quieting as Staff proof already shipped. |
+| Q-level | What evidence would move Senior PM → Staff / Principal in 90 seconds? | **Narrowed 2–7 Sep:** full densify / stack → Staff **5/6**; case dates+team **3/6**; unhedge-alone firm **0/6**; home dates+team firm **1/6**; live bio/work-index/meta **0/6**. Still open until a real densified **case** ships (or real humans). Principal still **0/6**. | Ship densified case on live site (prefer full; sequence if capacity), then optional re-test; or paid Staff-seat panels. Do not treat unhedge-alone, home-only densify, dates+team alone, bio, work-index, meta, or twin quieting as Staff proof already shipped. |
 | Q-copilots | Does “Industrial AI copilots” in the hero subtitle still tax trust? | **Narrowed 3 Sep evening:** title still holds, but thin `/work/ai-coding-copilots/` taxed AI trust for **5/6** after open. Not the primary blocker vs densify/twin. | Prefer densifying featured DS case before expanding AI stubs; re-test only if a named product/metrics land on the copilots page. |
 
 ## Closed enough to stop re-asking (SYNTHETIC)
@@ -33,6 +33,7 @@ Living. SYNTHETIC studies can *narrow* these; they cannot close the ones that ne
 | Q-stack-both | Do densify + twin quieting together unlock door / change sequencing vs either alone? | **Complementary, not a door unlock.** Staff **5/6**, attention **6→1/6**, door **2/6** modest. Prefer-both **5/6**. | [4 Sep stacked densify + twin](Study-2026-09-04-Stacked-Densify-Twin-90s) |
 | Q-partial-densify | Under capacity, does dates+team alone recover most Staff lift? | **Partial.** Dates+team **3/6**; full bundle still **5/6**. Sequence fields; do not stop at first slice. | [4 Sep partial densify / minimum](Study-2026-09-04-Partial-Densify-Minimum-90s) |
 | Q-home-teaser-densify | Does homepage dates+team recover Staff so case densify can wait? | **No** for Staff-seat (firm **1/6**). Helps recruiter blurbs (**3/6**). Case body remains first slice. | [4 Sep home-teaser densify](Study-2026-09-04-Home-Teaser-Densify-90s) |
+| Q-unhedge-first | Under capacity, is dropping “up to” the right first densify slice? | **No.** Unhedge-alone Staff firm **0/6** (blurb **2/6**); dates+team still **3/6**; prefer dates+team first **5/6**. Unhedge belongs in baseline slice. | [7 Sep hedged-metrics / unhedge-first](Study-2026-09-07-Hedged-Metrics-Unhedge-90s) |
 
 ## Out of scope for this corpus
 
