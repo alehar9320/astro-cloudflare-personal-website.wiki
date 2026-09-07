@@ -35,7 +35,7 @@ Upcoming visitor pages land as scored issues on the repo roadmap, not as wiki es
 
 ## Taste & practice (Sage)
 
-Horizon-scan, tech radar, and live taste debt for this site. **Sage** owns these pages and keeps them current (weekday morning scan). Advisory only — not the eng queue.
+Horizon-scan and live taste debt for this site. **Sage** owns Taste Radar / Log / Audit (weekday morning scan). Engineering stack rings live on [Tech Radar](Tech-Radar) (**Ben**), linked under Repo below. Advisory only — not the eng queue.
 
 | Page | Role |
 | --- | --- |
@@ -73,7 +73,7 @@ Weekly PostHog snapshot of the live host. Production only. Not a roadmap.
 | --- | --- |
 | [README.md](https://github.com/alehar9320/astro-cloudflare-personal-website/blob/main/README.md) | Human front door: what this is, how to run, how prod deploys |
 | [AGENTS.md](https://github.com/alehar9320/astro-cloudflare-personal-website/blob/main/AGENTS.md) | AI / agent source of truth |
-| [docs/](https://github.com/alehar9320/astro-cloudflare-personal-website/tree/main/docs) | Engineering docs folder (index PR [#911](https://github.com/alehar9320/astro-cloudflare-personal-website/pull/911) still open) |
+| [docs/](https://github.com/alehar9320/astro-cloudflare-personal-website/tree/main/docs) | Engineering docs folder (ADRs, MCP, Zod, inspirations). No `docs/README.md` on main; index draft [#911](https://github.com/alehar9320/astro-cloudflare-personal-website/pull/911) closed unmerged 5 Sep — do not reopen |
 | [ADR 0001](https://github.com/alehar9320/astro-cloudflare-personal-website/blob/main/docs/adr/0001-cloudflare-production-render-jules.md) | Cloudflare Workers = prod; Render = Jules test only |
 | [docs/mcp.md](https://github.com/alehar9320/astro-cloudflare-personal-website/blob/main/docs/mcp.md) | MCP setup (`astro-docs`, `render`, `context7`) |
 | [docs/zod-guidelines.md](https://github.com/alehar9320/astro-cloudflare-personal-website/blob/main/docs/zod-guidelines.md) | Zod schema / validation bar |
