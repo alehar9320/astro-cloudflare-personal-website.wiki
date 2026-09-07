@@ -45,3 +45,4 @@
 - [4 Sep 2026 — home-teaser densify 90s](Study-2026-09-04-Home-Teaser-Densify-90s)
 - [7 Sep 2026 — hedged-metrics / unhedge-first 90s](Study-2026-09-07-Hedged-Metrics-Unhedge-90s)
 - [7 Sep 2026 — twin-quieting dosage 90s](Study-2026-09-07-Twin-Quieting-Dosage-90s)
+- [7 Sep 2026 — densify baseline-slice 90s](Study-2026-09-07-Densify-Baseline-Slice-90s)
