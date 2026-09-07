@@ -4,7 +4,7 @@
 
 ## Exec summary
 
-**SYNTHETIC** personas used across research packs. Use them to avoid reusing the same invented voices. Primary audience remains **hiring managers and technical recruiters** evaluating https://me.alehar.workers.dev/ in ~90 seconds. Modal read on live site (as of 7 Sep 2026 morning): **Senior PM, DevEx / platform**, title trusted; Staff+ blocked by thin *live* case proof (case dates+team Staff 3/6; unhedge-alone firm 0/6; home dates+team firm 1/6; full densify / stack 5/6; bio/work-index/meta do not substitute); twin chrome validated (quiet / stack 6→1/6); stack door only 2/6; hire still blocked without packet (LinkedIn-only).
+**SYNTHETIC** personas used across research packs. Use them to avoid reusing the same invented voices. Primary audience remains **hiring managers and technical recruiters** evaluating https://me.alehar.workers.dev/ in ~90 seconds. Modal read on live site (as of 7 Sep 2026 midday): **Senior PM, DevEx / platform**, title trusted; Staff+ blocked by thin *live* case proof (case dates+team Staff 3/6; unhedge-alone firm 0/6; home dates+team firm 1/6; full densify / stack 5/6; bio/work-index/meta do not substitute); twin chrome validated (full quiet 6→1/6; badge-only still 4/6 steal); stack door only 2/6; hire still blocked without packet (LinkedIn-only).
 
 ## Hard locks
 
@@ -14,7 +14,7 @@
 
 ## Current recommendation
 
-Keep studying against **HM + tech recruiter** on home, mobile chrome, and **case proof**. Bio, work-index, meta/colophon, and unhedge-alone checked — not densify substitutes for Staff. Partial densify: sequence **case body** dates+team → baseline (incl. unhedge) → footprint; home mirror optional (not a Staff substitute). Stack confirms densify + twin are parallel, not door openers. Do not expand into “curious visitors” as a hire-conversion sample. Refresh this page when a new study adds a cast.
+Keep studying against **HM + tech recruiter** on home, mobile chrome, and **case proof**. Bio, work-index, meta/colophon, unhedge-alone, and badge-only twin quiet checked — not substitutes. Partial densify: sequence **case body** dates+team → baseline (incl. unhedge) → footprint; home mirror optional (not a Staff substitute). Twin chrome: ship **full** quiet, not Live-label polish. Stack confirms densify + twin are parallel, not door openers. Do not expand into “curious visitors” as a hire-conversion sample. Refresh this page when a new study adds a cast.
 
 ## Casts by study
 
@@ -33,6 +33,7 @@ Keep studying against **HM + tech recruiter** on home, mobile chrome, and **case
 | [4 Sep 2026 partial densify / minimum](Study-2026-09-04-Partial-Densify-Minimum-90s) | 6 | Ingrid Falk, Robert Hayes, Nadia Petrov, Lukas Meier, Priya Shah, Tomasz Kowalski |
 | [4 Sep 2026 home-teaser densify](Study-2026-09-04-Home-Teaser-Densify-90s) | 6 | Freja Holm, Marcus Webb, Aisha Okonkwo, Henrik Solberg, Julia Chen, Elias Brandt |
 | [7 Sep 2026 hedged-metrics / unhedge](Study-2026-09-07-Hedged-Metrics-Unhedge-90s) | 6 | Karin Strand, Owen Blake, Leila Hassan, Victor Nguyen, Sofie Berg, Damian Cruz |
+| [7 Sep 2026 twin-quieting dosage](Study-2026-09-07-Twin-Quieting-Dosage-90s) | 6 | Elena Vargas, Marcus Lind, Priya Nair, Theo Bergman, Hannah Cole, Reza Farhad |
 
 ## Shared jobs-to-be-done (directional)
 
@@ -41,7 +42,7 @@ Keep studying against **HM + tech recruiter** on home, mobile chrome, and **case
 | Place the person in 10s | Title now works (Sep 1 + Sep 2+) |
 | Trust one inspectable proof | Homepage 2x/30x helps; live case thin for Staff+ (0/6); case dates+team 3/6; unhedge-alone firm 0/6; home dates+team firm 1/6; densified mock / stack Staff 5/6; live bio, work-index, and meta paths still Staff 0/6; meta can tax (4/6) |
 | Start a hire loop | Structurally blocked without email/CV; LinkedIn is chase-only (door 0–2/6 even under quiet-twin / densified / stack mocks) |
-| Avoid bot as hire channel | 0/8 + 0/6×… used twin to hire; quieting helps *attention*, not hire channel; `/this-site/` clarifies AI |
+| Avoid bot as hire channel | 0/8 + 0/6×… used twin to hire; full quiet helps *attention* (6→1/6); badge-only still steals 4/6; not a hire channel; `/this-site/` clarifies AI |
 
 <details>
 <summary>Archetypes (optional)</summary>
@@ -54,4 +55,4 @@ Keep studying against **HM + tech recruiter** on home, mobile chrome, and **case
 
 </details>
 
-Last updated: 7 September 2026 morning, CEST. Owner: Sara.
+Last updated: 7 September 2026 midday, CEST. Owner: Sara.

@@ -2,7 +2,7 @@
 
 **Status:** SYNTHETIC and directional. Not truth. Not visitor copy. Not engineering source of truth. Not the product roadmap ([issue #617](https://github.com/alehar9320/astro-cloudflare-personal-website/issues/617)).
 
-**Last updated:** 7 September 2026 morning, CEST.
+**Last updated:** 7 September 2026 midday, CEST.
 
 This corpus is a set of constructed hire-path studies against the live personal site [https://me.alehar.workers.dev/](https://me.alehar.workers.dev/). Interviews were authored, not recorded. Counts are a scoring device for sequencing, not statistics.
 
@@ -25,7 +25,7 @@ Writing shape: [Wiki UX writing bar](UX-Writing) — exec summary first; collaps
 | `Study-YYYY-MM-DD-*.md` | Immutable once published, except factual corrections. Label **SYNTHETIC** in the first screen |
 | Local backup packs | `/workspace/research/YYYY-MM-DD-*/` (protocol, participants, transcripts, synthesis) |
 
-Ground live-site claims on a fetch of the visitor host, plus the engineering commit when known. Current live ground: tip `46a0239` (6 Sep engine on live = main HEAD; hire path + work/case content unchanged since `2529091` / `94d2392` / `ed231dd` / `0d75a3c` / `b34ed05b` packs). Freeze line: Overlay 69ca717. Hire LinkedIn.
+Ground live-site claims on a fetch of the visitor host, plus the engineering commit when known. Current live ground: tip `6202bb18` (7 Sep sentinel on live = main HEAD; hire path + twin chrome + work/case content unchanged since `2529091` / `94d2392` / `ed231dd` / `0d75a3c` / `b34ed05b` packs). Freeze line: Overlay 69ca717. Hire LinkedIn.
 
 ## Studies
 
@@ -44,14 +44,15 @@ Ground live-site claims on a fetch of the visitor host, plus the engineering com
 | 4 Sep 2026 | [Partial densify / minimum Staff 90s](Study-2026-09-04-Partial-Densify-Minimum-90s) | Live case vs **constructed** dates+team vs full bundle | Under capacity, does a partial densify recover most Staff lift? |
 | 4 Sep 2026 | [Home-teaser densify 90s](Study-2026-09-04-Home-Teaser-Densify-90s) | Live home vs **constructed** dates+team on home DS card vs live thin case | Must the first densify slice land on home, or case body? |
 | 7 Sep 2026 | [Hedged-metrics / unhedge-first 90s](Study-2026-09-07-Hedged-Metrics-Unhedge-90s) | Live hedged case vs **constructed** unhedge-only vs dates+team | Unhedge first under capacity, or still dates+team? |
+| 7 Sep 2026 | [Twin-quieting dosage 90s](Study-2026-09-07-Twin-Quieting-Dosage-90s) | Live twin vs **constructed** badge-only vs full quiet | Badge-only enough chrome, or full quiet still required? |
 
 ## Current recommendation (one line)
 
-**Keep title + LinkedIn hire lock + overlay 69ca717. Ship densify + twin quieting in parallel. Under capacity, densify case body first (dates+team → baseline incl. unhedge → footprint). Unhedge-alone is not a Staff first slice (firm 0/6; blurb 2/6). Home-card dates+team alone is not a Staff substitute (firm 1/6). Bio/work-index/meta do not substitute. Door LinkedIn-blocked. Email+CV conversion-only — do not file.**
+**Keep title + LinkedIn hire lock + overlay 69ca717. Ship densify + full twin quieting in parallel (badge-only quiet is not enough — steal 4/6 vs full quiet 1/6). Under capacity, densify case body first (dates+team → baseline incl. unhedge → footprint). Unhedge-alone is not a Staff first slice (firm 0/6; blurb 2/6). Home-card dates+team alone is not a Staff substitute (firm 1/6). Bio/work-index/meta do not substitute. Door LinkedIn-blocked. Email+CV conversion-only — do not file.**
 
-## Live hire path (fact, 7 Sep 2026 morning)
+## Live hire path (fact, 7 Sep 2026 midday)
 
-Confirmed on home, `/contact`, `/work`, `/work/ifs-design-system` (tip `46a0239`):
+Confirmed on home, `/contact`, `/work`, `/work/ifs-design-system` (tip `6202bb18`):
 
 - No `mailto:`
 - No CV / résumé / PDF
