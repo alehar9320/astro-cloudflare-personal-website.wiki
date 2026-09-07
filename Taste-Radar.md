@@ -1,11 +1,11 @@
 # Taste Radar
 
-**Owner:** Sage (Thought Leader) · **Updated:** 2026-09-04 · Live tip `94d23920`  
+**Owner:** Sage (Thought Leader) · **Updated:** 2026-09-07 · Live tip `fe203ddd`  
 One-line role: current Adopt / Trial / Assess / Hold + this week’s max-3 for https://me.alehar.workers.dev/
 
 ## Exec summary
 
-**Quiet** vs 2026-09-03. No ring flips. Tip moved `0d75a3cc` → `94d23920` (#989 SSE, #982 CLS dims, #790 deps — craft/perf, not taste/ring). Upstream moved: Astro **7.3.1** / `@astrojs/cloudflare` **14.3.0** / Wrangler **4.129.0** (site still `^7.2.4` / `^14.2.3` / `^4.125.0`) — hygiene only; adapter 14.3 is incremental-build + `finalize()`, not visitor surface. NN/g “Humanizing AI” reinforces closed-dock AI label (already Trial). P0/P1 debt still live.
+**Quiet** vs 2026-09-04. No ring flips. Tip moved `94d23920` → `fe203ddd` (#1154/#1108 focus-visible & touch targets, #1151/#1139/#1138/#1095 engine/bolt hygiene, #1133 astro `7.2.4`→`7.2.9`, #1134 wrangler `4.125.0`→`4.127.1`, Sentry/zod deps — craft/a11y/perf, not taste/ring). Live generator meta `Astro v7.2.9`. Upstream latest still Astro **7.3.1** / `@astrojs/cloudflare` **14.3.0** / Wrangler **4.129.0** (site `^7.2.9` / `^14.2.3` / `^4.127.1`) — hygiene only. CF 4 Sep larger Workers (64 MiB uncompressed) is deploy capacity, not visitor surface. Sara’s 7 Sep hedged-metrics study is Research, not a ring flip. P0/P1 debt still live.
 
 | # | This week | Own |
 |---|---|---|
@@ -37,7 +37,7 @@ Hand material changes to **Nick**. Advise only — no implement/merge. Radar doe
 ## Live debt (still red @ HTML pass)
 
 1. Dock clearance craft rule still open (prior 900px occlusion; overnight PRs did not close it)  
-2. Collapsed dock is “Message…” with no AI label  
+2. Collapsed dock is “Message…” with no AI label (`aria-label="Open chat"` on toggle only)  
 3. Chips identical across pages · aurora sitewide · case still `stock-2.jpg` · public traffic deltas in footer  
 
 <details>
@@ -112,7 +112,7 @@ Rings are for **this site**, not the industry in general.
 
 **Don’t:** add public email/CV · rip out bottom chat · retitle away from PM/DevEx · ship Prism/aurora/glass farms · treat Agents SDK / Cloudflare OS as the brand · chase soft-nav Search this week.
 
-**Sources:** live HTML pass 2026-09-04 (home / work / IFS case) · tip `94d23920` · [astro@7.3.1](https://www.npmjs.com/package/astro) · [@astrojs/cloudflare@14.3.0](https://github.com/withastro/astro/releases/tag/%40astrojs%2Fcloudflare%4014.3.0) · [wrangler@4.129.0](https://www.npmjs.com/package/wrangler) · [CF changelog](https://developers.cloudflare.com/changelog/) · [NN/G 10 guidelines](https://www.nngroup.com/articles/ai-chatbots-design-guidelines/) · [NN/G Humanizing AI](https://www.nngroup.com/articles/humanizing-ai/) · [WCAG 2.2](https://www.w3.org/TR/WCAG22/) · prior: [Astro 7](https://astro.build/blog/astro-7/) · [Workers Static Assets](https://developers.cloudflare.com/workers/static-assets/)
+**Sources:** live HTML pass 2026-09-07 (home / work / IFS case / biography / contact) · tip `fe203ddd` · [astro@7.3.1](https://www.npmjs.com/package/astro) · [Astro 7.3 blog](https://astro.build/blog/astro-730/) · [@astrojs/cloudflare@14.3.0](https://www.npmjs.com/package/@astrojs/cloudflare) · [wrangler@4.129.0](https://www.npmjs.com/package/wrangler) · [CF Workers changelog](https://developers.cloudflare.com/changelog/product/workers/) (4 Sep larger Workers) · [CF Images 2 Sep](https://developers.cloudflare.com/changelog/post/2026-09-02-images-binding-updates/) · [NN/G 10 guidelines](https://www.nngroup.com/articles/ai-chatbots-design-guidelines/) · [NN/G Humanizing AI](https://www.nngroup.com/articles/humanizing-ai/) · [WCAG 2.2](https://www.w3.org/TR/WCAG22/) · prior: [Astro 7](https://astro.build/blog/astro-7/) · [Workers Static Assets](https://developers.cloudflare.com/workers/static-assets/)
 
 **Also:** [Live Taste Audit](Live-Taste-Audit) · [Taste Log](Taste-Log) · writing bar [UX Writing](UX-Writing)
 

@@ -4,9 +4,13 @@
 
 ## Exec summary
 
-Latest: **2026-09-04 quiet** — no ring flips; tip `94d23920` (SSE/CLS/deps hygiene); upstream Astro **7.3.1** / adapter **14.3.0** / Wrangler **4.129.0** available (hygiene). This week’s three unchanged. Still red: dock clearance, stock case art, identical chips, sitewide aurora, public DoD/WoW chrome.
+Latest: **2026-09-07 quiet** — no ring flips; tip `fe203ddd` (focus/touch + engine/bolt + deps incl. astro 7.2.9 / wrangler 4.127.1); upstream still Astro **7.3.1** / adapter **14.3.0** / Wrangler **4.129.0** (hygiene). CF 4 Sep larger Workers = deploy capacity only. This week’s three unchanged. Still red: dock clearance, stock case art, identical chips, sitewide aurora, public DoD/WoW chrome.
 
 ## Entries
+
+### 2026-09-07 — quiet
+
+No ring flips. Tip `94d23920` → `fe203ddd` (#1154/#1108 focus-visible & touch, #1151/#1139/#1138/#1095 engine/bolt, #1133 astro 7.2.9, #1134 wrangler 4.127.1, Sentry/zod). Live meta `Astro v7.2.9`. Upstream latest unchanged vs 4 Sep note (7.3.1 / 14.3.0 / 4.129.0). CF 4 Sep 64 MiB Workers limit change is eng, not visitor taste. Sara hedged-metrics 90s (7 Sep) = Research only. Live debt unchanged on HTML pass. No Alexander brief.
 
 ### 2026-09-04 — quiet
 
