@@ -3,7 +3,7 @@
 Visitor journey SoT for the personal site: **current (as-is)** and **end-state (to-be)**. Owned by Josephine.
 
 **Live:** https://me.alehar.workers.dev/  
-**Last verified:** 2026-09-01 (Europe/Stockholm)
+**Last verified:** 2026-09-07 (Europe/Stockholm)
 
 ## Exec summary
 
@@ -41,9 +41,9 @@ Verified against live https://me.alehar.workers.dev/ (desktop ~1280 and phone ~3
 ### Cold land on Home
 
 1. Visitor opens `/`.
-2. **First breath:** H1 “Product Manager, Developer Experience at IFS”, short hireable line, **Get in touch** → LinkedIn, quiet line “LinkedIn · replies from me”.
+2. **First breath:** H1 “Product Manager, Developer Experience at IFS”, short hireable line, **Get in touch** → LinkedIn, quiet hint “LinkedIn”.
 3. Chat is a **docked composer** at the bottom (portrait + input). Not full-page. Does not cover the hire CTA on first paint.
-4. Proof block for **IFS Design System** sits in or near the first scroll (“From the first version to IFS Cloud”, up-to metrics, Read the case).
+4. Proof card for **IFS Design System** sits in the first-screen hero (outcome line, up-to metrics, Read the case).
 5. Nav offers Work, Biography, What’s New, Contact (+ external LinkedIn / IFS Blog / GitHub).
 
 **Phone:** identity + hire first; chat docked; not 100dvh talking until they open.
@@ -52,7 +52,7 @@ Verified against live https://me.alehar.workers.dev/ (desktop ~1280 and phone ~3
 
 1. **Read the case** → `/work/ifs-design-system/` (or via `/work/`).
 2. `/work/` features one case card (IFS Design System) and quieter “Earlier work” (copilots, analytics, thesis).
-3. Case page is a PM narrative (problem / approach / outcome + metrics) with LinkedIn hire.
+3. Case page is a PM narrative (problem / approach / outcome + metrics) with LinkedIn hire (aside hint “LinkedIn · replies from me”).
 4. **Gap:** no outbound Zeroheight (or other) proof link on the case itself.
 
 ### Talk to the twin
