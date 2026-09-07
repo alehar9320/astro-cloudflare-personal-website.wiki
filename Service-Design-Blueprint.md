@@ -58,10 +58,10 @@ Verified against live https://me.alehar.workers.dev/ (desktop ~1280 and phone ~3
 ### Talk to the twin
 
 1. Visitor focuses the docked input or opens chat.
-2. A **sheet/panel** expands upward; page behind blurs. Welcome + honest AI line + starter chips.
+2. A tall sheet/panel expands (frosted / backdrop blur); it can obscure H1 and Get in touch. No separate full-page scrim. Welcome + honest AI line + starter chips.
 3. User bubbles (right), assistant bubbles (left), brief thinking, then reply.
 4. **In-chat card** can appear (e.g. IFS Design System + Open). Follow-up chips include LinkedIn.
-5. **Gap:** open chat still a tall overlay that can blur/cover H1 and Get in touch. Rate-limit copy is visitor-visible.
+5. **Gap:** open chat is still a tall frosted panel that can cover H1 and Get in touch. Rate-limit copy is visitor-visible.
 
 ### Hire / Contact
 
