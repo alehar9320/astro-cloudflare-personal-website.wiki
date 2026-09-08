@@ -2,15 +2,15 @@
 
 Living list. Dated. Sourced to SYNTHETIC studies. **For Matt's roadmap, not for filing repo issues.** Do not invent a parallel build queue (that is [issue #617](https://github.com/alehar9320/astro-cloudflare-personal-website/issues/617)). Do not comment on, edit, or reopen issue #800. Overlay `69ca717` stands.
 
-Last updated: 7 September 2026 late evening, CEST.
+Last updated: 8 September 2026 morning, CEST.
 
 ---
 
-## Current (7 Sep 2026 late evening)
+## Current (8 Sep 2026 morning)
 
-Keep shipped title and LinkedIn hire path. Ship densify + **full** twin de-emphasis in parallel (badge-only quiet is **not** enough). Under capacity, densify **case body**: dates+team (Staff **3/6**) → baseline incl. unhedge (**4/6**) → **full** footprint / product-family band (**5/6**). Thin Cloud-scale restatement is **not** a third slice (Staff stays **4/6**). Baseline is the right second slice; full footprint finishes Staff-seat. Unhedge-alone is **not** a Staff first slice (firm 0/6). Home-card dates+team alone is **not** a Staff substitute (firm 1/6). Secondary paths do not substitute. Email+CV conversion-only — do not file.
+Keep shipped title and LinkedIn hire path. Ship densify + **full** twin de-emphasis in parallel (badge-only quiet is **not** enough). Under capacity, densify **case body**: dates+team (Staff **3/6**) → baseline incl. unhedge (**4/6**) → **full** footprint / product-family band (**5/6**). Contact craft is **optional polish after** those open bets (outbound readiness **4/6**; door alone **1/6**; post-stack door still **2/6** — craft not additive). Thin Cloud-scale / unhedge-alone / home-only densify / secondary paths still not substitutes. Email+CV conversion-only — do not file.
 
-Sources: 7 Sep densify footprint-slice· 7 Sep densify baseline-slice· 7 Sep twin-quieting dosage· 7 Sep hedged-metrics / unhedge-first· 4 Sep home-teaser densify· 4 Sep partial densify / minimum· 4 Sep stacked densify + twin· 4 Sep meta-colophon· 3 Sep work-index / earlier-work· 3 Sep biography secondary-path· 2 Sep twin-quieting· 2 Sep densified-case· 2 Sep case-level· 2 Sep mobile, read against 1 Sep and 14 Aug.
+Sources: 8 Sep contact-craft LinkedIn-lock· 7 Sep densify footprint-slice· 7 Sep densify baseline-slice· 7 Sep twin-quieting dosage· 7 Sep hedged-metrics / unhedge-first· 4 Sep home-teaser densify· 4 Sep partial densify / minimum· 4 Sep stacked densify + twin· 4 Sep meta-colophon· 3 Sep work-index / earlier-work· 3 Sep biography secondary-path· 2 Sep twin-quieting· 2 Sep densified-case· 2 Sep case-level· 2 Sep mobile, read against 1 Sep and 14 Aug.
 
 
 | Rec | Status | Notes |
@@ -21,10 +21,17 @@ Sources: 7 Sep densify footprint-slice· 7 Sep densify baseline-slice· 7 Sep tw
 | Email + CV above the fold | **Open (wiki finding)** | Counterfactuals still move conversion; live lock: Hire LinkedIn. Do not file. |
 | Move chatbot below the fold; stop spending “Live” on the model | **Open (wiki finding) — validated 2 Sep; stack 4 Sep; dosage 7 Sep midday** | Full quiet: attention 6→1/6; badge-only still 4/6 steal — not enough. Highest *chrome* lever under LinkedIn lock; ship **full** quiet, not Live-label polish. |
 | Densify IFS Design System case (dates, team, baseline, footprint) | **Open (wiki finding) — validated 2 Sep; sequenced 4 Sep; surface 4 Sep late; unhedge order 7 Sep; baseline slice 7 Sep evening; footprint slice 7 Sep late** | Live Staff 0/6; dates+team **3/6**; +baseline no footprint **4/6**; +thin footprint still **4/6**; full product-family footprint **5/6**; unhedge-alone firm **0/6**; home dates+team firm **1/6**. Under capacity: **case body** dates+team → baseline (incl. drop “up to”) → **full** footprint (not Cloud-scale restatement); home mirror optional. Door still LinkedIn-blocked. Content/roadmap for Matt — not an eng-queue jump. |
+| Contact-page craft under LinkedIn lock | **Open (wiki finding) — optional polish 8 Sep** | Live thin `/contact` door **0/6**, outbound ready **1/6**. Constructed craft door **1/6**, outbound **4/6**; Staff **0/6**. After densify+full twin, door stays **2/6** (craft not additive). Prefer densify + full twin **before** contact polish (**5/6**). Not a packet; do not file email/CV. |
 | Meta/colophon as hire lever | **Not recommended (4 Sep)** | Builder visibility OK; not Staff proof or door opener. |
 | Overlay `69ca717` (mobile-menu frost) | **Standing constraint** | Do not recommend undoing. |
 
 ---
+
+## 8 Sep 2026 morning
+
+Source: [Contact-craft LinkedIn-lock 90s](Study-2026-09-08-Contact-Craft-LinkedIn-Lock-90s).
+
+Contact craft is optional LinkedIn-lock polish (outbound 4/6; door alone 1/6). Not additive after densify+full twin (door stays 2/6). Prefer densify + full twin first. Door still LinkedIn-blocked.
 
 ## 7 Sep 2026 late evening
 
@@ -168,3 +175,5 @@ Source: [Hiring-manager 90s](Study-2026-08-14-Hiring-Manager-90s). Half the sequ
 - Do not treat dropping the twin “Live” badge alone as the chrome ship (attention steal still 4/6; prefer full quiet 5/6).
 - Do not treat dates+team + baseline without footprint as Q-level closed (Staff 4/6; full still 5/6).
 - Do not treat a thin Cloud-scale footprint restatement as the third densify / Staff-finish slice (Staff stays 4/6; full product-family band still 5/6).
+- Do not treat contact-page craft alone as a Staff lever or door unlock (Staff 0/6; door 1/6; no additive door after densify+twin).
+- Do not prioritize contact craft before densify + full twin quieting under capacity.

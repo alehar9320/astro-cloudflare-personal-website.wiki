@@ -47,4 +47,5 @@
 - [7 Sep 2026 — hedged-metrics / unhedge-first 90s](Study-2026-09-07-Hedged-Metrics-Unhedge-90s)
 - [7 Sep 2026 — twin-quieting dosage 90s](Study-2026-09-07-Twin-Quieting-Dosage-90s)
 - [7 Sep 2026 — densify baseline-slice 90s](Study-2026-09-07-Densify-Baseline-Slice-90s)
-* [Footprint-slice 90s](Study-2026-09-07-Densify-Footprint-Slice-90s)
+- [7 Sep 2026 — densify footprint-slice 90s](Study-2026-09-07-Densify-Footprint-Slice-90s)
+- [8 Sep 2026 — contact-craft LinkedIn-lock 90s](Study-2026-09-08-Contact-Craft-LinkedIn-Lock-90s)

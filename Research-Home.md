@@ -2,7 +2,7 @@
 
 **Status:** SYNTHETIC and directional. Not truth. Not visitor copy. Not engineering source of truth. Not the product roadmap ([issue #617](https://github.com/alehar9320/astro-cloudflare-personal-website/issues/617)).
 
-**Last updated:** 7 September 2026 late evening, CEST.
+**Last updated:** 8 September 2026 morning, CEST.
 
 This corpus is a set of constructed hire-path studies against the live personal site [https://me.alehar.workers.dev/](https://me.alehar.workers.dev/). Interviews were authored, not recorded. Counts are a scoring device for sequencing, not statistics.
 
@@ -25,7 +25,7 @@ Writing shape: [Wiki UX writing bar](UX-Writing) — exec summary first; collaps
 | `Study-YYYY-MM-DD-*.md` | Immutable once published, except factual corrections. Label **SYNTHETIC** in the first screen |
 | Local backup packs | `/workspace/research/YYYY-MM-DD-*/` (protocol, participants, transcripts, synthesis) |
 
-Ground live-site claims on a fetch of the visitor host, plus the engineering commit when known. Current live ground: tip `6202bb18` (7 Sep sentinel on live = main HEAD; hire path + twin chrome + work/case content unchanged since `2529091` / `94d2392` / `ed231dd` / `0d75a3c` / `b34ed05b` packs). Freeze line: Overlay 69ca717. Hire LinkedIn.
+Ground live-site claims on a fetch of the visitor host, plus the engineering commit when known. Current live ground: tip `38663e0` (8 Sep main HEAD; hire path + twin chrome + work/case/contact visitor line unchanged vs `6202bb18` / `2529091` / `94d2392` / `ed231dd` / `0d75a3c` / `b34ed05b` packs). Freeze line: Overlay 69ca717. Hire LinkedIn.
 
 ## Studies
 
@@ -47,20 +47,22 @@ Ground live-site claims on a fetch of the visitor host, plus the engineering com
 | 7 Sep 2026 | [Twin-quieting dosage 90s](Study-2026-09-07-Twin-Quieting-Dosage-90s) | Live twin vs **constructed** badge-only vs full quiet | Badge-only enough chrome, or full quiet still required? |
 | 7 Sep 2026 | [Densify baseline-slice 90s](Study-2026-09-07-Densify-Baseline-Slice-90s) | Live case vs dates+team vs +baseline (no footprint) vs full | After dates+team, is baseline enough second slice? |
 | 7 Sep 2026 | [Densify footprint-slice 90s](Study-2026-09-07-Densify-Footprint-Slice-90s) | Live case vs +baseline vs +thin footprint vs +full footprint | After baseline, is thin footprint enough third slice? |
+| 8 Sep 2026 | [Contact-craft LinkedIn-lock 90s](Study-2026-09-08-Contact-Craft-LinkedIn-Lock-90s) | Live thin `/contact` vs **constructed** craft vs craft+densify+full twin quiet | Under LinkedIn lock, is contact craft the next *allowed* door lever? |
 
 ## Current recommendation (one line)
 
-**Keep title + LinkedIn hire lock + overlay 69ca717. Ship densify + full twin quieting in parallel (badge-only quiet is not enough — steal 4/6 vs full quiet 1/6). Under capacity, densify case body: dates+team → baseline incl. unhedge (Staff 3/6→4/6) → full footprint / product-family band (5/6). Thin Cloud-scale restatement is not a third slice (Staff stays 4/6). Unhedge-alone is not a Staff first slice (firm 0/6). Home-card dates+team alone is not a Staff substitute (firm 1/6). Bio/work-index/meta do not substitute. Door LinkedIn-blocked. Email+CV conversion-only — do not file.**
+**Keep title + LinkedIn hire lock + overlay 69ca717. Ship densify + full twin quieting in parallel (badge-only quiet is not enough). Under capacity, densify case body: dates+team → baseline incl. unhedge → full footprint / product-family band. Contact craft is optional LinkedIn-lock polish after those (outbound readiness 4/6; door alone 1/6; no additive door after stack — stays 2/6) — not a Staff lever or door unlock. Thin Cloud-scale / unhedge-alone / home-only densify / bio/work-index/meta still not substitutes. Door LinkedIn-blocked. Email+CV conversion-only — do not file.**
 
-## Live hire path (fact, 7 Sep 2026 late evening)
+## Live hire path (fact, 8 Sep 2026 morning)
 
-Confirmed on home, `/contact`, `/work`, `/work/ifs-design-system` (tip `6202bb18`):
+Confirmed on home, `/contact`, `/work`, `/work/ifs-design-system` (tip `38663e0`; visitor hire line unchanged vs `6202bb18`):
 
 - No `mailto:`
 - No CV / résumé / PDF
 - CTA is LinkedIn (“Get in touch”, “Get in touch on LinkedIn”, “LinkedIn · replies from me”)
 - Chat twin still docked (“Live” · “Alexander's digital twin” · “I can get things wrong.”)
 - Case still thin: “up to” 2x/30x; no dates/team/unhedged baseline/footprint on the case body
+- `/contact` still sparse LinkedIn CTA (no outbound framing / proof chip)
 
 ## Explicitly not this corpus
 
