@@ -2,7 +2,7 @@
 
 **Status:** SYNTHETIC and directional. Not truth. Not visitor copy. Not engineering source of truth. Not the product roadmap ([issue #617](https://github.com/alehar9320/astro-cloudflare-personal-website/issues/617)).
 
-**Last updated:** 8 September 2026 morning, CEST.
+**Last updated:** 8 September 2026 midday, CEST.
 
 This corpus is a set of constructed hire-path studies against the live personal site [https://me.alehar.workers.dev/](https://me.alehar.workers.dev/). Interviews were authored, not recorded. Counts are a scoring device for sequencing, not statistics.
 
@@ -25,7 +25,7 @@ Writing shape: [Wiki UX writing bar](UX-Writing) — exec summary first; collaps
 | `Study-YYYY-MM-DD-*.md` | Immutable once published, except factual corrections. Label **SYNTHETIC** in the first screen |
 | Local backup packs | `/workspace/research/YYYY-MM-DD-*/` (protocol, participants, transcripts, synthesis) |
 
-Ground live-site claims on a fetch of the visitor host, plus the engineering commit when known. Current live ground: tip `38663e0` (8 Sep main HEAD; hire path + twin chrome + work/case/contact visitor line unchanged vs `6202bb18` / `2529091` / `94d2392` / `ed231dd` / `0d75a3c` / `b34ed05b` packs). Freeze line: Overlay 69ca717. Hire LinkedIn.
+Ground live-site claims on a fetch of the visitor host, plus the engineering commit when known. Current live ground: tip `38663e0` (8 Sep main HEAD; hire path + twin chrome + work/case/contact visitor line unchanged vs morning contact-craft / `6202bb18` / `2529091` / `94d2392` / `ed231dd` / `0d75a3c` / `b34ed05b` packs). Freeze line: Overlay 69ca717. Hire LinkedIn.
 
 ## Studies
 
@@ -48,14 +48,15 @@ Ground live-site claims on a fetch of the visitor host, plus the engineering com
 | 7 Sep 2026 | [Densify baseline-slice 90s](Study-2026-09-07-Densify-Baseline-Slice-90s) | Live case vs dates+team vs +baseline (no footprint) vs full | After dates+team, is baseline enough second slice? |
 | 7 Sep 2026 | [Densify footprint-slice 90s](Study-2026-09-07-Densify-Footprint-Slice-90s) | Live case vs +baseline vs +thin footprint vs +full footprint | After baseline, is thin footprint enough third slice? |
 | 8 Sep 2026 | [Contact-craft LinkedIn-lock 90s](Study-2026-09-08-Contact-Craft-LinkedIn-Lock-90s) | Live thin `/contact` vs **constructed** craft vs craft+densify+full twin quiet | Under LinkedIn lock, is contact craft the next *allowed* door lever? |
+| 8 Sep 2026 | [Mobile densify + twin 90s](Study-2026-09-08-Mobile-Densify-Twin-90s) | Live thin mobile vs **constructed** full densify + live twin vs densify + full twin quiet (390×844) | On phone, does densify alone recover Staff? |
 
 ## Current recommendation (one line)
 
-**Keep title + LinkedIn hire lock + overlay 69ca717. Ship densify + full twin quieting in parallel (badge-only quiet is not enough). Under capacity, densify case body: dates+team → baseline incl. unhedge → full footprint / product-family band. Contact craft is optional LinkedIn-lock polish after those (outbound readiness 4/6; door alone 1/6; no additive door after stack — stays 2/6) — not a Staff lever or door unlock. Thin Cloud-scale / unhedge-alone / home-only densify / bio/work-index/meta still not substitutes. Door LinkedIn-blocked. Email+CV conversion-only — do not file.**
+**Keep title + LinkedIn hire lock + overlay 69ca717. Ship densify + full twin quieting in parallel — especially for mobile (badge-only quiet is not enough). On phone, densify alone is fragile (Staff 2/6 under live twin); densify + full twin quiet restores Staff 5/6. Under capacity, densify case body: dates+team → baseline incl. unhedge → full footprint / product-family band. Contact craft is optional LinkedIn-lock polish after those (outbound readiness 4/6; door alone 1/6; no additive door after stack — stays 2/6) — not a Staff lever or door unlock. Thin Cloud-scale / unhedge-alone / home-only densify / bio/work-index/meta still not substitutes. Door LinkedIn-blocked. Email+CV conversion-only — do not file.**
 
-## Live hire path (fact, 8 Sep 2026 morning)
+## Live hire path (fact, 8 Sep 2026 midday)
 
-Confirmed on home, `/contact`, `/work`, `/work/ifs-design-system` (tip `38663e0`; visitor hire line unchanged vs `6202bb18`):
+Confirmed on home, `/contact`, `/work`, `/work/ifs-design-system` (tip `38663e0`; visitor hire line unchanged vs morning / `6202bb18`):
 
 - No `mailto:`
 - No CV / résumé / PDF
