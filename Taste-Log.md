@@ -4,9 +4,13 @@
 
 ## Exec summary
 
-Latest: **2026-09-07 quiet** — no ring flips; tip `fe203ddd` (focus/touch + engine/bolt + deps incl. astro 7.2.9 / wrangler 4.127.1); upstream still Astro **7.3.1** / adapter **14.3.0** / Wrangler **4.129.0** (hygiene). CF 4 Sep larger Workers = deploy capacity only. This week’s three unchanged. Still red: dock clearance, stock case art, identical chips, sitewide aurora, public DoD/WoW chrome.
+Latest: **2026-09-08 quiet** — no ring flips; tip `38663e04` (page-link touch targets + engine/sentinel/docs/tests); live meta still `Astro v7.2.9`; upstream Astro **7.3.1** / adapter **14.3.0** / Wrangler **4.129.1** (hygiene). This week’s three unchanged. Still red: dock clearance, stock case art, identical chips, sitewide aurora, public DoD/WoW chrome. No Alexander brief.
 
 ## Entries
+
+### 2026-09-08 — quiet
+
+No ring flips. Tip `fe203ddd` → `38663e04` (#1179 Palette page-link touch targets, #1178 engine release-markdown, #1152 Sentinel release-summary validation, #1159 visitor-changelog tests, #1182 JSDoc). Live meta `Astro v7.2.9`. Upstream Wrangler **4.129.1** (patch bump from 4.129.0); Astro/adapter latest unchanged. No new Astro release blog; CF Workers changelog quiet for visitor taste since 4 Sep. NN/G disclosure / anti-humanizing still supports closed-dock AI label as Trial. Sara contact-craft 90s (8 Sep) = Research only. Live debt unchanged on HTML pass. No Alexander brief.
 
 ### 2026-09-07 — quiet
 
