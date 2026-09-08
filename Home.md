@@ -80,7 +80,8 @@ Weekly PostHog snapshot of the live host. Production only. Not a roadmap.
 | [docs/inspirations.md](https://github.com/alehar9320/astro-cloudflare-personal-website/blob/main/docs/inspirations.md) | Reference personal sites (taste, not queue) |
 | [SECURITY.md](https://github.com/alehar9320/astro-cloudflare-personal-website/blob/main/SECURITY.md) | Vulnerability reports via LinkedIn |
 | [CHANGELOG.md](https://github.com/alehar9320/astro-cloudflare-personal-website/blob/main/CHANGELOG.md) | Stub only — do not maintain; Releases are canonical |
-| [Tech Radar](Tech-Radar) | ThoughtWorks-style Adopt / Trial / Assess / Hold for the live stack. Free-only + OSS personal-use. Sweep 2026-09-01 CEST. Distinct from [Taste Radar](Taste-Radar). |
+| [Tech Radar](Tech-Radar) | ThoughtWorks-style Adopt / Trial / Assess / Hold for the live stack. Free-only + OSS personal-use. Sweep 2026-09-07 CEST. Distinct from [Taste Radar](Taste-Radar). |
+| [Weekly Lighthouse (7 Sep 2026)](Weekly-Lighthouse-2026-09-07) | Lab + field perf snapshot for prod tip. Standing FAIL still #888 / #889 / #890. Map link only — not a roadmap. |
 | GitHub Releases | Canonical changelog (`/whats-new/` is the visitor rewrite) |
 
 **Production:** Cloudflare Workers only ([ADR 0001](https://github.com/alehar9320/astro-cloudflare-personal-website/blob/main/docs/adr/0001-cloudflare-production-render-jules.md)). Render is the Jules test env, not failover.
