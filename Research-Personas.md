@@ -4,7 +4,7 @@
 
 ## Exec summary
 
-**SYNTHETIC** personas used across research packs. Use them to avoid reusing the same invented voices. Primary audience remains **hiring managers and technical recruiters** evaluating https://me.alehar.workers.dev/ in ~90 seconds. Modal read on live site (as of 8 Sep 2026 midday): **Senior PM, DevEx / platform**, title trusted; Staff+ blocked by thin *live* case proof (dates+team Staff 3/6; +baseline 4/6; +thin footprint still 4/6; full densify / product-family footprint / stack 5/6 desktop; on phone densify under live twin only 2/6 — needs full twin quiet for 5/6; unhedge-alone firm 0/6; home dates+team firm 1/6; bio/work-index/meta/contact craft do not substitute for Staff); twin chrome validated (full quiet 6→1/6; badge-only still 4/6 steal; mobile densify fragile without it); stack door only 2/6; contact craft helps outbound (4/6) but door alone 1/6; hire still blocked without packet (LinkedIn-only).
+**SYNTHETIC** personas used across research packs. Use them to avoid reusing the same invented voices. Primary audience remains **hiring managers and technical recruiters** evaluating https://me.alehar.workers.dev/ in ~90 seconds. Modal read on live site (as of 8 Sep 2026 evening): **Senior PM, DevEx / platform**, title trusted; Staff+ blocked by thin *live* case proof (dates+team Staff 3/6; +baseline 4/6; +thin footprint still 4/6; full densify / product-family footprint / stack 5/6 desktop; on phone densify under live twin only 2/6 — needs full twin quiet for 5/6; Principal-band overlay firm Principal only 1/6 (soft 2/6) — stop densify at Staff; unhedge-alone firm 0/6; home dates+team firm 1/6; bio/work-index/meta/contact craft do not substitute for Staff); twin chrome validated (full quiet 6→1/6; badge-only still 4/6 steal; mobile densify fragile without it); stack door only 2/6; contact craft helps outbound (4/6) but door alone 1/6; hire still blocked without packet (LinkedIn-only).
 
 ## Hard locks
 
@@ -14,7 +14,7 @@
 
 ## Current recommendation
 
-Keep studying against **HM + tech recruiter** on home, mobile chrome, and **case proof**. Bio, work-index, meta/colophon, unhedge-alone, badge-only twin quiet, contact craft, and mobile densify-alone checked — not Staff/door substitutes (mobile densify alone Staff only 2/6). Partial densify: sequence **case body** dates+team (3/6) → baseline incl. unhedge (4/6) → **full** footprint / product-family band (5/6 desktop; 5/6 mobile with full twin quiet; thin Cloud-scale restatement no lift); home mirror optional (not a Staff substitute). Twin chrome: ship **full** quiet with densify for mobile, not Live-label polish. Contact craft: optional after densify+twin. Stack + mobile densify confirm densify + twin are parallel, not door openers. Do not expand into “curious visitors” as a hire-conversion sample. Refresh this page when a new study adds a cast.
+Keep studying against **HM + tech recruiter** on home, mobile chrome, and **case proof**. Bio, work-index, meta/colophon, unhedge-alone, badge-only twin quiet, contact craft, and mobile densify-alone checked — not Staff/door substitutes (mobile densify alone Staff only 2/6). Partial densify: sequence **case body** dates+team (3/6) → baseline incl. unhedge (4/6) → **full** footprint / product-family band (5/6 desktop; 5/6 mobile with full twin quiet; thin Cloud-scale restatement no lift); home mirror optional (not a Staff substitute). **Stop densify at Staff** — Principal-band fields are not the next bet (firm Principal 1/6). Twin chrome: ship **full** quiet with densify for mobile, not Live-label polish. Contact craft: optional after densify+twin. Stack + mobile densify confirm densify + twin are parallel, not door openers. Do not expand into “curious visitors” as a hire-conversion sample. Refresh this page when a new study adds a cast.
 
 ## Casts by study
 
@@ -38,13 +38,14 @@ Keep studying against **HM + tech recruiter** on home, mobile chrome, and **case
 | [7 Sep 2026 densify footprint-slice](Study-2026-09-07-Densify-Footprint-Slice-90s) | 6 | Mira Santos, Felix Andersson, Denise Okoro, Hugo Brandt, Amira Khalil, Cole Brennan |
 | [8 Sep 2026 contact-craft](Study-2026-09-08-Contact-Craft-LinkedIn-Lock-90s) | 6 | Sabine Ortiz, Dmitri Volkov, Keira Walsh, Anton Lindberg, Maya Okonkwo, Julian Reyes |
 | [8 Sep 2026 mobile densify + twin](Study-2026-09-08-Mobile-Densify-Twin-90s) | 6 | Ingrid Solberg, Marcus Chen, Fatima Rahman, Leo Hartmann, Priya Desai, Noah Keller |
+| [8 Sep 2026 Principal-bar](Study-2026-09-08-Principal-Bar-90s) | 6 | Astrid Holmberg, Jamal Okeke, Sofia Lindström, Erik Vass, Naomi Patel, Chris Bergman |
 
 ## Shared jobs-to-be-done (directional)
 
 | JTBD | Evidence |
 | --- | --- |
 | Place the person in 10s | Title now works (Sep 1 + Sep 2+) |
-| Trust one inspectable proof | Homepage 2x/30x helps; live case thin for Staff+ (0/6); case dates+team 3/6; +baseline 4/6; +thin footprint still 4/6; unhedge-alone firm 0/6; home dates+team firm 1/6; densified mock / full footprint / stack Staff 5/6 desktop; on phone densify under live twin only 2/6 (needs full twin quiet for 5/6); live bio, work-index, and meta paths still Staff 0/6; meta can tax (4/6) |
+| Trust one inspectable proof | Homepage 2x/30x helps; live case thin for Staff+ (0/6); case dates+team 3/6; +baseline 4/6; +thin footprint still 4/6; unhedge-alone firm 0/6; home dates+team firm 1/6; densified mock / full footprint / stack Staff 5/6 desktop; on phone densify under live twin only 2/6 (needs full twin quiet for 5/6); Principal-band overlay firm Principal only 1/6; live bio, work-index, and meta paths still Staff 0/6; meta can tax (4/6) |
 | Start a hire loop | Structurally blocked without email/CV; LinkedIn is chase-only (door 0–2/6 even under quiet-twin / densified / stack / contact-craft mocks); craft helps outbound wording (4/6) not scheduling |
 | Avoid bot as hire channel | 0/8 + 0/6×… used twin to hire; full quiet helps *attention* (6→1/6); badge-only still steals 4/6; not a hire channel; `/this-site/` clarifies AI |
 
@@ -59,4 +60,4 @@ Keep studying against **HM + tech recruiter** on home, mobile chrome, and **case
 
 </details>
 
-Last updated: 8 September 2026 midday, CEST. Owner: Sara.
+Last updated: 8 September 2026 evening, CEST. Owner: Sara.
