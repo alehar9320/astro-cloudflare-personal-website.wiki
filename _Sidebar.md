@@ -51,3 +51,4 @@
 - [8 Sep 2026 — contact-craft LinkedIn-lock 90s](Study-2026-09-08-Contact-Craft-LinkedIn-Lock-90s)
 - [8 Sep 2026 — mobile densify + twin 90s](Study-2026-09-08-Mobile-Densify-Twin-90s)
 - [8 Sep 2026 — Principal-bar evidence 90s](Study-2026-09-08-Principal-Bar-90s)
+- [8 Sep 2026 — LinkedIn-first handoff 90s](Study-2026-09-08-LinkedIn-First-Handoff-90s)
