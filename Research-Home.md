@@ -2,7 +2,7 @@
 
 **Status:** SYNTHETIC and directional. Not truth. Not visitor copy. Not engineering source of truth. Not the product roadmap ([issue #617](https://github.com/alehar9320/astro-cloudflare-personal-website/issues/617)).
 
-**Last updated:** 8 September 2026 late evening, CEST.
+**Last updated:** 9 September 2026 morning, CEST.
 
 This corpus is a set of constructed hire-path studies against the live personal site [https://me.alehar.workers.dev/](https://me.alehar.workers.dev/). Interviews were authored, not recorded. Counts are a scoring device for sequencing, not statistics.
 
@@ -25,7 +25,7 @@ Writing shape: [Wiki UX writing bar](UX-Writing) — exec summary first; collaps
 | `Study-YYYY-MM-DD-*.md` | Immutable once published, except factual corrections. Label **SYNTHETIC** in the first screen |
 | Local backup packs | `/workspace/research/YYYY-MM-DD-*/` (protocol, participants, transcripts, synthesis) |
 
-Ground live-site claims on a fetch of the visitor host, plus the engineering commit when known. Current live ground: tip `38663e0` (8 Sep main HEAD; hire path + twin chrome + work/case/contact visitor line unchanged vs evening Principal-bar / midday mobile densify / morning contact-craft packs). Freeze line: Overlay 69ca717. Hire LinkedIn.
+Ground live-site claims on a fetch of the visitor host, plus the engineering commit when known. Current live ground: tip `903d441` (9 Sep main HEAD; hire path + twin chrome + work/case/contact visitor line unchanged vs 8 Sep late evening packs — still thin case, Live twin, LinkedIn hire). Freeze line: Overlay 69ca717. Hire LinkedIn.
 
 ## Studies
 
@@ -51,14 +51,15 @@ Ground live-site claims on a fetch of the visitor host, plus the engineering com
 | 8 Sep 2026 | [Mobile densify + twin 90s](Study-2026-09-08-Mobile-Densify-Twin-90s) | Live thin mobile vs **constructed** full densify + live twin vs densify + full twin quiet (390×844) | On phone, does densify alone recover Staff? |
 | 8 Sep 2026 | [Principal-bar evidence 90s](Study-2026-09-08-Principal-Bar-90s) | Live thin vs **constructed** Staff stack (densify + full twin quiet) vs stack + Principal-band overlay | After Staff recovery, does Principal-band on-page proof clear Principal? |
 | 8 Sep 2026 | [LinkedIn-first handoff 90s](Study-2026-09-08-LinkedIn-First-Handoff-90s) | **Constructed** LinkedIn profile skim → live thin site vs → **constructed** Staff stack | Does LI→site inbound change Staff / densify+twin sequencing? |
+| 9 Sep 2026 | [Principal packet-gate 90s](Study-2026-09-09-Principal-Packet-Gate-90s) | Staff stack only vs + thin LI notes vs + **constructed** full interview-prep packet | After Staff, does a packet clear Principal better than more densify? |
 
 ## Current recommendation (one line)
 
-**Keep title + LinkedIn hire lock + overlay 69ca717. Ship densify + full twin quieting in parallel — especially for mobile (badge-only quiet is not enough; densify alone on phone Staff only 2/6). LinkedIn-first inbound fills placement but does not substitute for densify (LI→thin Staff 0/6). Under capacity, densify case body: dates+team → baseline incl. unhedge → full footprint / product-family band. Stop densify at the Staff band — Principal-band on-page proof barely moves Principal (firm 1/6; soft 2/6); Principal stays interview/packet-gated. Contact craft is optional LinkedIn-lock polish after densify + twin (outbound 4/6; door alone 1/6; not additive post-stack). Thin Cloud-scale / unhedge-alone / home-only densify / bio/work-index/meta / LinkedIn profile tenure still not substitutes. Door LinkedIn-blocked. Email+CV conversion-only — do not file.**
+**Keep title + LinkedIn hire lock + overlay 69ca717. Ship densify + full twin quieting in parallel — especially for mobile (badge-only quiet is not enough; densify alone on phone Staff only 2/6). LinkedIn-first inbound fills placement but does not substitute for densify (LI→thin Staff 0/6). Under capacity, densify case body: dates+team → baseline incl. unhedge → full footprint / product-family band. Stop densify at the Staff band — Principal-band on-page proof barely moves Principal (firm 1/6; soft 2/6). Principal stays interview/packet-gated: full prep packet moves firm Principal 2/6 and soft/panel-ready 4/6; thin LinkedIn+link notes are not enough (0/6). Contact craft is optional LinkedIn-lock polish after densify + twin (outbound 4/6; door alone 1/6; not additive post-stack). Thin Cloud-scale / unhedge-alone / home-only densify / bio/work-index/meta / LinkedIn profile tenure still not substitutes. Door LinkedIn-blocked. Email+CV conversion-only — do not file.**
 
-## Live hire path (fact, 8 Sep 2026 late evening)
+## Live hire path (fact, 9 Sep 2026 morning)
 
-Confirmed on home, `/contact`, `/work`, `/work/ifs-design-system` (tip `38663e0`; visitor hire line unchanged vs evening Principal-bar / midday / morning):
+Confirmed on home, `/contact`, `/work`, `/work/ifs-design-system` (tip `903d441`; visitor hire line unchanged vs 8 Sep late evening):
 
 - No `mailto:`
 - No CV / résumé / PDF
