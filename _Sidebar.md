@@ -55,3 +55,4 @@
 - [9 Sep 2026 — Principal packet-gate 90s](Study-2026-09-09-Principal-Packet-Gate-90s)
 - [9 Sep 2026 — above-the-fold densify packing 90s](Study-2026-09-09-Above-Fold-Densify-Packing-90s)
 - [9 Sep 2026 — first-screen densify minimum 90s](Study-2026-09-09-First-Screen-Densify-Minimum-90s)
+- [9 Sep 2026 — first-screen densify baseline-slice 90s](Study-2026-09-09-First-Screen-Baseline-Slice-90s)
