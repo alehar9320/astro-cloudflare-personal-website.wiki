@@ -71,8 +71,8 @@ Weekly PostHog snapshot of the live host. Production only. Not a roadmap.
 
 | Doc | Role |
 | --- | --- |
-| [README.md](https://github.com/alehar9320/astro-cloudflare-personal-website/blob/main/README.md) | Human front door: what this is, how to run, how prod deploys |
-| [AGENTS.md](https://github.com/alehar9320/astro-cloudflare-personal-website/blob/main/AGENTS.md) | AI / agent source of truth |
+| [README.md](https://github.com/alehar9320/astro-cloudflare-personal-website/blob/main/README.md) | Human front door: what this is, how to run, how prod deploys. **On main lags live product** (generic Features; Cloudflare badge still Pages; Deployment still reads Render as a second host). Honesty drafts: [#1197](https://github.com/alehar9320/astro-cloudflare-personal-website/pull/1197) badge→Workers, [#1212](https://github.com/alehar9320/astro-cloudflare-personal-website/pull/1212) Render Jules-only (ADR 0001). |
+| [AGENTS.md](https://github.com/alehar9320/astro-cloudflare-personal-website/blob/main/AGENTS.md) | AI / agent source of truth. **On main stack line still says Astro (v4+)** while `package.json` / live tip are Astro 7.2.x — draft [#996](https://github.com/alehar9320/astro-cloudflare-personal-website/pull/996). |
 | [docs/](https://github.com/alehar9320/astro-cloudflare-personal-website/tree/main/docs) | Engineering docs folder (ADRs, MCP, Zod, inspirations). No `docs/README.md` on main; index draft [#911](https://github.com/alehar9320/astro-cloudflare-personal-website/pull/911) closed unmerged 5 Sep — do not reopen |
 | [ADR 0001](https://github.com/alehar9320/astro-cloudflare-personal-website/blob/main/docs/adr/0001-cloudflare-production-render-jules.md) | Cloudflare Workers = prod; Render = Jules test only |
 | [docs/mcp.md](https://github.com/alehar9320/astro-cloudflare-personal-website/blob/main/docs/mcp.md) | MCP setup (`astro-docs`, `render`, `context7`) |
