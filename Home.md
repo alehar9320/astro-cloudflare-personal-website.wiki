@@ -55,7 +55,7 @@ Directional, **SYNTHETIC** hire-path studies. Discovery input when present. Not 
 - [Personas](Research-Personas) — living cast map
 
 <details>
-<summary>Study index (24 pages, Aug–Sep 2026)</summary>
+<summary>Study index (25 pages, Aug–Sep 2026)</summary>
 
 - [14 Aug 2026 hiring-manager 90s](Study-2026-08-14-Hiring-Manager-90s)
 - [1 Sep 2026 post-retitle 90s](Study-2026-09-01-Post-Retitle-90s)
@@ -81,10 +81,11 @@ Directional, **SYNTHETIC** hire-path studies. Discovery input when present. Not 
 - [9 Sep 2026 above-the-fold densify packing 90s](Study-2026-09-09-Above-Fold-Densify-Packing-90s)
 - [9 Sep 2026 first-screen densify minimum 90s](Study-2026-09-09-First-Screen-Densify-Minimum-90s)
 - [9 Sep 2026 first-screen densify baseline-slice 90s](Study-2026-09-09-First-Screen-Baseline-Slice-90s)
+- [10 Sep 2026 first-screen densify footprint-slice 90s](Study-2026-09-10-First-Screen-Footprint-Slice-90s)
 
 </details>
 
-**Current recommendation (9 Sep 2026 late evening CEST):** Keep title + LinkedIn hire lock + overlay 69ca717. Ship densify + **full** twin quieting in parallel — **especially for mobile** (badge-only quiet is not enough; densify alone on phone Staff only 2/6). When shipping densify, **pack fields into the case first screen / TL;DR** (body-only densify Staff only 2/6; **full** first-screen pack 5/6). Staff-seat needs the full pack above the fold — dates+team alone in TL;DR is firm Staff only 3/6 (capacity-first, not Staff-done); correctly placed dates+team (3/6) beats body-only full densify (2/6). LinkedIn-first inbound fills placement but does not substitute for densify (LI→thin Staff 0/6). Under capacity, densify **case body in the hero/TL;DR**: dates+team (3/6) → **baseline incl. unhedge still in TL;DR (4/6, packing-preserved)** → **full** footprint / product-family band (5/6 desktop; 5/6 mobile with full twin quiet) — land each slice above the fold as capacity allows. **Stop densify at Staff** — Principal-band on-page proof barely moves Principal (firm 1/6; soft 2/6). Principal stays interview/packet-gated: full prep packet firm 2/6 / soft 4/6; thin LinkedIn+link notes not enough (0/6). Contact craft is optional polish after densify + twin (outbound 4/6; door alone 1/6; not additive post-stack). Thin Cloud-scale / unhedge-alone / home-only densify / LinkedIn profile tenure / bio/work-index/meta still not substitutes. Door LinkedIn-blocked. Email+CV conversion-only — do not file.
+**Current recommendation (10 Sep 2026 morning CEST):** Keep title + LinkedIn hire lock + overlay 69ca717. Ship densify + **full** twin quieting in parallel — **especially for mobile** (badge-only quiet is not enough; densify alone on phone Staff only 2/6). When shipping densify, **pack fields into the case first screen / TL;DR** (body-only densify Staff only 2/6; **full** first-screen pack 5/6). Staff-seat needs the full pack above the fold — dates+team alone in TL;DR is firm Staff only 3/6 (capacity-first, not Staff-done); correctly placed dates+team (3/6) beats body-only full densify (2/6). LinkedIn-first inbound fills placement but does not substitute for densify (LI→thin Staff 0/6). Under capacity, densify **case body in the hero/TL;DR**: dates+team (3/6) → **baseline incl. unhedge still in TL;DR (4/6, packing-preserved)** → **full** product-family footprint still above the fold (5/6 desktop; 5/6 mobile with full twin quiet; thin Cloud-scale FP in hero still 4/6) — land each slice above the fold as capacity allows. **Stop densify at Staff** — Principal-band on-page proof barely moves Principal (firm 1/6; soft 2/6). Principal stays interview/packet-gated: full prep packet firm 2/6 / soft 4/6; thin LinkedIn+link notes not enough (0/6). Contact craft is optional polish after densify + twin (outbound 4/6; door alone 1/6; not additive post-stack). Thin Cloud-scale / unhedge-alone / home-only densify / LinkedIn profile tenure / bio/work-index/meta still not substitutes. Door LinkedIn-blocked. Email+CV conversion-only — do not file.
 
 ## Analytics (Vicky)
 
