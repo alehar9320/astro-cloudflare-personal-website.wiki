@@ -55,7 +55,7 @@ Directional, **SYNTHETIC** hire-path studies. Discovery input when present. Not 
 - [Personas](Research-Personas) — living cast map
 
 <details>
-<summary>Study index (25 pages, Aug–Sep 2026)</summary>
+<summary>Study index (26 pages, Aug–Sep 2026)</summary>
 
 - [14 Aug 2026 hiring-manager 90s](Study-2026-08-14-Hiring-Manager-90s)
 - [1 Sep 2026 post-retitle 90s](Study-2026-09-01-Post-Retitle-90s)
@@ -82,6 +82,7 @@ Directional, **SYNTHETIC** hire-path studies. Discovery input when present. Not 
 - [9 Sep 2026 first-screen densify minimum 90s](Study-2026-09-09-First-Screen-Densify-Minimum-90s)
 - [9 Sep 2026 first-screen densify baseline-slice 90s](Study-2026-09-09-First-Screen-Baseline-Slice-90s)
 - [10 Sep 2026 first-screen densify footprint-slice 90s](Study-2026-09-10-First-Screen-Footprint-Slice-90s)
+- [10 Sep 2026 home→case entry under twin chrome 90s](Study-2026-09-10-Home-Case-Entry-Twin-90s)
 
 </details>
 

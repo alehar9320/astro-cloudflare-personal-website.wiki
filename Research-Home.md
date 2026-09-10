@@ -2,7 +2,7 @@
 
 **Status:** SYNTHETIC and directional. Not truth. Not visitor copy. Not engineering source of truth. Not the product roadmap ([issue #617](https://github.com/alehar9320/astro-cloudflare-personal-website/issues/617)).
 
-**Last updated:** 10 September 2026 morning, CEST.
+**Last updated:** 10 September 2026 midday, CEST.
 
 This corpus is a set of constructed hire-path studies against the live personal site [https://me.alehar.workers.dev/](https://me.alehar.workers.dev/). Interviews were authored, not recorded. Counts are a scoring device for sequencing, not statistics.
 
@@ -25,7 +25,7 @@ Writing shape: [Wiki UX writing bar](UX-Writing) — exec summary first; collaps
 | `Study-YYYY-MM-DD-*.md` | Immutable once published, except factual corrections. Label **SYNTHETIC** in the first screen |
 | Local backup packs | `/workspace/research/YYYY-MM-DD-*/` (protocol, participants, transcripts, synthesis) |
 
-Ground live-site claims on a fetch of the visitor host, plus the engineering commit when known. Current live ground: tip `903d441` (9 Sep main HEAD; hire path + twin chrome + work/case/contact visitor line unchanged vs midday pack — still thin case, Live twin, LinkedIn hire). Freeze line: Overlay 69ca717. Hire LinkedIn.
+Ground live-site claims on a fetch of the visitor host, plus the engineering commit when known. Current live ground: tip `903d441` (9 Sep main HEAD; hire path + twin chrome + work/case/contact visitor line unchanged vs morning pack — still thin case, Live twin, LinkedIn hire). Freeze line: Overlay 69ca717. Hire LinkedIn.
 
 ## Studies
 
@@ -56,19 +56,21 @@ Ground live-site claims on a fetch of the visitor host, plus the engineering com
 | 9 Sep 2026 | [First-screen densify minimum 90s](Study-2026-09-09-First-Screen-Densify-Minimum-90s) | Live thin + quiet twin vs **constructed** dates+team in TL;DR vs **constructed** full first-screen pack | Under capacity, is dates+team in first screen enough for Staff? |
 | 9 Sep 2026 | [First-screen densify baseline-slice 90s](Study-2026-09-09-First-Screen-Baseline-Slice-90s) | Live thin + quiet twin vs **constructed** dates+team in TL;DR vs **constructed** dates+team+baseline in TL;DR (no footprint) | Under first-screen packing, is baseline-in-TL;DR still the right capacity second slice? |
 | 10 Sep 2026 | [First-screen densify footprint-slice 90s](Study-2026-09-10-First-Screen-Footprint-Slice-90s) | Live thin + quiet twin vs **constructed** baseline-in-TL;DR vs +thin FP first screen vs +full product-family FP first screen | Under first-screen packing, is thin footprint enough third slice? |
+| 10 Sep 2026 | [Home→case entry under twin chrome 90s](Study-2026-09-10-Home-Case-Entry-Twin-90s) | Live home + Live twin vs **constructed** full twin quiet vs quiet + home densify vs live twin + home densify | Does twin quiet unlock home→case entry — does home densify substitute? |
 
 ## Current recommendation (one line)
 
-**Keep title + LinkedIn hire lock + overlay 69ca717. Ship densify + full twin quieting in parallel — especially for mobile (badge-only quiet is not enough; densify alone on phone Staff only 2/6). When shipping densify, pack fields into the case first screen / TL;DR (body-only densify Staff only 2/6; full first-screen pack 5/6). Staff-seat bar needs the **full** pack above the fold — dates+team alone in TL;DR is only firm Staff 3/6 (capacity-first slice, not Staff-done); correctly placed dates+team (3/6) still beats body-only full densify (2/6). Under capacity + packing: dates+team in TL;DR (3/6) → baseline incl. unhedge still in TL;DR (4/6) → **full product-family footprint still above the fold (5/6)** — packing preserves the 7 Sep sequence; thin Cloud-scale FP in the hero still adds 0 Staff (stays 4/6). LinkedIn-first inbound fills placement but does not substitute for densify (LI→thin Staff 0/6). Stop densify at the Staff band — Principal-band on-page proof barely moves Principal (firm 1/6; soft 2/6). Principal stays interview/packet-gated: full prep packet moves firm Principal 2/6 and soft/panel-ready 4/6; thin LinkedIn+link notes are not enough (0/6). Contact craft is optional LinkedIn-lock polish after densify + twin (outbound 4/6; door alone 1/6; not additive post-stack). Thin Cloud-scale / unhedge-alone / home-only densify / bio/work-index/meta / LinkedIn profile tenure still not substitutes. Door LinkedIn-blocked. Email+CV conversion-only — do not file.**
+**Keep title + LinkedIn hire lock + overlay 69ca717. Ship densify + full twin quieting in parallel — especially for mobile, and because quiet also unlocks home→case entry (live twin entry 2/6 → full quiet 5/6; home densify under twin only 3/6 and adds 0 entry after quiet). When shipping densify, pack fields into the case first screen / TL;DR (body-only densify Staff only 2/6; full first-screen pack 5/6). Staff-seat bar needs the full pack above the fold — dates+team alone in TL;DR is only firm Staff 3/6 (capacity-first slice, not Staff-done); correctly placed dates+team (3/6) still beats body-only full densify (2/6). Under capacity + packing: dates+team in TL;DR (3/6) → baseline incl. unhedge still in TL;DR (4/6) → full product-family footprint still above the fold (5/6) — packing preserves the 7 Sep sequence; thin Cloud-scale FP in the hero still adds 0 Staff (stays 4/6). Home densify is not an entry or Staff substitute (prefer home densify instead of case densify 0/6). LinkedIn-first inbound fills placement but does not substitute for densify (LI→thin Staff 0/6). Stop densify at the Staff band — Principal-band on-page proof barely moves Principal (firm 1/6; soft 2/6). Principal stays interview/packet-gated: full prep packet moves firm Principal 2/6 and soft/panel-ready 4/6; thin LinkedIn+link notes are not enough (0/6). Contact craft is optional LinkedIn-lock polish after densify + twin (outbound 4/6; door alone 1/6; not additive post-stack). Thin Cloud-scale / unhedge-alone / home-only densify / bio/work-index/meta / LinkedIn profile tenure still not substitutes. Door LinkedIn-blocked. Email+CV conversion-only — do not file.**
 
-## Live hire path (fact, 10 Sep 2026 morning)
+## Live hire path (fact, 10 Sep 2026 midday)
 
-Confirmed on home, `/contact`, `/work`, `/work/ifs-design-system` (tip `903d441`; visitor hire line unchanged vs evening pack):
+Confirmed on home, `/contact`, `/work`, `/work/ifs-design-system` (tip `903d441`; visitor hire line unchanged vs morning pack):
 
 - No `mailto:`
 - No CV / résumé / PDF
 - CTA is LinkedIn (“Get in touch”, “Get in touch on LinkedIn”, “LinkedIn · replies from me”)
 - Chat twin still docked (“Live” · “Alexander's digital twin” · “I can get things wrong.”)
+- Home still offers “Read the case” into a thin DS case
 - Case still thin: “up to” 2x/30x; no dates/team/unhedged baseline/footprint on the case body
 - `/contact` still sparse LinkedIn CTA (no outbound framing / proof chip)
 

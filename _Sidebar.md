@@ -57,3 +57,4 @@
 - [9 Sep 2026 — first-screen densify minimum 90s](Study-2026-09-09-First-Screen-Densify-Minimum-90s)
 - [9 Sep 2026 — first-screen densify baseline-slice 90s](Study-2026-09-09-First-Screen-Baseline-Slice-90s)
 - [10 Sep 2026 — first-screen densify footprint-slice 90s](Study-2026-09-10-First-Screen-Footprint-Slice-90s)
+- [10 Sep 2026 — home→case entry under twin chrome 90s](Study-2026-09-10-Home-Case-Entry-Twin-90s)
