@@ -1,11 +1,11 @@
 # Taste Radar
 
-**Owner:** Sage (Thought Leader) · **Updated:** 2026-09-09 · Live tip `903d4412`  
+**Owner:** Sage (Thought Leader) · **Updated:** 2026-09-10 · Live tip `903d4412`  
 One-line role: current Adopt / Trial / Assess / Hold + this week’s max-3 for https://me.alehar.workers.dev/
 
 ## Exec summary
 
-**Quiet** vs 2026-09-08. No ring flips. Tip moved `38663e04` → `903d4412` (#1177 Bolt chat follow-ups scan; #1202 footer site-stats → OKR — eng/chrome nav, not taste/ring). Live generator meta still `Astro v7.2.9`. Upstream latest Astro **7.3.2** / `@astrojs/cloudflare` **14.3.1** / Wrangler **4.130.0** (was 7.3.1 / 14.3.0 / 4.129.1; site pins still on 7.2.9 path) — hygiene only. No new Astro feature blog beyond 7.3; CF Workers changelog quiet for visitor taste. NN/G [5 dimensions](https://www.nngroup.com/articles/dimensions-of-ai-chatbots/) reinforces identity transparency + human handoff (closed-dock AI label stays Trial; LinkedIn hire handoff stays Adopt). Sara’s 9 Sep Principal packet-gate study is Research, not a ring flip. P0/P1 debt still live on HTML pass.
+**Quiet** vs 2026-09-09. No ring flips. Tip still `903d4412` (ahead 0 on main since yesterday). Live generator meta still `Astro v7.2.9`. Upstream latest unchanged: Astro **7.3.2** / `@astrojs/cloudflare` **14.3.1** / Wrangler **4.130.0** — hygiene only. No new Astro feature blog beyond 7.3 (8 Sep Evil Martians Gatsby→Astro migration is eng story, not visitor taste). CF Workers platform changelog still quiet for Sep (latest heading seen 2026-08-28). NN/G AI-topic index still supports closed-dock AI label (Trial) + LinkedIn hire handoff (Adopt); no ring flip. Sara’s 10 Sep first-screen footprint-slice 90s = Research only. P0/P1 debt still live on HTML pass.
 
 | # | This week | Own |
 |---|---|---|
@@ -36,9 +36,9 @@ Hand material changes to **Nick**. Advise only — no implement/merge. Radar doe
 
 ## Live debt (still red @ HTML pass)
 
-1. Dock clearance craft rule still open (prior 900px occlusion; overnight PRs did not close it)  
+1. Dock clearance craft rule still open (prior 900px occlusion; no PR closed it)  
 2. Collapsed dock is “Message…” with no AI label (`aria-label="Open chat"` on toggle only)  
-3. Chips identical across pages · aurora sitewide · case still `stock-2.jpg` · public DoD/WoW chrome still in footer (#1202 routes click to OKR; does not retire chrome)  
+3. Chips identical across pages · aurora sitewide · case still `stock-2.jpg` · public DoD/WoW chrome still in footer  
 
 <details>
 <summary>How to read rings</summary>
@@ -112,7 +112,7 @@ Rings are for **this site**, not the industry in general.
 
 **Don’t:** add public email/CV · rip out bottom chat · retitle away from PM/DevEx · ship Prism/aurora/glass farms · treat Agents SDK / Cloudflare OS as the brand · chase soft-nav Search this week.
 
-**Sources:** live HTML pass 2026-09-09 (home / work / IFS case / biography / contact) · tip `903d4412` · [astro@7.3.2](https://www.npmjs.com/package/astro) · [Astro 7.3 blog](https://astro.build/blog/astro-730/) · [@astrojs/cloudflare@14.3.1](https://www.npmjs.com/package/@astrojs/cloudflare) · [wrangler@4.130.0](https://www.npmjs.com/package/wrangler) · [CF Workers platform changelog](https://developers.cloudflare.com/workers/platform/changelog/) · [NN/G 5 dimensions](https://www.nngroup.com/articles/dimensions-of-ai-chatbots/) · [NN/G site AI chatbot](https://www.nngroup.com/articles/site-ai-chatbot/) · [NN/G Humanizing AI](https://www.nngroup.com/articles/humanizing-ai/) · [WCAG 2.2](https://www.w3.org/TR/WCAG22/) · prior: [Astro 7](https://astro.build/blog/astro-7/) · [Workers Static Assets](https://developers.cloudflare.com/workers/static-assets/)
+**Sources:** live HTML pass 2026-09-10 (home / work / IFS case / biography / contact) · tip `903d4412` · [astro@7.3.2](https://www.npmjs.com/package/astro) · [Astro 7.3 blog](https://astro.build/blog/astro-730/) · [astro.build/blog](https://astro.build/blog/) (8 Sep migration post noted; not visitor) · [@astrojs/cloudflare@14.3.1](https://www.npmjs.com/package/@astrojs/cloudflare) · [wrangler@4.130.0](https://www.npmjs.com/package/wrangler) · [CF Workers platform changelog](https://developers.cloudflare.com/workers/platform/changelog/) · [NN/G 5 dimensions](https://www.nngroup.com/articles/dimensions-of-ai-chatbots/) · [NN/G site AI chatbot guidelines](https://www.nngroup.com/articles/ai-chatbots-design-guidelines/) · [WCAG 2.2](https://www.w3.org/TR/WCAG22/) · prior: [Astro 7](https://astro.build/blog/astro-7/) · [Workers Static Assets](https://developers.cloudflare.com/workers/static-assets/)
 
 **Also:** [Live Taste Audit](Live-Taste-Audit) · [Taste Log](Taste-Log) · writing bar [UX Writing](UX-Writing)
 
