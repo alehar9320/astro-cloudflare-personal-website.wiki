@@ -63,3 +63,4 @@
 - [11 Sep 2026 — mobile capacity densify-vs-quiet-first 90s](Study-2026-09-11-Mobile-Capacity-Densify-vs-Quiet-First-90s)
 - [11 Sep 2026 — mobile deep-link under twin chrome 90s](Study-2026-09-11-Mobile-Deep-Link-Twin-90s)
 - [11 Sep 2026 — mobile above-fold densify packing 90s](Study-2026-09-11-Mobile-Above-Fold-Densify-Packing-90s)
+- [11 Sep 2026 — mobile first-screen capacity slices 90s](Study-2026-09-11-Mobile-First-Screen-Capacity-Slices-90s)
