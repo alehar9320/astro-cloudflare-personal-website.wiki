@@ -60,3 +60,4 @@
 - [10 Sep 2026 — home→case entry under twin chrome 90s](Study-2026-09-10-Home-Case-Entry-Twin-90s)
 - [10 Sep 2026 — case deep-link under twin chrome 90s](Study-2026-09-10-Case-Deep-Link-Twin-90s)
 - [10 Sep 2026 — capacity densify-vs-quiet-first 90s](Study-2026-09-10-Capacity-Densify-vs-Quiet-First-90s)
+- [11 Sep 2026 — mobile capacity densify-vs-quiet-first 90s](Study-2026-09-11-Mobile-Capacity-Densify-vs-Quiet-First-90s)
