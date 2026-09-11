@@ -55,7 +55,7 @@ Directional, **SYNTHETIC** hire-path studies. Discovery input when present. Not 
 - [Personas](Research-Personas) — living cast map
 
 <details>
-<summary>Study index (29 pages, Aug–Sep 2026)</summary>
+<summary>Study index (30 pages, Aug–Sep 2026)</summary>
 
 - [14 Aug 2026 hiring-manager 90s](Study-2026-08-14-Hiring-Manager-90s)
 - [1 Sep 2026 post-retitle 90s](Study-2026-09-01-Post-Retitle-90s)
@@ -109,7 +109,7 @@ Weekly PostHog snapshot of the live host. Production only. Not a roadmap.
 | Doc | Role |
 | --- | --- |
 | [README.md](https://github.com/alehar9320/astro-cloudflare-personal-website/blob/main/README.md) | Human front door: what this is, how to run, how prod deploys. **On main still lags live product** (Features / badge / Deployment / Documentation map). Ready (not draft): [#1218](https://github.com/alehar9320/astro-cloudflare-personal-website/pull/1218) Features→live routes. Still draft: [#1238](https://github.com/alehar9320/astro-cloudflare-personal-website/pull/1238) Documentation map (AGENTS / docs / wiki / Releases), [#1197](https://github.com/alehar9320/astro-cloudflare-personal-website/pull/1197) badge→Workers, [#1212](https://github.com/alehar9320/astro-cloudflare-personal-website/pull/1212) Render Jules-only (ADR 0001). |
-| [AGENTS.md](https://github.com/alehar9320/astro-cloudflare-personal-website/blob/main/AGENTS.md) | AI / agent source of truth. **On main stack line still says Astro (v4+)** while `package.json` / live tip are Astro 7.2.x — ready (not draft) [#996](https://github.com/alehar9320/astro-cloudflare-personal-website/pull/996). |
+| [AGENTS.md](https://github.com/alehar9320/astro-cloudflare-personal-website/blob/main/AGENTS.md) | AI / agent source of truth. **On main:** stack still says Astro (v4+) while `package.json` / live tip are Astro 7.2.x — ready [#996](https://github.com/alehar9320/astro-cloudflare-personal-website/pull/996); Documentation map (wiki/README/docs/Releases) missing on main — ready [#1256](https://github.com/alehar9320/astro-cloudflare-personal-website/pull/1256). |
 | [`.github/copilot-instructions.md`](https://github.com/alehar9320/astro-cloudflare-personal-website/blob/main/.github/copilot-instructions.md) | Copilot repo instructions. On main still Pages-flavored; ready (not draft) [#1083](https://github.com/alehar9320/astro-cloudflare-personal-website/pull/1083) → Workers prod. |
 | [docs/](https://github.com/alehar9320/astro-cloudflare-personal-website/tree/main/docs) | Engineering docs folder (ADRs, MCP, Zod, inspirations). No `docs/README.md` on main; index draft [#911](https://github.com/alehar9320/astro-cloudflare-personal-website/pull/911) closed unmerged 5 Sep — do not reopen |
 | [ADR 0001](https://github.com/alehar9320/astro-cloudflare-personal-website/blob/main/docs/adr/0001-cloudflare-production-render-jules.md) | Cloudflare Workers = prod; Render = Jules test only |
