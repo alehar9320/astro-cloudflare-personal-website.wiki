@@ -2,32 +2,34 @@
 
 **Status:** SYNTHETIC and directional. Not truth. Not visitor copy. Not engineering source of truth. Not the product roadmap ([issue #617](https://github.com/alehar9320/astro-cloudflare-personal-website/issues/617)).
 
-**Last updated:** 11 September 2026 late evening, CEST.
+## Exec summary
 
-This corpus is a set of constructed hire-path studies against the live personal site [https://me.alehar.workers.dev/](https://me.alehar.workers.dev/). Interviews were authored, not recorded. Counts are a scoring device for sequencing, not statistics.
+SYNTHETIC hire-path studies against [https://me.alehar.workers.dev/](https://me.alehar.workers.dev/). Counts are sequencing scores, not statistics. **Latest findings live on [Research latest findings](Research-Recommendations)** — overwrite that page in place; do not append daily rows here.
 
-## What this is for
-
-Sequencing questions of the form: *can a hiring manager or technical recruiter place this person, trust the claims, and start a hire conversation in 90 seconds — and if not, what is the blocker.*
-
-Findings are written for **Matt's roadmap**. They are not tickets. Do not open GitHub issues, PRs, or comments from these pages. Stay off issue #800. Overlay `69ca717` is a standing engineering constraint; do not recommend undoing it here.
-
-Writing shape: [Wiki UX writing bar](UX-Writing) — exec summary first; collapse transcripts.
+Findings are for **Matt's roadmap**. Do not open GitHub issues from these pages. Stay off #800. Overlay `69ca717` stands. Writing shape: [Wiki UX writing bar](UX-Writing).
 
 ## How pages are maintained
 
 | Page | Cadence |
 | --- | --- |
-| This index | Update the date and the one-line recommendation when a study lands |
-| [Recommendations](Research-Recommendations) | Living. New dated rows; do not silently rewrite history. Mark shipped vs still open |
-| [Open questions](Research-Open-Questions) | Living. Close questions only when a study actually answered them |
-| [Personas](Research-Personas) | Living cast map; refresh when a study adds voices |
-| `Study-YYYY-MM-DD-*.md` | Immutable once published, except factual corrections. Label **SYNTHETIC** in the first screen |
-| Local backup packs | `/workspace/research/YYYY-MM-DD-*/` (protocol, participants, transcripts, synthesis) |
+| [Latest findings](Research-Recommendations) | **Overwrite in place** with current recs. Not a daily diary. |
+| This index | Point at latest findings; keep study archive collapsed |
+| [Open questions](Research-Open-Questions) | Living. Close only when a study answered them |
+| [Personas](Research-Personas) | Living cast map |
+| `Study-YYYY-MM-DD-*.md` | Immutable once published. Label **SYNTHETIC** |
 
-Ground live-site claims on a fetch of the visitor host, plus the engineering commit when known. Current live ground: tip `903d441` (9 Sep main HEAD; hire path + twin chrome + work/case/contact visitor line unchanged vs evening pack — still thin case, Live twin, LinkedIn hire). Freeze line: Overlay 69ca717. Hire LinkedIn.
+Live ground: tip `903d441`. Freeze: Overlay 69ca717. Hire LinkedIn.
 
-## Studies
+## Current recommendation (one line)
+
+Ship **densify + full twin quiet together**; if XOR, **quiet first** then densify; pack Staff fields in first screen/TL;DR; stop densify at Staff; door LinkedIn; do not file email/CV. Details: [Research latest findings](Research-Recommendations).
+
+## Live hire path (fact)
+
+Tip `903d441`: no mailto / no CV; CTA LinkedIn; Live twin docked; thin DS case; `/contact` LinkedIn-only.
+
+<details>
+<summary>Study archive (32 pages, Aug–Sep 2026)</summary>
 
 | Date | Page | Stimulus | Decision asked |
 | --- | --- | --- | --- |
@@ -64,24 +66,12 @@ Ground live-site claims on a fetch of the visitor host, plus the engineering com
 | 11 Sep 2026 | [Mobile above-fold densify packing 90s](Study-2026-09-11-Mobile-Above-Fold-Densify-Packing-90s) | Live thin mobile + quiet vs **constructed** body-only densify vs **constructed** first-screen pack (390×844) | Under full twin quiet on phone, must densify sit above the fold? |
 | 11 Sep 2026 | [Mobile first-screen capacity slices 90s](Study-2026-09-11-Mobile-First-Screen-Capacity-Slices-90s) | Live thin mobile + quiet vs **constructed** dates+team in TL;DR vs +baseline in TL;DR (390×844) | On phone, do first-screen capacity slices still hit desktop midpoints? |
 
-## Current recommendation (one line)
-
-**Keep title + LinkedIn hire lock + overlay 69ca717. Ship densify + full twin quieting in parallel — especially for mobile (prefer-both 6/6 on phone capacity pack; densify alone Staff only 2/6 on home **and** deep-link), and because quiet also unlocks home→case entry (live twin entry 2/6 → full quiet 5/6; home densify under twin only 3/6 and adds 0 entry after quiet). Under forced capacity on the **desktop** home path, prefer full twin quiet first (4/6), then densify — densify-first under Live twin only Staff 2/6 (entry tax); still prefer both when capacity allows (5/6). On **mobile** home→case, forced XOR quiet-first is stronger (5/6); densify-first under Live twin only Staff 2/6; prefer densify-first 0/6. Deep-link frees entry (6/6). On **desktop** deep-link, densify alone recovers Staff under Live twin (5/6). On **mobile** deep-link, densify alone stays Staff only 2/6 — chrome tax; densify + quiet restores 5/6 — do not drop twin quiet for deep-link path nuance (prefer still ship quiet 5/6; prefer drop quiet 0/6; mobile deep-link densify-alone-enough prefer 1/6) and do not use desktop deep-link Staff to stage densify-first on phone. When shipping densify, pack fields into the case first screen / TL;DR — on phone under quiet, body-only densify is firm Staff only **1/6** (weaker than desktop body-only **2/6**); full first-screen pack recovers **5/6** (prefer first-screen **6/6**). On phone, first-screen capacity midpoints match desktop (dates+team **3/6** → baseline **4/6** → full FP **5/6**) — body-only weakness was invisibility, not a phone-only densify order. Staff-seat bar needs the full pack above the fold — dates+team alone in TL;DR is only firm Staff 3/6 (capacity-first slice, not Staff-done); correctly placed dates+team (3/6) still beats body-only full densify (desktop 2/6; mobile 1/6). Under capacity + packing: dates+team in TL;DR (3/6) → baseline incl. unhedge still in TL;DR (4/6) → full product-family footprint still above the fold (5/6) + full twin quiet parallel. Dates+team alone in TL;DR is the right capacity-first slice, not Staff-done. A thin Cloud-scale footprint chip above the fold still adds 0 Staff — packing does not rescue thin FP; full product-family footprint is required. Land each densify slice above the fold as capacity allows. Stop densify at the Staff band — do not expand case fields chasing Principal before Staff ships on live. Principal stays interview/packet-gated: a full HM-assembled prep packet beats Principal-band on-page densify; thin LinkedIn+link notes are not enough. Do not put “drop up to” / unhedge-alone first. Do not ship or test a thin Cloud-scale footprint restatement as the third slice (adds 0 Staff, packed or not). 2x/30x stays “up to” until a citable study. Twin full quiet (no Live + collapsed/below-fold) preferred over Live-badge-only. Twin quiet is also a home→DS case funnel lever: live twin chrome on home blocks case entry (~2/6); full quiet unlocks it (~5/6). Home densify under live twin only weakly helps entry and is not a substitute for twin quiet or for case densify — prefer ship full twin quiet with densify. Contact craft under LinkedIn lock is optional polish after densify + full twin quiet — not a Staff/door unlock. LinkedIn→site inbound fills placement but does not substitute for case densify. Door LinkedIn-blocked. Email+CV conversion-only — do not file.**
-
-## Live hire path (fact, 11 Sep 2026 late evening)
-
-Confirmed on home, `/contact`, `/work`, `/work/ifs-design-system` (tip `903d441`; visitor hire line unchanged vs 11 Sep evening pack):
-
-- No `mailto:`
-- No CV / résumé / PDF
-- CTA is LinkedIn (“Get in touch”, “Get in touch on LinkedIn”, “LinkedIn · replies from me”)
-- Chat twin still docked (“Live” · “Alexander's digital twin” · “I can get things wrong.”)
-- Home still offers “Read the case” into a thin DS case
-- Case still thin: “up to” 2x/30x; no dates/team/unhedged baseline/footprint on the case body
-- `/contact` still sparse LinkedIn CTA (no outbound framing / proof chip)
+</details>
 
 ## Explicitly not this corpus
 
 - Visitor essays, biography copy, or case rewrite drafts
 - Engineering ADRs, flags, or Jules journals
 - A second roadmap next to issue #617
+
+Last updated 12 Sep 2026. Owner Sara.
