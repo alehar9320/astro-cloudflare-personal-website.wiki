@@ -15,6 +15,10 @@
 - [Tech Radar](Tech-Radar)
 - [Weekly Lighthouse (7 Sep)](Weekly-Lighthouse-2026-09-07)
 
+**UX heuristics (Johan)**
+
+- [Weekly UX heuristic (12 Sep)](Weekly-UX-Heuristic-2026-09-12)
+
 **Taste & practice**
 
 - [Taste Radar](Taste-Radar)

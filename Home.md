@@ -42,6 +42,7 @@ Horizon-scan and live taste debt for this site. **Sage** owns Taste Radar / Log 
 | [Taste Radar](Taste-Radar) | Current Adopt / Trial / Assess / Hold + this week's max-3 |
 | [Taste Log](Taste-Log) | Dated quiet / material scan notes |
 | [Live Taste Audit](Live-Taste-Audit) | Baseline visual audit (2026-08-28) |
+| [Weekly UX heuristic (12 Sep)](Weekly-UX-Heuristic-2026-09-12) | **Johan:** Saturday Lead UX heuristic series for Matt |
 
 Radar recommendations do **not** jump Dan's queue (Nick lock). Dual-CLOSED then Dan ONE unless Nick reorders.
 
