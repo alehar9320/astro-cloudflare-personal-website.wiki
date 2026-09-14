@@ -13,7 +13,7 @@
 **Engineering**
 
 - [Tech Radar](Tech-Radar)
-- [Weekly Lighthouse (7 Sep)](Weekly-Lighthouse-2026-09-07)
+- [Weekly Lighthouse (14 Sep)](Weekly-Lighthouse-2026-09-14)
 
 **UX heuristics (Johan)**
 
