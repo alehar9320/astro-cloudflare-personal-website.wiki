@@ -3,7 +3,7 @@
 Visitor journey SoT for the personal site: **current (as-is)** and **end-state (to-be)**. Owned by Josephine.
 
 **Live:** https://me.alehar.workers.dev/  
-**Last verified:** 2026-09-07 (Europe/Stockholm)
+**Last verified:** 2026-09-14 (Europe/Stockholm)
 
 ## Exec summary
 
@@ -13,13 +13,13 @@ Visitor journey SoT for the personal site: **current (as-is)** and **end-state (
 
 | # | As-is | To-be |
 | --- | --- | --- |
-| 1 | Open chat is a tall overlay that blurs/covers H1 + Get in touch | Conversation stage; composer bottom; no scrim over first breath |
+| 1 | Open chat is a tall frosted stage (`has-prominent-chat`, ~36dvh) that can cover H1 + Get in touch; Live badge still competes | Conversation stage; composer bottom; no scrim over first breath; hire focus without Live noise |
 | 2 | Work card in thread exists; LinkedIn still mostly chips / page CTA | In-thread suggestion cards + structured LinkedIn confirm (one primary) |
-| 3 | IFS Design System case: award/metrics as text only | Outbound proof link (e.g. Zeroheight) on the case |
-| 4 | Work / hire second actions still product-sensitive (bounce, continue) | Clear second actions; CTAs never covered by dock |
+| 3 | IFS Design System case: award/metrics as text only (no outbound Zeroheight) | Outbound proof link (e.g. Zeroheight) on the case |
+| 4 | `/work/` still stacks body + aside LinkedIn hire; dock clearance still product-sensitive | Clear second actions; CTAs never covered by dock; one hire primary per surface |
 | 5 | Contact twin quieter (good) — keep it | Contact stays hire-first; twin stays demoted |
 
-Product order stays on labeled `roadmap` issues / [#617](https://github.com/alehar9320/astro-cloudflare-personal-website/issues/617). This page is not a queue.
+Product order stays on labeled `roadmap` / `now` / `next` issues and [#617](https://github.com/alehar9320/astro-cloudflare-personal-website/issues/617). This page is not a queue. Current ship focus: phone hit targets ([#1235](https://github.com/alehar9320/astro-cloudflare-personal-website/issues/1235) now, [#1234](https://github.com/alehar9320/astro-cloudflare-personal-website/issues/1234) next).
 
 ## Hard locks
 
@@ -36,13 +36,13 @@ Product order stays on labeled `roadmap` issues / [#617](https://github.com/aleh
 <details>
 <summary>Current journey (as-is) — full steps</summary>
 
-Verified against live https://me.alehar.workers.dev/ (desktop ~1280 and phone ~375).
+Verified against live https://me.alehar.workers.dev/ (2026-09-14; desktop ~1280 and phone ~375 via HTML + CSS).
 
 ### Cold land on Home
 
 1. Visitor opens `/`.
-2. **First breath:** H1 “Product Manager, Developer Experience at IFS”, short hireable line, **Get in touch** → LinkedIn, quiet hint “LinkedIn”.
-3. Chat is a **docked composer** at the bottom (portrait + input). Not full-page. Does not cover the hire CTA on first paint.
+2. **First breath:** H1 “Product Manager, Developer Experience at IFS”, dek (“Design systems, developer platforms, and Industrial AI copilots.”), **Get in touch** → LinkedIn, quiet hint “LinkedIn”.
+3. Chat is a **docked composer** at the bottom (portrait + Message… input). Not full-page. Does not cover the hire CTA on first paint.
 4. Proof card for **IFS Design System** sits in the first-screen hero (outcome line, up-to metrics, Read the case).
 5. Nav offers Work, Biography, What’s New, Contact (+ external LinkedIn / IFS Blog / GitHub).
 
@@ -53,20 +53,21 @@ Verified against live https://me.alehar.workers.dev/ (desktop ~1280 and phone ~3
 1. **Read the case** → `/work/ifs-design-system/` (or via `/work/`).
 2. `/work/` features one case card (IFS Design System) and quieter “Earlier work” (copilots, analytics, thesis).
 3. Case page is a PM narrative (problem / approach / outcome + metrics) with LinkedIn hire (aside hint “LinkedIn · replies from me”).
-4. **Gap:** no outbound Zeroheight (or other) proof link on the case itself.
+4. **Gap:** no outbound Zeroheight (or other) proof link on the case itself; award remains text-only.
+5. **Gap:** `/work/` still offers LinkedIn in both body hire line and aside primary.
 
 ### Talk to the twin
 
 1. Visitor focuses the docked input or opens chat.
-2. A tall sheet/panel expands (frosted / backdrop blur); it can obscure H1 and Get in touch. No separate full-page scrim. Welcome + honest AI line + starter chips.
+2. A tall stage expands (frosted / backdrop blur; `has-prominent-chat` reserves ~36dvh on desktop); it can obscure H1 and Get in touch. Welcome + honest AI line + starter chips. Header still shows a **Live** badge.
 3. User bubbles (right), assistant bubbles (left), brief thinking, then reply.
 4. **In-chat card** can appear (e.g. IFS Design System + Open). Follow-up chips include LinkedIn.
 5. **Gap:** open chat is still a tall frosted panel that can cover H1 and Get in touch. Rate-limit copy is visitor-visible.
 
 ### Hire / Contact
 
-1. Hire CTAs resolve to LinkedIn.
-2. `/contact` is quiet hire LinkedIn (twin demoted). No email. No CV.
+1. Hire CTAs resolve to LinkedIn (`https://www.linkedin.com/in/alehar/`).
+2. `/contact` is quiet hire LinkedIn (twin demoted in page copy). No email. No CV.
 
 ### Orient / meta
 
