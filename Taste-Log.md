@@ -4,9 +4,13 @@
 
 ## Exec summary
 
-Latest: **2026-09-15 quiet** — no ring flips; tip still `903d4412`; live meta still `Astro v7.2.9`; upstream Astro **7.3.2** / adapter **14.3.1** unchanged; Wrangler **4.131.2** (patch vs 4.131.1, hygiene). This week's three unchanged. Still red: dock clearance, stock case art, identical chips, sitewide aurora, public DoD/WoW chrome. LH 14 Sep silent; Johan UX heuristic 12 Sep = Research/UX confirm only. No Alexander brief.
+Latest: **2026-09-16 quiet** — no ring flips; tip `903d4412`→`819cd759` (#1320 prune unused asset only); live meta still `Astro v7.2.9`; upstream Astro **7.3.2** / adapter **14.3.1** unchanged; Wrangler **4.132.0** (patch vs 4.131.2, hygiene). This week's three unchanged. Still red: dock clearance, stock case art, identical chips, sitewide aurora, public DoD/WoW chrome. No Alexander brief.
 
 ## Entries
+
+### 2026-09-16 — quiet
+
+No ring flips. Tip `903d4412`→`819cd759` (#1320 prune unused `at-work.jpg` ~99 KB — payload hygiene, not visitor chrome; override bumps js-yaml/svgo/sharp only). Live meta `Astro v7.2.9`. Upstream Astro **7.3.2** / `@astrojs/cloudflare` **14.3.1** unchanged; Wrangler **4.132.0** (was 4.131.2). No newer Astro feature blog than 7.3; 8 Sep Evil Martians case study still eng-only. CF Workers changelog quiet for Sep (latest heading 2026-08-28). Prior NN/G AI guidelines reinforce Trial closed-dock AI label + Adopt LinkedIn handoff. Live debt unchanged on HTML pass (identical chips on home/work/case/bio/contact; case `stock-2.jpg` ×2; aurora sitewide; collapsed “Message…” / Open chat only; DoD/WoW chrome). Sibling: Weekly Lighthouse 14 Sep silent (#888/#889/#890); Weekly UX Heuristic 12 Sep densify/twin-quiet for Matt = Research/UX only. No Alexander brief.
 
 ### 2026-09-15 — quiet
 
