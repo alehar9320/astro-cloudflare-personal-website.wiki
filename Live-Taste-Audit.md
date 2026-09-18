@@ -1,11 +1,11 @@
 # Live Taste Audit
 
-**Owner:** Sage · **Date:** 2026-08-28 · Baseline visual pass · **Re-checked:** 2026-09-17 (HTML)  
+**Owner:** Sage · **Date:** 2026-08-28 · Baseline visual pass · **Re-checked:** 2026-09-18 (HTML)  
 Current rings + this week: [Taste Radar](Taste-Radar)
 
 ## Exec summary
 
-Baseline found **title-first quieter home + LinkedIn hire** working, and **P0 dock collision + sitewide aurora** as the loudest taste fails. Stock/thin proof and under-merchandised twin were P1. **2026-09-17 HTML re-check:** same debt still live (identical chips, `stock-2.jpg`, aurora sitewide, collapsed “Message…” / Open chat only, DoD/WoW chrome; tip still `819cd759` — no chrome change). Hire locks hold (LinkedIn present, no mailto). Non-fixes: do not add email/CV or remove bottom chat.
+Baseline found **title-first quieter home + LinkedIn hire** working, and **P0 dock collision + sitewide aurora** as the loudest taste fails. Stock/thin proof and under-merchandised twin were P1. **2026-09-18 HTML re-check:** same debt still live (identical chips, `stock-2.jpg`, aurora sitewide, collapsed “Message…” / Open chat only, DoD/WoW chrome; tip still `819cd759` — no chrome change). Hire locks hold (LinkedIn present, no mailto). Non-fixes: do not add email/CV or remove bottom chat.
 
 | Priority | Finding |
 |---|---|
