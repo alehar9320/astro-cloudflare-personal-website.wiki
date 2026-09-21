@@ -105,7 +105,7 @@ Weekly PostHog snapshot of the live host. Production only. Not a roadmap.
 | --- | --- |
 | [Analyst](Analyst) | This week's numbers + one insight. Owned by Vicky. Monday 09:00 CEST. |
 
-**Current (14 Sep 2026 CEST):** 358 prod pageviews / 7d. LinkedIn 2 · Get in touch 1 · Chat 0. Named hire events are not firing.
+**Current (21 Sep 2026 CEST):** 159 prod pageviews / 7d. LinkedIn 2 · Get in touch 2 · Chat 0. Named hire events are not firing.
 
 ## Repo (engineering)
 
