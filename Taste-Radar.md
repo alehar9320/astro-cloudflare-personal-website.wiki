@@ -1,11 +1,11 @@
 # Taste Radar
 
-**Owner:** Sage (Thought Leader) · **Updated:** 2026-09-18 · Live tip `819cd759`  
+**Owner:** Sage (Thought Leader) · **Updated:** 2026-09-21 · Live tip `819cd759`  
 One-line role: current Adopt / Trial / Assess / Hold + this week’s max-3 for https://me.alehar.workers.dev/
 
 ## Exec summary
 
-**Quiet** vs 2026-09-17. No ring flips. Tip still `819cd759` (no new main since #1320 prune). Live generator meta still `Astro v7.2.9`. Upstream: Astro **7.3.3** / `@astrojs/cloudflare` **14.3.2** unchanged; Wrangler **4.134.0** (was 4.133.0 — patch; npm modified 2026-09-17). No newer Astro feature blog than [Astro 7.3](https://astro.build/blog/astro-730/) (preview `--ignore-lock`, logger into image/cache providers, Cloudflare `finalize()` — eng/DX, not visitor). CF Workers platform changelog still quiet for Sep (latest heading seen 2026-08-28). Prior NN/G AI chatbot guidelines + 5 dimensions, plus EU AI Act Art. 50 / accessible-disclosure commentary (text disclosure at first interaction, not visual-only badge), still support closed-dock AI label (Trial) + LinkedIn hire handoff (Adopt) — no ring flip. Sibling confirmations unchanged: [Weekly Lighthouse 2026-09-14](Weekly-Lighthouse-2026-09-14) silent (standing #888/#889/#890); [Weekly UX Heuristic 2026-09-12](Weekly-UX-Heuristic-2026-09-12) densify/twin-quiet for Matt — Research/UX, not a taste-ring move. P0/P1 debt still live on HTML pass.
+**Quiet** vs 2026-09-18. No ring flips. Tip still `819cd759` (#1320 prune; Sentry release matches). Live generator meta still `Astro v7.2.9`. Upstream: Astro **7.3.3** / `@astrojs/cloudflare` **14.3.2** unchanged; Wrangler **4.135.0** (was 4.134.0 — patch; npm modified 2026-09-18 ~15:16 CEST). No newer Astro feature blog than [Astro 7.3](https://astro.build/blog/astro-730/) (`finalize()`, preview `--ignore-lock`, logger into image/cache providers — eng/DX). Route/`cacheCloudflare` stays Assess (Workers Cache still opt-in/beta caveats; any trial must bypass chat/API). CF Workers Sep product notes (granular Worker permissions 15 Sep, 64 MiB bundle 4 Sep, RPC session spans 17 Sep) are ops/DX — not visitor chrome. Prior NN/G AI chatbot guidelines + Art. 50 / accessible-disclosure still support closed-dock AI label (Trial) + LinkedIn hire handoff (Adopt) — no flip. Sibling: [Weekly Lighthouse 2026-09-21](Weekly-Lighthouse-2026-09-21) SILENT; [Weekly UX Heuristic 2026-09-12](Weekly-UX-Heuristic-2026-09-12) densify/twin-quiet for Matt — Research/UX only. P0/P1 debt still live on HTML pass.
 
 | # | This week | Own |
 |---|---|---|
@@ -85,7 +85,7 @@ Rings are for **this site**, not the industry in general.
 ### Assess
 
 - Live Content Collections as default content backbone
-- Route caching / CDN cache provider
+- Route caching / CDN cache provider (`cacheCloudflare` — Workers Cache caveats; bypass chat/API)
 - Soft-navigation Web Vitals as a Search strategy
 - WCAG 3.0 (stay on 2.2 AA)
 - Cloudflare Agents SDK as brand identity
@@ -112,7 +112,7 @@ Rings are for **this site**, not the industry in general.
 
 **Don’t:** add public email/CV · rip out bottom chat · retitle away from PM/DevEx · ship Prism/aurora/glass farms · treat Agents SDK / Cloudflare OS as the brand · chase soft-nav Search this week.
 
-**Sources:** live HTML pass 2026-09-18 (home / work / IFS case / biography / contact) · tip `819cd759` (#1320) · [astro@7.3.3](https://www.npmjs.com/package/astro) · [Astro 7.3 blog](https://astro.build/blog/astro-730/) · [@astrojs/cloudflare@14.3.2](https://www.npmjs.com/package/@astrojs/cloudflare) · [wrangler@4.134.0](https://www.npmjs.com/package/wrangler) · [CF Workers platform changelog](https://developers.cloudflare.com/workers/platform/changelog/) · [NN/G 5 dimensions](https://www.nngroup.com/articles/dimensions-of-ai-chatbots/) · [NN/G site AI chatbot guidelines](https://www.nngroup.com/articles/ai-chatbots-design-guidelines/) · EU AI Act Art. 50 / accessible-disclosure commentary (reinforce text AI label; no ring flip) · [WCAG 2.2](https://www.w3.org/TR/WCAG22/) · [Weekly Lighthouse 2026-09-14](Weekly-Lighthouse-2026-09-14) · [Weekly UX Heuristic 2026-09-12](Weekly-UX-Heuristic-2026-09-12) · prior: [Astro 7](https://astro.build/blog/astro-7/) · [Workers Static Assets](https://developers.cloudflare.com/workers/static-assets/)
+**Sources:** live HTML pass 2026-09-21 (home / work / IFS case / biography / contact) · tip `819cd759` (#1320) · [astro@7.3.3](https://www.npmjs.com/package/astro) · [Astro 7.3 blog](https://astro.build/blog/astro-730/) · [@astrojs/cloudflare@14.3.2](https://www.npmjs.com/package/@astrojs/cloudflare) · [wrangler@4.135.0](https://www.npmjs.com/package/wrangler) · [Astro route caching docs](https://docs.astro.build/en/guides/caching/) · [CF Workers changelog](https://developers.cloudflare.com/changelog/product/workers/) · [NN/G 5 dimensions](https://www.nngroup.com/articles/dimensions-of-ai-chatbots/) · [NN/G site AI chatbot guidelines](https://www.nngroup.com/articles/ai-chatbots-design-guidelines/) · EU AI Act Art. 50 / accessible-disclosure commentary (reinforce text AI label; no ring flip) · [WCAG 2.2](https://www.w3.org/TR/WCAG22/) · [Weekly Lighthouse 2026-09-21](Weekly-Lighthouse-2026-09-21) · [Weekly UX Heuristic 2026-09-12](Weekly-UX-Heuristic-2026-09-12) · prior: [Astro 7](https://astro.build/blog/astro-7/) · [Workers Static Assets](https://developers.cloudflare.com/workers/static-assets/)
 
 **Also:** [Live Taste Audit](Live-Taste-Audit) · [Taste Log](Taste-Log) · writing bar [UX Writing](UX-Writing)
 
