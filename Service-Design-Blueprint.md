@@ -3,7 +3,7 @@
 Visitor journey SoT for the personal site: **current (as-is)** and **end-state (to-be)**. Owned by Josephine.
 
 **Live:** https://me.alehar.workers.dev/  
-**Last verified:** 2026-09-14 (Europe/Stockholm)
+**Last verified:** 2026-09-21 (Europe/Stockholm)
 
 ## Exec summary
 
@@ -15,11 +15,11 @@ Visitor journey SoT for the personal site: **current (as-is)** and **end-state (
 | --- | --- | --- |
 | 1 | Open chat is a tall frosted stage (`has-prominent-chat`, ~36dvh) that can cover H1 + Get in touch; Live badge still competes | Conversation stage; composer bottom; no scrim over first breath; hire focus without Live noise |
 | 2 | Work card in thread exists; LinkedIn still mostly chips / page CTA | In-thread suggestion cards + structured LinkedIn confirm (one primary) |
-| 3 | IFS Design System case: award/metrics as text only (no outbound Zeroheight) | Outbound proof link (e.g. Zeroheight) on the case |
-| 4 | `/work/` still stacks body + aside LinkedIn hire; dock clearance still product-sensitive | Clear second actions; CTAs never covered by dock; one hire primary per surface |
+| 3 | IFS Design System case: award/metrics as text only (no outbound Zeroheight); case still references stock-2 | Outbound proof link (e.g. Zeroheight) on the case |
+| 4 | `/work/` (and thesis/IFS body) still stacks loud body LinkedIn + aside ContactCTA; twin mouths | Clear second actions; CTAs never covered by dock; one hire primary per surface |
 | 5 | Contact twin quieter (good) — keep it | Contact stays hire-first; twin stays demoted |
 
-Product order stays on labeled `roadmap` / `now` / `next` issues and [#617](https://github.com/alehar9320/astro-cloudflare-personal-website/issues/617). This page is not a queue. Current ship focus: phone hit targets ([#1235](https://github.com/alehar9320/astro-cloudflare-personal-website/issues/1235) now, [#1234](https://github.com/alehar9320/astro-cloudflare-personal-website/issues/1234) next).
+Product order stays on labeled `roadmap` / `now` / `next` issues and [#617](https://github.com/alehar9320/astro-cloudflare-personal-website/issues/617). This page is not a queue. **Building / next: EMPTY** (Nick OKR steer 2026-09-21: hire-first after `#1223` squash, then bounce/first-impression). [#1235](https://github.com/alehar9320/astro-cloudflare-personal-website/issues/1235) / [#1234](https://github.com/alehar9320/astro-cloudflare-personal-website/issues/1234) are `later` XOR fillers only — they do not close these gaps. Blueprint gaps still lack a `now`/`next` owner.
 
 ## Hard locks
 
@@ -36,7 +36,7 @@ Product order stays on labeled `roadmap` / `now` / `next` issues and [#617](http
 <details>
 <summary>Current journey (as-is) — full steps</summary>
 
-Verified against live https://me.alehar.workers.dev/ (2026-09-14; desktop ~1280 and phone ~375 via HTML + CSS).
+Verified against live https://me.alehar.workers.dev/ (2026-09-21; release `819cd759`; HTML + CSS walk — home, open-chat markup, `/work/`, IFS case, `/contact`).
 
 ### Cold land on Home
 
@@ -53,8 +53,8 @@ Verified against live https://me.alehar.workers.dev/ (2026-09-14; desktop ~1280 
 1. **Read the case** → `/work/ifs-design-system/` (or via `/work/`).
 2. `/work/` features one case card (IFS Design System) and quieter “Earlier work” (copilots, analytics, thesis).
 3. Case page is a PM narrative (problem / approach / outcome + metrics) with LinkedIn hire (aside hint “LinkedIn · replies from me”).
-4. **Gap:** no outbound Zeroheight (or other) proof link on the case itself; award remains text-only.
-5. **Gap:** `/work/` still offers LinkedIn in both body hire line and aside primary.
+4. **Gap:** no outbound Zeroheight (or other) proof link on the case itself; award/metrics remain text-only; case HTML still references stock-2.
+5. **Gap:** `/work/` (and IFS/thesis bodies) still offer loud body “Get in touch on LinkedIn” plus aside ContactCTA “Get in touch” — twin mouths.
 
 ### Talk to the twin
 
