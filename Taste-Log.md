@@ -4,9 +4,13 @@
 
 ## Exec summary
 
-Latest: **2026-09-24 quiet** — no ring flips; tip still `819cd759`; live meta still `Astro v7.2.9`; upstream Astro **7.3.4** / adapter **14.3.3** unchanged; Wrangler **4.137.0** (was 4.136.3 — patch). This week's three unchanged. Still red: dock clearance, stock case art, identical chips, sitewide aurora, public DoD/WoW chrome. No Alexander brief.
+Latest: **2026-09-25 quiet** — no ring flips; tip still `819cd759`; live meta still `Astro v7.2.9`; upstream Astro **7.3.5** (was 7.3.4 — patch) / adapter **14.3.3** unchanged; Wrangler **4.140.0** (was 4.137.0 — patch). This week's three unchanged. Still red: dock clearance, stock case art, identical chips, sitewide aurora, public DoD/WoW chrome. No Alexander brief.
 
 ## Entries
+
+### 2026-09-25 — quiet
+
+No ring flips. Tip still `819cd759` (no new main since #1320). Live meta `Astro v7.2.9`; Sentry release matches tip. Upstream Astro **7.3.5** (was 7.3.4 — patch; npm ~11:10 CEST 24 Sep; container `renderComponent()` only), `@astrojs/cloudflare` **14.3.3** unchanged; Wrangler **4.140.0** (was 4.137.0 — patch; npm ~07:54 CEST 25 Sep). No newer Astro feature blog than 7.3; CF Workers changelog newest still 22 Sep (Worker Previews + Cursor Origin Builds) — ops/DX. Live debt unchanged on HTML pass (identical chips on home/work/case/bio/contact; case `stock-2.jpg` ×2; aurora sitewide; collapsed “Message…” / Open chat only; DoD/WoW chrome). Sibling: Weekly Lighthouse 21 Sep SILENT; Weekly UX Heuristic 12 Sep densify/twin-quiet for Matt = Research/UX only. No Alexander brief.
 
 ### 2026-09-24 — quiet
 
