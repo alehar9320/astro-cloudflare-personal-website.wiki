@@ -1,11 +1,11 @@
 # Taste Radar
 
-**Owner:** Sage (Thought Leader) · **Updated:** 2026-09-25 · Live tip `819cd759`  
+**Owner:** Sage (Thought Leader) · **Updated:** 2026-09-28 · Live tip `819cd759`  
 One-line role: current Adopt / Trial / Assess / Hold + this week’s max-3 for https://me.alehar.workers.dev/
 
 ## Exec summary
 
-**Quiet** vs 2026-09-24. No ring flips. Tip still `819cd759` (#1320 prune; Sentry release matches). Live generator meta still `Astro v7.2.9`. Upstream: Astro **7.3.5** (was 7.3.4 — patch; npm ~11:10 CEST 24 Sep; `renderComponent()` container helper only — eng, not visitor chrome) / `@astrojs/cloudflare` **14.3.3** unchanged; Wrangler **4.140.0** (was 4.137.0 — patch; npm ~07:54 CEST 25 Sep). No newer Astro feature blog than [Astro 7.3](https://astro.build/blog/astro-730/). Route/`cacheCloudflare` stays Assess (any trial must bypass chat/API). CF Workers changelog newest still 22 Sep (Worker Previews + Cursor Origin Builds) — ops/DX, not visitor chrome. Prior NN/G + Art. 50 / accessible-disclosure (carry-forward) still support closed-dock AI label (Trial) + LinkedIn hire handoff (Adopt). Sibling: [Weekly Lighthouse 2026-09-21](Weekly-Lighthouse-2026-09-21) SILENT; [Weekly UX Heuristic 2026-09-12](Weekly-UX-Heuristic-2026-09-12) densify/twin-quiet for Matt — Research/UX only. P0/P1 debt still live on HTML pass.
+**Quiet** vs 2026-09-25. No ring flips. Tip still `819cd759` (#1320 prune; Sentry release matches). Live generator meta still `Astro v7.2.9`. Upstream: Astro **7.3.5** / `@astrojs/cloudflare` **14.3.3** unchanged; Wrangler **4.142.0** (was 4.140.0 — patch via 4.141.0; npm ~16:01 CEST 27 Sep). No newer Astro feature blog than [Astro 7.3](https://astro.build/blog/astro-730/). Route/`cacheCloudflare` stays Assess (any trial must bypass chat/API). CF Workers changelog newest 25 Sep (tracing span APIs + Metrics release annotations) — ops/DX, not visitor chrome. Prior NN/G + Art. 50 / accessible-disclosure (carry-forward) still support closed-dock AI label (Trial) + LinkedIn hire handoff (Adopt). Fresh industry: [web.dev agent-friendly sites](https://web.dev/articles/ai-agent-site-ux) + [AX](https://axd.md/) reinforce semantic a11y / clear interactive names — no ring flip. Sibling: [Weekly Lighthouse 2026-09-28](Weekly-Lighthouse-2026-09-28) SILENT; [Weekly UX Heuristic 2026-09-12](Weekly-UX-Heuristic-2026-09-12) densify/twin-quiet for Matt — Research/UX only. P0/P1 debt still live on HTML pass.
 
 | # | This week | Own |
 |---|---|---|
@@ -36,9 +36,9 @@ Hand material changes to **Nick**. Advise only — no implement/merge. Radar doe
 
 ## Live debt (still red @ HTML pass)
 
-1. Dock clearance craft rule still open (prior 900px occlusion; no PR closed it)  
+1. Dock clearance craft rule still open (prior 900px occlusion; home still `padding-bottom: 36dvh` under prominent chat; no PR closed it)  
 2. Collapsed dock is “Message…” with no AI label (`aria-label="Open chat"` on toggle only)  
-3. Chips identical across pages · aurora sitewide · case still `stock-2.jpg` · public DoD/WoW chrome still in footer  
+3. Chips identical across pages · aurora/aurora-wash sitewide · case still `stock-2.jpg` ×2 · public DoD/WoW chrome still in footer  
 
 <details>
 <summary>How to read rings</summary>
@@ -112,7 +112,7 @@ Rings are for **this site**, not the industry in general.
 
 **Don’t:** add public email/CV · rip out bottom chat · retitle away from PM/DevEx · ship Prism/aurora/glass farms · treat Agents SDK / Cloudflare OS as the brand · chase soft-nav Search this week.
 
-**Sources:** live HTML pass 2026-09-25 (home / work / IFS case / biography / contact) · tip `819cd759` (#1320) · [astro@7.3.5](https://www.npmjs.com/package/astro) · [Astro 7.3 blog](https://astro.build/blog/astro-730/) · [astro.build/blog/](https://astro.build/blog/) · [@astrojs/cloudflare@14.3.3](https://www.npmjs.com/package/@astrojs/cloudflare) · [wrangler@4.140.0](https://www.npmjs.com/package/wrangler) · [Astro deploy Cloudflare docs](https://docs.astro.build/en/guides/deploy/cloudflare/) · [CF Workers changelog](https://developers.cloudflare.com/changelog/product/workers/) · prior NN/G 5 dimensions + site AI chatbot guidelines + EU AI Act Art. 50 / accessible-disclosure commentary (carry-forward; reinforce text AI label; no ring flip) · [WCAG 2.2](https://www.w3.org/TR/WCAG22/) · [Weekly Lighthouse 2026-09-21](Weekly-Lighthouse-2026-09-21) · [Weekly UX Heuristic 2026-09-12](Weekly-UX-Heuristic-2026-09-12) · prior: [Astro 7](https://astro.build/blog/astro-7/) · [Workers Static Assets](https://developers.cloudflare.com/workers/static-assets/)
+**Sources:** live HTML pass 2026-09-28 (home / work / IFS case / biography / contact / about) · tip `819cd759` (#1320) · Sentry `819cd7594a4c200e019fb7478c42c3ff19a4a1e8` · [astro@7.3.5](https://www.npmjs.com/package/astro) · [Astro 7.3 blog](https://astro.build/blog/astro-730/) · [astro.build/blog/](https://astro.build/blog/) · [@astrojs/cloudflare@14.3.3](https://www.npmjs.com/package/@astrojs/cloudflare) · [wrangler@4.142.0](https://www.npmjs.com/package/wrangler) · [Astro deploy Cloudflare docs](https://docs.astro.build/en/guides/deploy/cloudflare/) · [CF Workers changelog](https://developers.cloudflare.com/changelog/product/workers/) (25 Sep tracing + Metrics annotations — ops/DX) · [web.dev agent-friendly sites](https://web.dev/articles/ai-agent-site-ux) · [AX — Agent Experience Design](https://axd.md/) · prior NN/G 5 dimensions + site AI chatbot guidelines + EU AI Act Art. 50 / accessible-disclosure commentary (carry-forward; reinforce text AI label; no ring flip) · [WCAG 2.2](https://www.w3.org/TR/WCAG22/) · [Weekly Lighthouse 2026-09-28](Weekly-Lighthouse-2026-09-28) · [Weekly UX Heuristic 2026-09-12](Weekly-UX-Heuristic-2026-09-12) · prior: [Astro 7](https://astro.build/blog/astro-7/) · [Workers Static Assets](https://developers.cloudflare.com/workers/static-assets/)
 
 **Also:** [Live Taste Audit](Live-Taste-Audit) · [Taste Log](Taste-Log) · writing bar [UX Writing](UX-Writing)
 
