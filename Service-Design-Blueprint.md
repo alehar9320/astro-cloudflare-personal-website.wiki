@@ -3,7 +3,7 @@
 Visitor journey SoT for the personal site: **current (as-is)** and **end-state (to-be)**. Owned by Josephine.
 
 **Live:** https://me.alehar.workers.dev/  
-**Last verified:** 2026-09-21 (Europe/Stockholm)
+**Last verified:** 2026-09-28 (Europe/Stockholm)
 
 ## Exec summary
 
@@ -19,7 +19,7 @@ Visitor journey SoT for the personal site: **current (as-is)** and **end-state (
 | 4 | `/work/` (and thesis/IFS body) still stacks loud body LinkedIn + aside ContactCTA; twin mouths | Clear second actions; CTAs never covered by dock; one hire primary per surface |
 | 5 | Contact twin quieter (good) — keep it | Contact stays hire-first; twin stays demoted |
 
-Product order stays on labeled `roadmap` / `now` / `next` issues and [#617](https://github.com/alehar9320/astro-cloudflare-personal-website/issues/617). This page is not a queue. **Building / next: EMPTY** (Nick OKR steer 2026-09-21: hire-first after `#1223` squash, then bounce/first-impression). [#1235](https://github.com/alehar9320/astro-cloudflare-personal-website/issues/1235) / [#1234](https://github.com/alehar9320/astro-cloudflare-personal-website/issues/1234) are `later` XOR fillers only — they do not close these gaps. Blueprint gaps still lack a `now`/`next` owner.
+Product order stays on labeled `roadmap` / `now` / `next` issues and [#617](https://github.com/alehar9320/astro-cloudflare-personal-website/issues/617). This page is not a queue. **Building / next: EMPTY** (Nick OKR steer 2026-09-28: hire-first `#1118`/`#1122` after `#1223` squash, then bounce/first-impression; live tip still `819cd759`). [#1235](https://github.com/alehar9320/astro-cloudflare-personal-website/issues/1235) / [#1234](https://github.com/alehar9320/astro-cloudflare-personal-website/issues/1234) are `later` XOR fillers only — they do not close these gaps. Blueprint gaps still lack a `now`/`next` owner.
 
 ## Hard locks
 
@@ -36,7 +36,7 @@ Product order stays on labeled `roadmap` / `now` / `next` issues and [#617](http
 <details>
 <summary>Current journey (as-is) — full steps</summary>
 
-Verified against live https://me.alehar.workers.dev/ (2026-09-21; release `819cd759`; HTML + CSS walk — home, open-chat markup, `/work/`, IFS case, `/contact`).
+Verified against live https://me.alehar.workers.dev/ (2026-09-28; release `819cd759`; HTML + CSS walk — home, open-chat markup, `/work/`, IFS case, `/contact`).
 
 ### Cold land on Home
 
