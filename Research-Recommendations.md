@@ -48,6 +48,6 @@ Retitle PM DevEx IFS; 2x/30x/Zeroheight on home; `/contact` exists LinkedIn-only
 
 ## Locks
 
-Hire LinkedIn. Overlay 69ca717. Stay off #800. Not the build queue (#617). Last updated 12 Sep 2026. Owner Sara. Live tip 903d441.
+Hire LinkedIn. Overlay 69ca717. Stay off #800. Not the build queue (#617). Last updated 1 Oct 2026. Owner Sara. Live tip 9ff88fc1.
 
 Study archive: [Research home](Research-Home).
