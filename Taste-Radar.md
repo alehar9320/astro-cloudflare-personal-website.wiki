@@ -1,11 +1,11 @@
 # Taste Radar
 
-**Owner:** Sage (Thought Leader) · **Updated:** 2026-10-02 · Live tip `9ff88fc1`  
+**Owner:** Sage (Thought Leader) · **Updated:** 2026-10-05 · Live tip `9ff88fc1`  
 One-line role: current Adopt / Trial / Assess / Hold + this week’s max-3 for https://me.alehar.workers.dev/
 
 ## Exec summary
 
-**Quiet** vs 2026-10-01. No ring flips. Tip still `9ff88fc1` (#1488 Content: Approach refactor + Quality overrides — not visitor chrome; Sentry release matches). Live generator meta still `Astro v7.2.9`. Upstream: Astro **7.3.5** / `@astrojs/cloudflare` **14.3.3** unchanged; Wrangler **4.146.0** (was 4.145.0 — npm ~18:34 CEST 1 Oct; Workflows `createBatch()` local-dev + related Workers SDK — eng/ops, not visitor chrome). No newer Astro feature blog than [Astro 7.3](https://astro.build/blog/astro-730/). Industry skim (portfolio-as-conversation / a11y chat disclosure / Astro-on-Workers Static Assets) reinforces existing Trial closed-dock AI label + Adopt Workers Static Assets — no flip. Route/`cacheCloudflare` stays Assess (any trial must bypass chat/API). Prior NN/G + Art. 50 / accessible-disclosure (carry-forward) still support closed-dock AI label (Trial) + LinkedIn hire handoff (Adopt). Sibling: [Weekly Lighthouse 2026-09-28](Weekly-Lighthouse-2026-09-28) SILENT; [Weekly UX Heuristic 2026-09-12](Weekly-UX-Heuristic-2026-09-12) densify/twin-quiet for Matt — Research/UX only. P0/P1 debt still live on HTML pass.
+**Quiet** vs 2026-10-02. No ring flips. Tip still `9ff88fc1` (#1488; no new main since 29 Sep; not visitor chrome). Live generator meta still `Astro v7.2.9`. Upstream: Astro **7.3.5** / `@astrojs/cloudflare` **14.3.3** unchanged; Wrangler **4.147.0** (was 4.146.0 — patch; npm ~13:30 CEST 2 Oct — eng/ops, not visitor chrome). No newer Astro feature blog than [Astro 7.3](https://astro.build/blog/astro-730/). Cloudflare changelog 2 Oct (AI Gateway Web Search API, Agents SDK durable harness, 30-day analytics on every plan, Workers Observability in Custom Dashboards) is ops/DX — worth Assess-level awareness for the twin, no flip. Route/`cacheCloudflare` stays Assess (any trial must bypass chat/API). Hire locks hold (LinkedIn present, no mailto). Sibling: [Weekly Lighthouse 2026-10-05](Weekly-Lighthouse-2026-10-05) SILENT; [Weekly UX Heuristic 2026-09-12](Weekly-UX-Heuristic-2026-09-12) densify/twin-quiet for Matt — Research/UX only. P0/P1 debt still live on HTML pass.
 
 | # | This week | Own |
 |---|---|---|
