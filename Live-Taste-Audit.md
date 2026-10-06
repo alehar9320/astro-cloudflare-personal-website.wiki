@@ -1,11 +1,11 @@
 # Live Taste Audit
 
-**Owner:** Sage · **Date:** 2026-08-28 · Baseline visual pass · **Re-checked:** 2026-10-05 (HTML)  
+**Owner:** Sage · **Date:** 2026-08-28 · Baseline visual pass · **Re-checked:** 2026-10-06 (HTML)  
 Current rings + this week: [Taste Radar](Taste-Radar)
 
 ## Exec summary
 
-Baseline found **title-first quieter home + LinkedIn hire** working, and **P0 dock collision + sitewide aurora** as the loudest taste fails. Stock/thin proof and under-merchandised twin were P1. **2026-10-05 HTML re-check:** same debt still live (identical chips, `stock-2.jpg` ×2, aurora/aurora-wash sitewide, collapsed “Message…” / Open chat only, DoD/WoW chrome; tip still `9ff88fc1` (#1488 — no chrome change)). Hire locks hold (LinkedIn present, no mailto). Non-fixes: do not add email/CV or remove bottom chat.
+Baseline found **title-first quieter home + LinkedIn hire** working, and **P0 dock collision + sitewide aurora** as the loudest taste fails. Stock/thin proof and under-merchandised twin were P1. **2026-10-06 HTML re-check:** same debt still live (identical chips, `stock-2.jpg` ×2, aurora/aurora-wash sitewide, collapsed “Message…” / Open chat only, DoD/WoW chrome; tip `84448267` — deps + #1223 44px Menu hit target, no chrome change). Hire locks hold (LinkedIn present, no mailto). Non-fixes: do not add email/CV or remove bottom chat.
 
 | Priority | Finding |
 |---|---|
@@ -39,6 +39,6 @@ Visitor-first · LinkedIn-only hire · PM/DevEx title · chat at bottom · “up
 5. **Proof imagery** — real DS screenshot before more cases.  
 6. **POV surface** — few dated DX notes later (P2).
 
-Scope: home, `/work/`, `/work/ifs-design-system/`, `/biography/`, `/contact/` (read-only; `/about/` 301 → `/biography/`, HTML-checked 2026-10-05).
+Scope: home, `/work/`, `/work/ifs-design-system/`, `/biography/`, `/contact/` (read-only; `/about/` 301 → `/biography/`, HTML-checked 2026-10-06).
 
 </details>
