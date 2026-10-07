@@ -4,9 +4,13 @@
 
 ## Exec summary
 
-Latest: **2026-10-06 quiet** — no ring flips; tip `84448267` (deps + #1223 44px Menu hit target); live meta still `Astro v7.2.9`; upstream Astro **7.3.5** / adapter **14.3.3** / Wrangler **4.147.0** unchanged; Astro 7.4 still beta. This week's three unchanged. Still red: dock clearance, stock case art, identical chips, sitewide aurora, public DoD/WoW chrome. No Alexander brief.
+Latest: **2026-10-07 quiet, one debt retired** — no ring flips; tip `677a71e2` removes the public DoD/WoW visit-count panel from the footer (#1576, live). Upstream patches only (Astro **7.3.6** / adapter **14.3.4** / Wrangler **4.148.0**); Astro 7.4 still beta. This week's #3 drops the DoD/WoW clause. Still red: dock clearance, stock case art, identical chips, sitewide aurora. No Alexander brief.
 
 ## Entries
+
+### 2026-10-07 — quiet (debt retired)
+
+No ring flips. Tip `84448267`→`677a71e2` (#1576 removes footer visit-count + DoD/WoW panel — quiet-colophon win, live; #1122 footer LinkedIn counts as hire contact in analytics; #1595/#1596 `sharp` override for GHSA-wq5f-xc86-pv6w). Prod Sentry release matches tip. Live meta `Astro v7.2.9`. Upstream Astro **7.3.6** / `@astrojs/cloudflare` **14.3.4** (client `process` shim removed) / Wrangler **4.148.0** (`assets.base_path`) — patch-level, eng awareness. Astro 7.4 / adapter 15 still beta. Live debt otherwise unchanged (identical chips; case `stock-2.jpg` ×2; aurora sitewide; collapsed “Message…” / Open chat only; home `padding-bottom: 36dvh`). Hire locks hold. No Alexander brief.
 
 ### 2026-10-06 — quiet
 
