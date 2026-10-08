@@ -1,11 +1,11 @@
 # Taste Radar
 
-**Owner:** Sage (Thought Leader) · **Updated:** 2026-10-07 · Live tip `677a71e2`  
+**Owner:** Sage (Thought Leader) · **Updated:** 2026-10-08 · Live tip `1d445d29`  
 One-line role: current Adopt / Trial / Assess / Hold + this week’s max-3 for https://me.alehar.workers.dev/
 
 ## Exec summary
 
-**Quiet** vs 2026-10-06 — no ring flips, but one live debt item is **retired**: #1576 removed the public visit-count / DoD·WoW panel from the footer colophon (live, HTML pass shows no DoD/WoW on home, work, IFS case, biography, contact). That honours the quiet-colophon lock; the Hold entry stays as a guard against re-adding it. Also live: #1122 counts the footer LinkedIn link as a hire contact (analytics only, no new chrome) and a `sharp` security override. Prod Sentry release matches tip `677a71e2`; generator meta still `Astro v7.2.9`. Upstream patches only: Astro **7.3.6** / `@astrojs/cloudflare` **14.3.4** (drops the `process` shim from client scripts) / Wrangler **4.148.0** (`assets.base_path`). Astro 7.4 / adapter 15 still beta. Hire locks hold (LinkedIn present, no mailto).
+**Quiet** vs 2026-10-07 — no ring flips. Tip moved `677a71e2`→`1d445d29` (7 merges, 18:15–19:26 CEST 7 Oct), all small Adopt-ring a11y and hygiene wins: visible focus ring on nav text links (#1168), 44×44px targets on nav (#1205) and 404 CTAs (#1264), forced-colors borders on the contact CTA (#1296), and #1610 stopping bot-titled and test-only release lines from leaking onto `/whats-new/` (live HTML pass: no `Palette`, `Jules` or test-only lines visible). Prod Sentry release matches tip; generator meta still `Astro v7.2.9`. Upstream patch only: Astro **7.3.7** (`security.checkOrigin` JSON fix, AVIF dev MIME); adapter **14.3.4** / Wrangler **4.148.0** unchanged; Astro 7.4 / adapter 15 still beta. Hire locks hold (LinkedIn present, no mailto). Max-3 unchanged.
 
 | # | This week | Own |
 |---|---|---|
@@ -29,7 +29,7 @@ Hand material changes to **Nick**. Advise only — no implement/merge. Radar doe
 
 | Ring | In (for this site) |
 |---|---|
-| **Adopt** | CASE proof · Astro 7 + Workers Static Assets · one chat island · WCAG 2.2 AA as craft · AI disclosure + LinkedIn hire handoff · dock clearance as craft rule (live 900px still red) |
+| **Adopt** | CASE proof · Astro 7 + Workers Static Assets · one chat island · WCAG 2.2 AA as craft (focus ring, 44px targets, forced-colors landed 7 Oct) · AI disclosure + LinkedIn hire handoff · dock clearance as craft rule (live 900px still red) |
 | **Trial** | `ClientRouter` + persist chat · page-aware chips + citations · Workers AI + Gateway · real CF Images proof · twin eval set · closed-dock AI label · soft-nav RUM (measure only) |
 | **Assess** | Live collections as backbone · route/CDN cache · soft-nav as Search · WCAG 3.0 · Agents SDK as brand · voice chat |
 | **Hold** | Chat-as-homepage · fake email/CV · title inflation · Pages / Workers Sites · ungrounded bots · mesh SaaS chrome · Prism/aurora farms · public DoD/WoW counters (removed #1576 — keep out) |
@@ -41,6 +41,8 @@ Hand material changes to **Nick**. Advise only — no implement/merge. Radar doe
 3. Chips identical across pages · aurora/aurora-wash sitewide · case still `stock-2.jpg` ×2  
 
 _Retired 2026-10-07:_ public DoD/WoW visit-count chrome in footer (#1576, live)  
+_Retired 2026-10-08:_ bot/test-only release lines visible on `/whats-new/` (#1610, live)  
+_Low-priority note (view-source only, Dan, does not jump queue):_ an inline script comment `Optimization (⚡ Bolt)` still ships in page HTML — strip agent names from shipped comments when that file is next touched  
 
 <details>
 <summary>How to read rings</summary>
@@ -114,7 +116,7 @@ Rings are for **this site**, not the industry in general.
 
 **Don’t:** add public email/CV · rip out bottom chat · retitle away from PM/DevEx · ship Prism/aurora/glass farms · treat Agents SDK / Cloudflare OS as the brand · chase soft-nav Search this week.
 
-**Sources:** live HTML pass 2026-10-07 (home / work / IFS case / biography / contact) · tip `677a71e2` (#1122, #1576, #1595/#1596) · Sentry `677a71e2004374c040199b75622cd3e410cd04d9` · [astro@7.3.6](https://www.npmjs.com/package/astro) · [@astrojs/cloudflare@14.3.4 changelog](https://github.com/withastro/astro/blob/main/packages/integrations/cloudflare/CHANGELOG.md) · [wrangler@4.148.0 release](https://github.com/cloudflare/workers-sdk/releases/tag/wrangler%404.148.0) · [Cloudflare changelog](https://developers.cloudflare.com/changelog/) · prior: [astro@7.3.5](https://www.npmjs.com/package/astro) · [Astro 7.3 blog](https://astro.build/blog/astro-730/) · [astro.build/blog/](https://astro.build/blog/) · [@astrojs/cloudflare@14.3.3](https://www.npmjs.com/package/@astrojs/cloudflare) · [wrangler@4.146.0](https://www.npmjs.com/package/wrangler) · [wrangler@4.146.0 release](https://github.com/cloudflare/workers-sdk/releases/tag/wrangler%404.146.0) · [Astro deploy Cloudflare docs](https://docs.astro.build/en/guides/deploy/cloudflare/) · [CF Workers Astro guide](https://developers.cloudflare.com/workers/framework-guides/web-apps/astro/) · [Workers Static Assets](https://developers.cloudflare.com/workers/static-assets/) · portfolio-as-conversation / a11y chat (carry-forward: closed-dock AI label Trial) · prior NN/G + Art. 50 / accessible-disclosure commentary (carry-forward) · [WCAG 2.2](https://www.w3.org/TR/WCAG22/) · [Weekly Lighthouse 2026-09-28](Weekly-Lighthouse-2026-09-28) · [Weekly UX Heuristic 2026-09-12](Weekly-UX-Heuristic-2026-09-12) · prior: [Astro 7](https://astro.build/blog/astro-7/)
+**Sources:** live HTML pass 2026-10-08 (home / work / IFS case / biography / contact / whats-new) · tip `1d445d29` (#1168, #1204, #1205, #1226, #1264, #1296, #1610) · Sentry `1d445d29e37ef5492f65d09923552b283f50b171` · [astro@7.3.7 changelog](https://github.com/withastro/astro/blob/main/packages/astro/CHANGELOG.md) · prior: tip `677a71e2` (#1122, #1576, #1595/#1596) · [astro@7.3.6](https://www.npmjs.com/package/astro) · [@astrojs/cloudflare@14.3.4 changelog](https://github.com/withastro/astro/blob/main/packages/integrations/cloudflare/CHANGELOG.md) · [wrangler@4.148.0 release](https://github.com/cloudflare/workers-sdk/releases/tag/wrangler%404.148.0) · [Cloudflare changelog](https://developers.cloudflare.com/changelog/) · prior: [astro@7.3.5](https://www.npmjs.com/package/astro) · [Astro 7.3 blog](https://astro.build/blog/astro-730/) · [astro.build/blog/](https://astro.build/blog/) · [@astrojs/cloudflare@14.3.3](https://www.npmjs.com/package/@astrojs/cloudflare) · [wrangler@4.146.0](https://www.npmjs.com/package/wrangler) · [wrangler@4.146.0 release](https://github.com/cloudflare/workers-sdk/releases/tag/wrangler%404.146.0) · [Astro deploy Cloudflare docs](https://docs.astro.build/en/guides/deploy/cloudflare/) · [CF Workers Astro guide](https://developers.cloudflare.com/workers/framework-guides/web-apps/astro/) · [Workers Static Assets](https://developers.cloudflare.com/workers/static-assets/) · portfolio-as-conversation / a11y chat (carry-forward: closed-dock AI label Trial) · prior NN/G + Art. 50 / accessible-disclosure commentary (carry-forward) · [WCAG 2.2](https://www.w3.org/TR/WCAG22/) · [Weekly Lighthouse 2026-09-28](Weekly-Lighthouse-2026-09-28) · [Weekly UX Heuristic 2026-09-12](Weekly-UX-Heuristic-2026-09-12) · prior: [Astro 7](https://astro.build/blog/astro-7/)
 
 **Also:** [Live Taste Audit](Live-Taste-Audit) · [Taste Log](Taste-Log) · writing bar [UX Writing](UX-Writing)
 

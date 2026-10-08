@@ -4,9 +4,13 @@
 
 ## Exec summary
 
-Latest: **2026-10-07 quiet, one debt retired** — no ring flips; tip `677a71e2` removes the public DoD/WoW visit-count panel from the footer (#1576, live). Upstream patches only (Astro **7.3.6** / adapter **14.3.4** / Wrangler **4.148.0**); Astro 7.4 still beta. This week's #3 drops the DoD/WoW clause. Still red: dock clearance, stock case art, identical chips, sitewide aurora. No Alexander brief.
+Latest: **2026-10-08 quiet** — no ring flips; tip `1d445d29` lands small a11y wins (nav focus ring, 44px targets on nav and 404 CTAs, forced-colors contact CTA) and #1610 stops bot/test-only release lines leaking onto `/whats-new/`. Upstream Astro **7.3.7** patch only; Astro 7.4 still beta. Still red: dock clearance, stock case art, identical chips, sitewide aurora. No Alexander brief.
 
 ## Entries
+
+### 2026-10-08 — quiet
+
+No ring flips. Tip `677a71e2`→`1d445d29` (7 Oct 18:15–19:26 CEST: #1168 nav focus ring, #1205 nav touch targets, #1264 404 CTA 44px, #1296 forced-colors ContactCTA, #1204/#1226 regex hoisting, #1610 `/whats-new/` brand-leak fix — live HTML shows no Palette/Jules/test-only lines). Prod Sentry release matches tip. Live meta `Astro v7.2.9`. Upstream Astro **7.3.7** (checkOrigin JSON, AVIF dev MIME); adapter **14.3.4** / Wrangler **4.148.0** unchanged; 7.4 / adapter 15 beta. View-source note: inline comment `Optimization (⚡ Bolt)` still ships (low priority, Dan, no queue jump). Live debt otherwise unchanged (identical chips; case `stock-2.jpg` ×2; aurora sitewide; collapsed “Message…” / Open chat only; home `padding-bottom: 36dvh`). Hire locks hold. No Alexander brief.
 
 ### 2026-10-07 — quiet (debt retired)
 
