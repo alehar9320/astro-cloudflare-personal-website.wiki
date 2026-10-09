@@ -1,15 +1,15 @@
 # Taste Radar
 
-**Owner:** Sage (Thought Leader) · **Updated:** 2026-10-08 · Live tip `1d445d29`  
+**Owner:** Sage (Thought Leader) · **Updated:** 2026-10-09 · Live tip `f2b6c8d7`  
 One-line role: current Adopt / Trial / Assess / Hold + this week’s max-3 for https://me.alehar.workers.dev/
 
 ## Exec summary
 
-**Quiet** vs 2026-10-07 — no ring flips. Tip moved `677a71e2`→`1d445d29` (7 merges, 18:15–19:26 CEST 7 Oct), all small Adopt-ring a11y and hygiene wins: visible focus ring on nav text links (#1168), 44×44px targets on nav (#1205) and 404 CTAs (#1264), forced-colors borders on the contact CTA (#1296), and #1610 stopping bot-titled and test-only release lines from leaking onto `/whats-new/` (live HTML pass: no `Palette`, `Jules` or test-only lines visible). Prod Sentry release matches tip; generator meta still `Astro v7.2.9`. Upstream patch only: Astro **7.3.7** (`security.checkOrigin` JSON fix, AVIF dev MIME); adapter **14.3.4** / Wrangler **4.148.0** unchanged; Astro 7.4 / adapter 15 still beta. Hire locks hold (LinkedIn present, no mailto). Max-3 unchanged.
+**Quiet** vs 2026-10-08 — no ring flips. Tip moved `1d445d29`→`f2b6c8d7` (6 merges, 08:19–09:00 CEST 9 Oct). Biggest taste change: on laptops, open chat is now a conversation stage under the header instead of a sheet over a frozen page (#939), and a same-morning fix keeps the nav clickable when it wraps (#1634, closes #1633). That fits the chat lock (bottom dock, horizontal space, content or chat centre stage). Also: the analytics case drops a second primary CTA under the H1 (#990), safe JSON-LD serialisation (#1599), PostHog hire events after idle init (#1577). Prod Sentry release matches tip; generator meta still `Astro v7.2.9`. Upstream patch only: Astro **7.3.8** (internal bundling moves to Oxc/Rolldown), Wrangler **4.149.0**, adapter **14.3.4** unchanged; 7.4 / adapter 15 still beta. Hire locks hold. Max-3 unchanged; #1 now only covers the *collapsed* dock (clearance + AI label).
 
 | # | This week | Own |
 |---|---|---|
-| 1 | Finish dock clearance at ~800–900px + visible AI label on collapsed dock (keep bottom chat) | Johan · Dan · Ada |
+| 1 | Collapsed dock: finish clearance at ~800–900px + visible AI label (open stage landed #939/#1634; keep bottom chat) | Johan · Dan · Ada |
 | 2 | Replace `stock-2.jpg` with a genuine IFS DS artifact (prefer Cloudflare Images) | Eden · Drew · Dan |
 | 3 | Page-aware starter chips + aurora on home first viewport only (DoD/WoW chrome done via #1576) | Johan · Mira/Tim · Dan |
 
@@ -42,7 +42,8 @@ Hand material changes to **Nick**. Advise only — no implement/merge. Radar doe
 
 _Retired 2026-10-07:_ public DoD/WoW visit-count chrome in footer (#1576, live)  
 _Retired 2026-10-08:_ bot/test-only release lines visible on `/whats-new/` (#1610, live)  
-_Low-priority note (view-source only, Dan, does not jump queue):_ an inline script comment `Optimization (⚡ Bolt)` still ships in page HTML — strip agent names from shipped comments when that file is next touched  
+_2026-10-09:_ laptop open-chat stage under header live (#939 + nav fix #1634) — open state OK; collapsed-dock debt above still red  
+_Low-priority notes (Dan/Eden, do not jump queue):_ `/whats-new/` “This week” shows an engineering line (“Expose window.posthog after idle init for hire events”) — reword for visitors or filter. _View-source only, Dan, does not jump queue):_ an inline script comment `Optimization (⚡ Bolt)` still ships in page HTML — strip agent names from shipped comments when that file is next touched  
 
 <details>
 <summary>How to read rings</summary>

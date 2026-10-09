@@ -4,9 +4,13 @@
 
 ## Exec summary
 
-Latest: **2026-10-08 quiet** — no ring flips; tip `1d445d29` lands small a11y wins (nav focus ring, 44px targets on nav and 404 CTAs, forced-colors contact CTA) and #1610 stops bot/test-only release lines leaking onto `/whats-new/`. Upstream Astro **7.3.7** patch only; Astro 7.4 still beta. Still red: dock clearance, stock case art, identical chips, sitewide aurora. No Alexander brief.
+Latest: **2026-10-09 quiet** — no ring flips; tip `f2b6c8d7` gives laptop open chat a stage under the header (#939, nav fix #1634) and drops a duplicate CTA on the analytics case (#990). Upstream Astro **7.3.8** / Wrangler **4.149.0** patch only. Still red: collapsed-dock clearance + AI label, stock case art, identical chips, sitewide aurora. No Alexander brief.
 
 ## Entries
+
+### 2026-10-09 — quiet
+
+No ring flips. Tip `1d445d29`→`f2b6c8d7` (9 Oct 08:19–09:00 CEST: #939 laptop open chat as a stage under the header; #1634 fixes #1633 nav covered at 1024px; #990 analytics case single primary CTA; #1599 safe JSON-LD; #1577 PostHog hire events; #1616 docs). Prod Sentry release matches tip. Live meta `Astro v7.2.9`. Upstream Astro **7.3.8** (Oxc/Rolldown internal bundling, 404 `Astro.cache` fix), Wrangler **4.149.0** (event accounts, asset upload Retry-After); adapter **14.3.4** unchanged. `/whats-new/` has no bot-titled lines, but “This week” carries an engineering line about window.posthog (low priority, Eden/Dan). Live debt otherwise unchanged (identical chips; case `stock-2.jpg` ×2; aurora sitewide; collapsed “Open chat” only; home `padding-bottom: 36dvh`; `⚡ Bolt` comment in view-source). Hire locks hold. No Alexander brief.
 
 ### 2026-10-08 — quiet
 
