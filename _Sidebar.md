@@ -17,6 +17,7 @@
 
 **UX heuristics (Johan)**
 
+- [Weekly UX heuristic (10 Oct)](Weekly-UX-Heuristic-2026-10-10)
 - [Weekly UX heuristic (12 Sep)](Weekly-UX-Heuristic-2026-09-12)
 
 **Taste & practice**
