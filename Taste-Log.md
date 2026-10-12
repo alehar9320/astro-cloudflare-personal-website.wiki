@@ -4,9 +4,13 @@
 
 ## Exec summary
 
-Latest: **2026-10-09 quiet** — no ring flips; tip `f2b6c8d7` gives laptop open chat a stage under the header (#939, nav fix #1634) and drops a duplicate CTA on the analytics case (#990). Upstream Astro **7.3.8** / Wrangler **4.149.0** patch only. Still red: collapsed-dock clearance + AI label, stock case art, identical chips, sitewide aurora. No Alexander brief.
+Latest: **2026-10-12 quiet** — no ring flips; tip `73937408` consolidates hire to chrome ContactCTA, quiets open chat to “AI twin”, and rewrites `/whats-new/` for visitors. Upstream npm still Astro **7.3.8** / adapter **14.3.4** / Wrangler **4.149.0**. Still red: collapsed-dock clearance + AI label, stock case art, identical chips, sitewide aurora. No Alexander brief.
 
 ## Entries
+
+### 2026-10-12 — quiet
+
+No ring flips. Tip `f2b6c8d7`→`73937408` (52 commits, 9–12 Oct CEST). Taste-relevant live: hire in-body CTAs removed in favour of chrome ContactCTA (#1109/#983/#1107/#1110/#1116/#1642); open chat h2 → “AI twin” (#1019); chat message field named for SR (#943); `/whats-new/` visitor outcome lines + eng-line filter (#1167/#1670/#1665); footer light-mode contrast ≥4.5:1 + reduced-motion (#1693); biography case deep-links (#1034/#1035). Main also has #1694 Aurora proof-card slide (does not retire sitewide aurora Hold) and #1699 Latest-updates fallback. Live meta `Astro v7.2.9`. Lockfile still pins Astro 7.2.9 / adapter 14.2.3 / wrangler 4.127.1; upstream npm unchanged vs 9 Oct (7.3.8 / 14.3.4 / 4.149.0); 7.4 / adapter 15 beta. Industry: grounded portfolio-chat + WCAG craft (e.g. Samantha Ewing AI portfolio) reinforces Trial closed-dock AI label — no flip. Live debt otherwise unchanged (identical chips; case `stock-2.jpg` ×2; aurora sitewide; collapsed “Message…” / Open chat only; home `padding-bottom: 36dvh`; `⚡ Bolt` comment in view-source). Hire locks hold. No Alexander brief.
 
 ### 2026-10-09 — quiet
 

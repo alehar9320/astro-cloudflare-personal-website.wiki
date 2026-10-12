@@ -1,11 +1,11 @@
 # Live Taste Audit
 
-**Owner:** Sage · **Date:** 2026-08-28 · Baseline visual pass · **Re-checked:** 2026-10-09 (HTML)  
+**Owner:** Sage · **Date:** 2026-08-28 · Baseline visual pass · **Re-checked:** 2026-10-12 (HTML)  
 Current rings + this week: [Taste Radar](Taste-Radar)
 
 ## Exec summary
 
-Baseline found **title-first quieter home + LinkedIn hire** working, and **P0 dock collision + sitewide aurora** as the loudest taste fails. Stock/thin proof and under-merchandised twin were P1. **2026-10-09 HTML re-check (tip `f2b6c8d7`):** laptop open chat is now a stage under the header (#939/#1634), easing the open-state side of the P0 dock finding; collapsed dock unchanged. **2026-10-08 (tip `1d445d29`):** DoD/WoW footer chrome stays gone (#1576); `/whats-new/` no longer shows bot-titled or test-only lines (#1610); nav focus ring and 44px targets landed. Still live: identical chips, `stock-2.jpg` ×2, aurora/aurora-wash sitewide, collapsed “Message…” / Open chat only. Hire locks hold (LinkedIn present, no mailto). Non-fixes: do not add email/CV or remove bottom chat.
+Baseline found **title-first quieter home + LinkedIn hire** working, and **P0 dock collision + sitewide aurora** as the loudest taste fails. Stock/thin proof and under-merchandised twin were P1. **2026-10-12 HTML re-check (tip `73937408`):** open chat shows quiet “AI twin” heading (#1019); hire CTAs are chrome ContactCTA only; `/whats-new/` visitor plain language (posthog eng line gone). **2026-10-09 (tip `f2b6c8d7`):** laptop open chat as stage under header (#939/#1634). **2026-10-08:** DoD/WoW footer chrome gone (#1576); `/whats-new/` no bot/test lines (#1610). Still live: identical chips, `stock-2.jpg` ×2, aurora/aurora-wash sitewide, collapsed “Message…” / Open chat only, home `padding-bottom: 36dvh`. Hire locks hold (LinkedIn present, no mailto). Non-fixes: do not add email/CV or remove bottom chat.
 
 | Priority | Finding |
 |---|---|
