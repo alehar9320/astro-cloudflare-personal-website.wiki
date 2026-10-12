@@ -3,7 +3,7 @@
 Visitor journey SoT for the personal site: **current (as-is)** and **end-state (to-be)**. Owned by Josephine.
 
 **Live:** https://me.alehar.workers.dev/  
-**Last verified:** 2026-10-05 (Europe/Stockholm)
+**Last verified:** 2026-10-12 (Europe/Stockholm)
 
 ## Exec summary
 
@@ -19,7 +19,7 @@ Visitor journey SoT for the personal site: **current (as-is)** and **end-state (
 | 4 | `/work/` (and thesis/IFS body) still stacks loud body LinkedIn + aside ContactCTA; twin mouths | Clear second actions; CTAs never covered by dock; one hire primary per surface |
 | 5 | Contact twin quieter (good) — keep it | Contact stays hire-first; twin stays demoted |
 
-Product order stays on labeled `roadmap` / `now` / `next` issues and [#617](https://github.com/alehar9320/astro-cloudflare-personal-website/issues/617). This page is not a queue. **Queue now:** `now` = [#1574](https://github.com/alehar9320/astro-cloudflare-personal-website/issues/1574) (named hire events in PostHog), `next` = [#1118](https://github.com/alehar9320/astro-cloudflare-personal-website/issues/1118) (footer LinkedIn counted as hire). Both follow Nick's hire-first steer and are journey-safe, but they are measurement, not visitor-facing fixes — they do not close these gaps. Live tip `9ff88fc1` (#1488, copy tidy on an earlier case only). Blueprint gaps still lack a `now`/`next` owner.
+Product order stays on labeled `roadmap` / `now` / `next` issues and [#617](https://github.com/alehar9320/astro-cloudflare-personal-website/issues/617). This page is not a queue. **Queue now:** `now` = [#1659](https://github.com/alehar9320/astro-cloudflare-personal-website/issues/1659) (What's New continues to the IFS Design System case on this site), `next` = [#1703](https://github.com/alehar9320/astro-cloudflare-personal-website/issues/1703) (IFS case → one clear next read: AI coding copilots) and [#1663](https://github.com/alehar9320/astro-cloudflare-personal-website/issues/1663) (/okr/ live Currents + PR-health KRs). Live tip `73937408` ([#1579](https://github.com/alehar9320/astro-cloudflare-personal-website/issues/1579) What's New latest-updates fallback). Hire measurement [#1574](https://github.com/alehar9320/astro-cloudflare-personal-website/issues/1574)/[#1118](https://github.com/alehar9320/astro-cloudflare-personal-website/issues/1118) closed. Blueprint gaps 1–4 still lack a `now`/`next` owner ([#1093](https://github.com/alehar9320/astro-cloudflare-personal-website/issues/1093) later for Live badge; [#1071](https://github.com/alehar9320/astro-cloudflare-personal-website/issues/1071) later for twin mouths; tall ~36dvh stage still live).
 
 ## Hard locks
 
@@ -36,7 +36,7 @@ Product order stays on labeled `roadmap` / `now` / `next` issues and [#617](http
 <details>
 <summary>Current journey (as-is) — full steps</summary>
 
-Verified against live https://me.alehar.workers.dev/ (2026-10-05; release `9ff88fc1`; HTML + CSS walk — home, open-chat markup, `/work/`, IFS case, `/contact`).
+Verified against live https://me.alehar.workers.dev/ (2026-10-12; tip `73937408`; HTML + CSS walk — home, open-chat markup, `/work/`, IFS case, `/contact`, `/whats-new/`).
 
 ### Cold land on Home
 
@@ -71,7 +71,7 @@ Verified against live https://me.alehar.workers.dev/ (2026-10-05; release `9ff88
 
 ### Orient / meta
 
-`/this-site/`, What’s New, roadmap / OKR are available; they are not the hire path.
+`/this-site/`, What’s New (latest-updates fallback when the 30-day window is empty), roadmap / OKR are available; they are not the hire path.
 
 ```mermaid
 flowchart LR
