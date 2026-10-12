@@ -125,7 +125,7 @@ Weekly PostHog snapshot of the live host. Production only. Not a roadmap.
 | [CHANGELOG.md](https://github.com/alehar9320/astro-cloudflare-personal-website/blob/main/CHANGELOG.md) | Stub only — do not maintain; Releases are canonical. Pointer draft [#1173](https://github.com/alehar9320/astro-cloudflare-personal-website/pull/1173). |
 | [persona-alignment](https://github.com/alehar9320/astro-cloudflare-personal-website/blob/main/.agents/skills/persona-alignment/SKILL.md) | Agent skill for bio/work edits. On main still points at dead `about.astro`; draft [#1169](https://github.com/alehar9320/astro-cloudflare-personal-website/pull/1169) → `/biography/`. |
 | [Tech Radar](Tech-Radar) | ThoughtWorks-style Adopt / Trial / Assess / Hold for the live stack. Free-only + OSS personal-use. Sweep 2026-09-07 CEST. Distinct from [Taste Radar](Taste-Radar). |
-| [Weekly Lighthouse (14 Sep 2026)](Weekly-Lighthouse-2026-09-14) | Latest lab + field perf snapshot for prod tip (SILENT vs 7 Sep). Standing FAIL still #888 / #889 / #890. Map link only — not a roadmap. Prior: [7 Sep](Weekly-Lighthouse-2026-09-07). |
+| [Weekly Lighthouse (12 Oct 2026)](Weekly-Lighthouse-2026-10-12) | Latest lab + field perf snapshot for prod tip (SILENT vs 5 Oct). Standing FAIL still #888 / #889 / #890. Map link only — not a roadmap. Prior: [5 Oct](Weekly-Lighthouse-2026-10-05). |
 | GitHub Releases | Canonical changelog (`/whats-new/` is the visitor rewrite) |
 
 **Production:** Cloudflare Workers only ([ADR 0001](https://github.com/alehar9320/astro-cloudflare-personal-website/blob/main/docs/adr/0001-cloudflare-production-render-jules.md)). Render is the Jules test env, not failover.
