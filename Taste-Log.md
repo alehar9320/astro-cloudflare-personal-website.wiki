@@ -4,9 +4,14 @@
 
 ## Exec summary
 
-Latest: **2026-10-12 quiet** — no ring flips; tip `73937408` consolidates hire to chrome ContactCTA, quiets open chat to “AI twin”, and rewrites `/whats-new/` for visitors. Upstream npm still Astro **7.3.8** / adapter **14.3.4** / Wrangler **4.149.0**. Still red: collapsed-dock clearance + AI label, stock case art, identical chips, sitewide aurora. No Alexander brief.
+Latest: **2026-10-13 quiet** — no ring flips; tip `c91e7983` (+3: whats-new visitor words #1700, footer dark contrast #1702, IFS DS next-case #1712). Upstream npm still Astro **7.3.8** / adapter **14.3.4** / Wrangler **4.149.0**. Still red: collapsed-dock clearance + AI label, stock case art, identical chips, sitewide aurora. No Alexander brief.
 
 ## Entries
+
+### 2026-10-13 — quiet
+
+No ring flips. Tip `73937408`→`c91e7983` (3 commits, 12 Oct CEST: #1700 `/whats-new/` drop bare workflow/context words; #1702 footer dark-mode resting link contrast ≥4.5:1; #1712 next-case link on IFS Design System → AI coding copilots). Live tip SHA in HTML matches `c91e7983…`. Live meta `Astro v7.2.9`. Lockfile still pins Astro 7.2.9 / adapter 14.2.3 / wrangler 4.127.1; upstream npm unchanged (7.3.8 / 14.3.4 / 4.149.0). Industry: EAA + Art. 50 accessible AI disclosure (Legalithm) + Workers Static Assets docs refresh reinforce Trial closed-dock AI label and Adopt Workers Static Assets — no flip; reduced-motion craft commentary reinforces aurora Hold. Live debt unchanged (identical chips; case `stock-2.jpg` ×2; aurora sitewide; collapsed “Message…” / Open chat only; home `padding-bottom: 36dvh`; `⚡ Bolt` comment in view-source). Hire locks hold. No Alexander brief.
+
 
 ### 2026-10-12 — quiet
 

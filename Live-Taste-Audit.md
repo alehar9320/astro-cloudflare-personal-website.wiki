@@ -1,11 +1,11 @@
 # Live Taste Audit
 
-**Owner:** Sage · **Date:** 2026-08-28 · Baseline visual pass · **Re-checked:** 2026-10-12 (HTML)  
+**Owner:** Sage · **Date:** 2026-08-28 · Baseline visual pass · **Re-checked:** 2026-10-13 (HTML)  
 Current rings + this week: [Taste Radar](Taste-Radar)
 
 ## Exec summary
 
-Baseline found **title-first quieter home + LinkedIn hire** working, and **P0 dock collision + sitewide aurora** as the loudest taste fails. Stock/thin proof and under-merchandised twin were P1. **2026-10-12 HTML re-check (tip `73937408`):** open chat shows quiet “AI twin” heading (#1019); hire CTAs are chrome ContactCTA only; `/whats-new/` visitor plain language (posthog eng line gone). **2026-10-09 (tip `f2b6c8d7`):** laptop open chat as stage under header (#939/#1634). **2026-10-08:** DoD/WoW footer chrome gone (#1576); `/whats-new/` no bot/test lines (#1610). Still live: identical chips, `stock-2.jpg` ×2, aurora/aurora-wash sitewide, collapsed “Message…” / Open chat only, home `padding-bottom: 36dvh`. Hire locks hold (LinkedIn present, no mailto). Non-fixes: do not add email/CV or remove bottom chat.
+Baseline found **title-first quieter home + LinkedIn hire** working, and **P0 dock collision + sitewide aurora** as the loudest taste fails. Stock/thin proof and under-merchandised twin were P1. **2026-10-13 HTML re-check (tip `c91e7983`):** next-case link on IFS DS (#1712); footer dark-mode resting links ≥4.5:1 (#1702); `/whats-new/` no bare workflow/context lines (#1700). **2026-10-12 (tip `73937408`):** open chat “AI twin” (#1019); hire CTAs chrome ContactCTA only; `/whats-new/` visitor plain language. **2026-10-09:** laptop open chat under header (#939/#1634). Still live: identical chips, `stock-2.jpg` ×2, aurora/aurora-wash sitewide, collapsed “Message…” / Open chat only, home `padding-bottom: 36dvh`. Hire locks hold (LinkedIn present, no mailto). Non-fixes: do not add email/CV or remove bottom chat.
 
 | Priority | Finding |
 |---|---|
@@ -29,6 +29,7 @@ Visitor-first · LinkedIn-only hire · PM/DevEx title · chat at bottom · “up
 - Quieter home: title, one CTA, one proof card, short bio
 - Case shape: TL;DR → Problem → Approach → Outcome → Metrics
 - Skip link, semantic headings, light/dark toggle
+- Next-case link on IFS DS case (#1712, live 13 Oct re-check)
 
 ### Fail detail
 
