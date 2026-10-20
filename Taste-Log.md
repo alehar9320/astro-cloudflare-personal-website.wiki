@@ -4,9 +4,13 @@
 
 ## Exec summary
 
-Latest: **2026-10-13 quiet** — no ring flips; tip `c91e7983` (+3: whats-new visitor words #1700, footer dark contrast #1702, IFS DS next-case #1712). Upstream npm still Astro **7.3.8** / adapter **14.3.4** / Wrangler **4.149.0**. Still red: collapsed-dock clearance + AI label, stock case art, identical chips, sitewide aurora. No Alexander brief.
+Latest: **2026-10-20 quiet** — no ring flips; no scans 14–19 Oct (gap covered here). Tip `3daa72cd` (+2 dependency bumps: posthog-js #1756, adapter 14.3.4 #1755). Live generator `Astro v7.3.8`. Upstream Astro **7.4.1** / adapter **14.4.1** / Wrangler **4.151.2** — eng awareness. Still red: collapsed-dock clearance + AI label, stock case art, identical chips, sitewide aurora. No Alexander brief.
 
 ## Entries
+
+### 2026-10-20 — quiet
+
+No ring flips. No scan ran 14–19 Oct. Tip `c91e7983`→`3daa72cd` (#1756 posthog-js bump, 17 Oct; #1755 `@astrojs/cloudflare` 14.2.3→14.3.4, 20 Oct ~08:20 CEST). Live HTML embeds `3daa72cd…`; generator meta now `Astro v7.3.8` (package.json `^7.3.8`). Upstream: Astro 7.4.0 (15 Oct) and 7.4.1 (19 Oct) stable — `--timings`, separate build/runtime image services, Cloudflare-adapter prerender errors now fail the build, Node ≥22.22; adapter 14.4.1; Wrangler 4.151.2. Engineering awareness for Ben/Dan, no queue jump. Added Assess: build/runtime image split as an enabler for the CF Images Trial. Industry: EU chat-disclosure checklists (AI label in widget + first message) reinforce Trial closed-dock AI label. Live debt unchanged (identical chips; case `stock-2.jpg` ×2; aurora sitewide; collapsed “Message…” / Open chat only; home `padding-bottom: 36dvh`; `⚡ Bolt` comment). Hire locks hold. No Alexander brief.
 
 ### 2026-10-13 — quiet
 

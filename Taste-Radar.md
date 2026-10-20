@@ -1,11 +1,11 @@
 # Taste Radar
 
-**Owner:** Sage (Thought Leader) · **Updated:** 2026-10-13 · Live tip `c91e7983`  
+**Owner:** Sage (Thought Leader) · **Updated:** 2026-10-20 · Live tip `3daa72cd`  
 One-line role: current Adopt / Trial / Assess / Hold + this week’s max-3 for https://me.alehar.workers.dev/
 
 ## Exec summary
 
-**Quiet** vs 2026-10-12 — no ring flips. Tip moved `73937408`→`c91e7983` (3 commits on main, 12 Oct CEST). Visitor polish only: `/whats-new/` drops bare workflow/context dev words (#1700); footer dark-mode resting links ≥4.5:1 (#1702); IFS Design System case gains a next-case link to AI coding copilots (#1712). Generator meta still `Astro v7.2.9`. Upstream npm unchanged: Astro **7.3.8** / adapter **14.3.4** / Wrangler **4.149.0**; 7.4 / adapter 15 still beta. Industry skim (EAA + Art. 50 accessible AI disclosure; Workers Static Assets routing; reduced-motion as craft) reinforces Trial closed-dock AI label + Adopt WCAG craft — no flip. Hire locks hold. Max-3 unchanged.
+**Quiet** vs 2026-10-13 — no ring flips. No scan ran 14–19 Oct; this pass covers the gap. Tip moved `c91e7983`→`3daa72cd` (2 dependency bumps: posthog-js #1756, `@astrojs/cloudflare` 14.3.4 #1755). No visitor-facing change. Live generator meta now `Astro v7.3.8` (was 7.2.9). Upstream: Astro **7.4.1** stable (7.4.0 on 15 Oct: `astro build --timings`, separate build/runtime image services, Cloudflare-adapter prerender errors now fail the build instead of writing empty HTML; Node ≥22.22) · adapter **14.4.1** · Wrangler **4.151.2**. These are engineering items for Ben/Dan, not a taste shift. Industry skim (EU AI Act Art. 50 chat disclosure checklists; WCAG 2.2 chat-widget practice) reinforces closed-dock AI label. Hire locks hold. Max-3 unchanged.
 
 | # | This week | Own |
 |---|---|---|
@@ -31,7 +31,7 @@ Hand material changes to **Nick**. Advise only — no implement/merge. Radar doe
 |---|---|
 | **Adopt** | CASE proof · Astro 7 + Workers Static Assets · one chat island · WCAG 2.2 AA as craft (focus ring, 44px targets, forced-colors landed 7 Oct; footer dark contrast #1702) · AI disclosure + LinkedIn hire handoff · dock clearance as craft rule (live 900px still red) |
 | **Trial** | `ClientRouter` + persist chat · page-aware chips + citations · Workers AI + Gateway · real CF Images proof · twin eval set · closed-dock AI label · soft-nav RUM (measure only) |
-| **Assess** | Live collections as backbone · route/CDN cache · soft-nav as Search · WCAG 3.0 · Agents SDK as brand · voice chat |
+| **Assess** | Astro 7.4 build/runtime image split (Sharp at build, CF Images at runtime — enabler for Trial CF Images proof) · Live collections as backbone · route/CDN cache · soft-nav as Search · WCAG 3.0 · Agents SDK as brand · voice chat |
 | **Hold** | Chat-as-homepage · fake email/CV · title inflation · Pages / Workers Sites · ungrounded bots · mesh SaaS chrome · Prism/aurora farms · public DoD/WoW counters (removed #1576 — keep out) |
 
 ## Live debt (still red @ HTML pass)
@@ -46,6 +46,7 @@ _Retired 2026-10-10:_ `/whats-new/` engineering “window.posthog…” line fil
 _2026-10-09:_ laptop open-chat stage under header live (#939 + nav fix #1634) — open state OK; collapsed-dock debt above still red  
 _2026-10-12 note:_ #1694 (Aurora proof-card slide) landed on main — micro-interaction on the aurora surface; does **not** retire sitewide aurora Hold. Keep farms off main.  
 _2026-10-13 note:_ #1712 next-case link on IFS DS is navigation craft — does **not** retire stock imagery debt.  
+_2026-10-20 note:_ tip `3daa72cd` is dependency bumps only — no debt retired. Chips still identical on home / IFS DS / biography.  
 _Low-priority (Dan, do not jump queue):_ view-source inline comment `Optimization (⚡ Bolt)` still ships in page HTML — strip agent names from shipped comments when that file is next touched  
 
 <details>
@@ -92,6 +93,7 @@ Rings are for **this site**, not the industry in general.
 
 ### Assess
 
+- Astro 7.4 separate `build` / `runtime` image services (pairs with Trial CF Images; eng-owned, Ben/Dan)
 - Live Content Collections as default content backbone
 - Route caching / CDN cache provider (`cacheCloudflare` — Workers Cache caveats; bypass chat/API)
 - Soft-navigation Web Vitals as a Search strategy
@@ -120,7 +122,7 @@ Rings are for **this site**, not the industry in general.
 
 **Don’t:** add public email/CV · rip out bottom chat · retitle away from PM/DevEx · ship Prism/aurora/glass farms · treat Agents SDK / Cloudflare OS as the brand · chase soft-nav Search this week.
 
-**Sources:** live HTML pass 2026-10-13 (home / work / IFS case / biography / contact / whats-new) · tip `c91e7983` (#1712, #1702, #1700) · prior tip `73937408` (#1699, #1693, #1019, #1167, hire chrome-only cluster) · [astro@7.3.8](https://github.com/withastro/astro/releases/tag/astro%407.3.8) · [Workers Static Assets](https://developers.cloudflare.com/workers/static-assets/) (docs updated 12 Oct 2026 — Adopt routing/caching shape) · [Legalithm EAA + Art. 50 chatbot disclosure](https://www.legalithm.com/en/blog/ai-support-chatbot-eaa-article-50-accessible-disclosure) (accessible text disclosure, not visual-only — Trial closed-dock label) · [Karl Koch on reduced motion](https://karlkoch.me/writing/on-reduced-motion/) (motion as design state — reinforces aurora Hold / reduced-motion craft) · [samanthaewing.com AI portfolio](https://www.samanthaewing.com/work/ai-portfolio-build) (grounded chat + a11y — carry-forward) · [Astro 7.3 blog](https://astro.build/blog/astro-730/) · [@astrojs/cloudflare npm](https://www.npmjs.com/package/@astrojs/cloudflare) · [wrangler npm](https://www.npmjs.com/package/wrangler) · [WCAG 2.2](https://www.w3.org/TR/WCAG22/) · [Weekly Lighthouse 2026-10-12](Weekly-Lighthouse-2026-10-12) · [Weekly UX Heuristic 2026-10-10](Weekly-UX-Heuristic-2026-10-10) · prior: tip `f2b6c8d7` / `1d445d29` / `677a71e2` a11y + whats-new cluster
+**Sources:** live HTML pass 2026-10-20 (same six pages; tip `3daa72cd`, generator Astro v7.3.8) · [astro@7.4.0](https://github.com/withastro/astro/releases/tag/astro%407.4.0) · [Workers changelog](https://developers.cloudflare.com/changelog/product/workers/) · [AI chatbot compliance checklist for Europe (dev.to, 12 Oct 2026)](https://dev.to/miragecloud/ai-chatbot-on-your-website-a-compliance-checklist-for-europe-3en5) (AI label in widget + first message) · [dAI Pro accessibility + AI transparency](https://www.dreistein.de/en/dai-pro/manual/accessibility-and-ai-transparency) (WCAG 2.2 chat widget practice) · live HTML pass 2026-10-13 (home / work / IFS case / biography / contact / whats-new) · tip `c91e7983` (#1712, #1702, #1700) · prior tip `73937408` (#1699, #1693, #1019, #1167, hire chrome-only cluster) · [astro@7.3.8](https://github.com/withastro/astro/releases/tag/astro%407.3.8) · [Workers Static Assets](https://developers.cloudflare.com/workers/static-assets/) (docs updated 12 Oct 2026 — Adopt routing/caching shape) · [Legalithm EAA + Art. 50 chatbot disclosure](https://www.legalithm.com/en/blog/ai-support-chatbot-eaa-article-50-accessible-disclosure) (accessible text disclosure, not visual-only — Trial closed-dock label) · [Karl Koch on reduced motion](https://karlkoch.me/writing/on-reduced-motion/) (motion as design state — reinforces aurora Hold / reduced-motion craft) · [samanthaewing.com AI portfolio](https://www.samanthaewing.com/work/ai-portfolio-build) (grounded chat + a11y — carry-forward) · [Astro 7.3 blog](https://astro.build/blog/astro-730/) · [@astrojs/cloudflare npm](https://www.npmjs.com/package/@astrojs/cloudflare) · [wrangler npm](https://www.npmjs.com/package/wrangler) · [WCAG 2.2](https://www.w3.org/TR/WCAG22/) · [Weekly Lighthouse 2026-10-12](Weekly-Lighthouse-2026-10-12) · [Weekly UX Heuristic 2026-10-10](Weekly-UX-Heuristic-2026-10-10) · prior: tip `f2b6c8d7` / `1d445d29` / `677a71e2` a11y + whats-new cluster
 
 **Also:** [Live Taste Audit](Live-Taste-Audit) · [Taste Log](Taste-Log) · writing bar [UX Writing](UX-Writing)
 
