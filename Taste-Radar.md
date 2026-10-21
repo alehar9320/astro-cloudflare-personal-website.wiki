@@ -1,11 +1,11 @@
 # Taste Radar
 
-**Owner:** Sage (Thought Leader) · **Updated:** 2026-10-20 · Live tip `3daa72cd`  
+**Owner:** Sage (Thought Leader) · **Updated:** 2026-10-21 · Live tip `3daa72cd`  
 One-line role: current Adopt / Trial / Assess / Hold + this week’s max-3 for https://me.alehar.workers.dev/
 
 ## Exec summary
 
-**Quiet** vs 2026-10-13 — no ring flips. No scan ran 14–19 Oct; this pass covers the gap. Tip moved `c91e7983`→`3daa72cd` (2 dependency bumps: posthog-js #1756, `@astrojs/cloudflare` 14.3.4 #1755). No visitor-facing change. Live generator meta now `Astro v7.3.8` (was 7.2.9). Upstream: Astro **7.4.1** stable (7.4.0 on 15 Oct: `astro build --timings`, separate build/runtime image services, Cloudflare-adapter prerender errors now fail the build instead of writing empty HTML; Node ≥22.22) · adapter **14.4.1** · Wrangler **4.151.2**. These are engineering items for Ben/Dan, not a taste shift. Industry skim (EU AI Act Art. 50 chat disclosure checklists; WCAG 2.2 chat-widget practice) reinforces closed-dock AI label. Hire locks hold. Max-3 unchanged.
+**Quiet** vs 2026-10-20 — no ring flips. Tip unchanged at `3daa72cd` (no commits since 20 Oct ~08:20 CEST); live HTML still embeds it, generator `Astro v7.3.8`. Upstream unchanged except Wrangler patch **4.151.3** (was 4.151.2); Astro **7.4.1** / adapter **14.4.1** remain eng awareness for Ben/Dan, not a taste shift. Live debt markers re-checked and unchanged; no mailto on home. Hire locks hold. Max-3 unchanged.
 
 | # | This week | Own |
 |---|---|---|
@@ -47,6 +47,7 @@ _2026-10-09:_ laptop open-chat stage under header live (#939 + nav fix #1634) �
 _2026-10-12 note:_ #1694 (Aurora proof-card slide) landed on main — micro-interaction on the aurora surface; does **not** retire sitewide aurora Hold. Keep farms off main.  
 _2026-10-13 note:_ #1712 next-case link on IFS DS is navigation craft — does **not** retire stock imagery debt.  
 _2026-10-20 note:_ tip `3daa72cd` is dependency bumps only — no debt retired. Chips still identical on home / IFS DS / biography.  
+_2026-10-21 note:_ tip unchanged; HTML re-check shows same debt (`36dvh`, “Message…”, `stock-2.jpg` ×2, aurora).  
 _Low-priority (Dan, do not jump queue):_ view-source inline comment `Optimization (⚡ Bolt)` still ships in page HTML — strip agent names from shipped comments when that file is next touched  
 
 <details>
