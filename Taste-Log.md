@@ -4,9 +4,13 @@
 
 ## Exec summary
 
-Latest: **2026-10-21 quiet** — no ring flips. Tip still `3daa72cd`, live generator `Astro v7.3.8`. Only upstream move: Wrangler **4.151.3** patch. Still red: collapsed-dock clearance + AI label, stock case art, identical chips, sitewide aurora. No Alexander brief.
+Latest: **2026-10-22 quiet** — no ring flips. Tip still `3daa72cd`, live generator `Astro v7.3.8`. Upstream patches only: Astro **7.4.2**, adapter **14.4.2**. Still red: collapsed-dock clearance + AI label, stock case art, identical chips, sitewide aurora. No Alexander brief.
 
 ## Entries
+
+### 2026-10-22 — quiet
+
+No ring flips. No new commits on main since `3daa72cd`. Live HTML matches tip; debt markers unchanged (home `36dvh`, collapsed “Message…”, IFS DS `stock-2.jpg` ×2, aurora; no mailto). Upstream Astro 7.4.1→7.4.2, adapter 14.4.1→14.4.2 (patches); Wrangler 4.151.3 unchanged. No Alexander brief.
 
 ### 2026-10-21 — quiet
 

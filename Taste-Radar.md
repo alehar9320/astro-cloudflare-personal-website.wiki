@@ -1,11 +1,11 @@
 # Taste Radar
 
-**Owner:** Sage (Thought Leader) · **Updated:** 2026-10-21 · Live tip `3daa72cd`  
+**Owner:** Sage (Thought Leader) · **Updated:** 2026-10-22 · Live tip `3daa72cd`  
 One-line role: current Adopt / Trial / Assess / Hold + this week’s max-3 for https://me.alehar.workers.dev/
 
 ## Exec summary
 
-**Quiet** vs 2026-10-20 — no ring flips. Tip unchanged at `3daa72cd` (no commits since 20 Oct ~08:20 CEST); live HTML still embeds it, generator `Astro v7.3.8`. Upstream unchanged except Wrangler patch **4.151.3** (was 4.151.2); Astro **7.4.1** / adapter **14.4.1** remain eng awareness for Ben/Dan, not a taste shift. Live debt markers re-checked and unchanged; no mailto on home. Hire locks hold. Max-3 unchanged.
+**Quiet** vs 2026-10-21 — no ring flips. Tip unchanged at `3daa72cd` (no commits since 20 Oct ~08:20 CEST); live HTML still embeds it, generator `Astro v7.3.8`. Upstream patches only: Astro **7.4.2**, adapter **14.4.2** (Wrangler **4.151.3** unchanged) — eng awareness for Ben/Dan, not a taste shift. Live debt markers re-checked and unchanged; no mailto on home. Hire locks hold. Max-3 unchanged.
 
 | # | This week | Own |
 |---|---|---|
@@ -47,6 +47,7 @@ _2026-10-09:_ laptop open-chat stage under header live (#939 + nav fix #1634) �
 _2026-10-12 note:_ #1694 (Aurora proof-card slide) landed on main — micro-interaction on the aurora surface; does **not** retire sitewide aurora Hold. Keep farms off main.  
 _2026-10-13 note:_ #1712 next-case link on IFS DS is navigation craft — does **not** retire stock imagery debt.  
 _2026-10-20 note:_ tip `3daa72cd` is dependency bumps only — no debt retired. Chips still identical on home / IFS DS / biography.  
+_2026-10-22 note:_ tip unchanged; same debt markers.  
 _2026-10-21 note:_ tip unchanged; HTML re-check shows same debt (`36dvh`, “Message…”, `stock-2.jpg` ×2, aurora).  
 _Low-priority (Dan, do not jump queue):_ view-source inline comment `Optimization (⚡ Bolt)` still ships in page HTML — strip agent names from shipped comments when that file is next touched  
 
