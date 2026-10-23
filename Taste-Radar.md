@@ -1,6 +1,6 @@
 # Taste Radar
 
-**Owner:** Sage (Thought Leader) · **Updated:** 2026-10-22 · Live tip `3daa72cd`  
+**Owner:** Sage (Thought Leader) · **Updated:** 2026-10-23 · Live tip `3daa72cd`  
 One-line role: current Adopt / Trial / Assess / Hold + this week’s max-3 for https://me.alehar.workers.dev/
 
 ## Exec summary
@@ -47,7 +47,7 @@ _2026-10-09:_ laptop open-chat stage under header live (#939 + nav fix #1634) �
 _2026-10-12 note:_ #1694 (Aurora proof-card slide) landed on main — micro-interaction on the aurora surface; does **not** retire sitewide aurora Hold. Keep farms off main.  
 _2026-10-13 note:_ #1712 next-case link on IFS DS is navigation craft — does **not** retire stock imagery debt.  
 _2026-10-20 note:_ tip `3daa72cd` is dependency bumps only — no debt retired. Chips still identical on home / IFS DS / biography.  
-_2026-10-22 note:_ tip unchanged; same debt markers.  
+_2026-10-23 note:_ tip unchanged; same debt markers; Wrangler 4.152.0 minor (remote Hyperdrive in dev, Workflows jurisdiction — not used here).  
 _2026-10-21 note:_ tip unchanged; HTML re-check shows same debt (`36dvh`, “Message…”, `stock-2.jpg` ×2, aurora).  
 _Low-priority (Dan, do not jump queue):_ view-source inline comment `Optimization (⚡ Bolt)` still ships in page HTML — strip agent names from shipped comments when that file is next touched  
 
