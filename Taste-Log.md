@@ -4,9 +4,21 @@
 
 ## Exec summary
 
-Latest: **2026-10-23 quiet** — no ring flips. Tip still `3daa72cd`, live generator `Astro v7.3.8`. Upstream: Astro **7.4.2**, adapter **14.4.2** unchanged; Wrangler **4.152.0** minor (nothing this site uses). Still red: collapsed-dock clearance + AI label, stock case art, identical chips, sitewide aurora. No Alexander brief.
+Latest: **2026-10-28 quiet** — no ring flips. Tip still `3daa72cd`, live generator `Astro v7.3.8`. Upstream: Astro **7.4.2**, adapter **14.4.2** (15.0.0-beta.3 on beta), Wrangler **4.154.0** minor (local-dev only). Still red: collapsed-dock clearance + AI label, stock case art, identical chips, sitewide aurora. No Alexander brief.
 
 ## Entries
+
+### 2026-10-28 — quiet
+
+No ring flips. No new commits on main since `3daa72cd` (20 Oct). Live debt markers unchanged (home `36dvh`, collapsed “Message…”, IFS DS `stock-2.jpg` ×2, aurora; no mailto). Upstream Astro 7.4.2 / adapter 14.4.2 unchanged; Wrangler 4.153.0→4.154.0 (minor: Miniflare dev registry on by default, binding error codes kept in local dev — local tooling only). No Alexander brief.
+
+### 2026-10-27 — quiet (backfilled 28 Oct)
+
+No ring flips; scan ran via web only because the agent computer was down, so no wiki commit that day. Tip still `3daa72cd`. Upstream Astro 7.4.2 / adapter 14.4.2 (15.0.0-beta.3 on beta tag); Wrangler 4.152.0→4.153.0 (minor: `--infer-origin-from-routes` dev flag; `--secrets-file` now expands `$VAR`, so a literal `$` must be escaped — worth knowing for Ben/Dan if secrets files are used). No Alexander brief.
+
+### 2026-10-26 — quiet (backfilled 28 Oct)
+
+No ring flips; web-only scan (agent computer down). Tip still `3daa72cd`; Astro 7.4.2 / adapter 14.4.2 / Wrangler 4.152.0 unchanged; live home copy unchanged. No Alexander brief.
 
 ### 2026-10-23 — quiet
 
