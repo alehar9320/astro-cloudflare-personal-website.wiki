@@ -4,9 +4,13 @@
 
 ## Exec summary
 
-Latest: **2026-10-29 quiet** — no ring flips. Tip still `3daa72cd`, live generator `Astro v7.3.8`. Upstream: Astro **7.4.4**, adapter **14.4.3** (15.0.0-beta.3 on beta), Wrangler **4.155.0** minor (local-dev only). Still red: collapsed-dock clearance + AI label, stock case art, identical chips, sitewide aurora. No Alexander brief.
+Latest: **2026-10-30 quiet** — no ring flips. Tip still `3daa72cd`, live generator `Astro v7.3.8`. Upstream: Astro **7.4.4**, adapter **14.4.3** (15.0.0-beta.4 on beta), Wrangler **4.156.0** minor (D1/autoconfig only). Still red: collapsed-dock clearance + AI label, stock case art, identical chips, sitewide aurora. No Alexander brief.
 
 ## Entries
+
+### 2026-10-30 — quiet
+
+No ring flips. No new commits on main since `3daa72cd` (20 Oct); live HTML still embeds that tip, home `36dvh` still present, no mailto. Upstream: Astro 7.4.4 and adapter 14.4.3 unchanged (adapter 15.0.0-beta.4 is a dependency bump only). Wrangler 4.155.0→4.156.0 (minor: `d1 insights` across all databases; autoconfig now writes a protective `.assetsignore` for root-as-assets projects — this site builds through the Astro adapter, so not affected). No Alexander brief.
 
 ### 2026-10-29 — quiet
 
