@@ -3,7 +3,7 @@
 Visitor journey SoT for the personal site: **current (as-is)** and **end-state (to-be)**. Owned by Josephine.
 
 **Live:** https://me.alehar.workers.dev/  
-**Last verified:** 2026-10-12 (Europe/Stockholm)
+**Last verified:** 2026-11-02 (Europe/Stockholm)
 
 ## Exec summary
 
@@ -19,7 +19,7 @@ Visitor journey SoT for the personal site: **current (as-is)** and **end-state (
 | 4 | `/work/` (and thesis/IFS body) still stacks loud body LinkedIn + aside ContactCTA; twin mouths | Clear second actions; CTAs never covered by dock; one hire primary per surface |
 | 5 | Contact twin quieter (good) — keep it | Contact stays hire-first; twin stays demoted |
 
-Product order stays on labeled `roadmap` / `now` / `next` issues and [#617](https://github.com/alehar9320/astro-cloudflare-personal-website/issues/617). This page is not a queue. **Queue now:** `now` = [#1659](https://github.com/alehar9320/astro-cloudflare-personal-website/issues/1659) (What's New continues to the IFS Design System case on this site), `next` = [#1703](https://github.com/alehar9320/astro-cloudflare-personal-website/issues/1703) (IFS case → one clear next read: AI coding copilots) and [#1663](https://github.com/alehar9320/astro-cloudflare-personal-website/issues/1663) (/okr/ live Currents + PR-health KRs). Live tip `73937408` ([#1579](https://github.com/alehar9320/astro-cloudflare-personal-website/issues/1579) What's New latest-updates fallback). Hire measurement [#1574](https://github.com/alehar9320/astro-cloudflare-personal-website/issues/1574)/[#1118](https://github.com/alehar9320/astro-cloudflare-personal-website/issues/1118) closed. Blueprint gaps 1–4 still lack a `now`/`next` owner ([#1093](https://github.com/alehar9320/astro-cloudflare-personal-website/issues/1093) later for Live badge; [#1071](https://github.com/alehar9320/astro-cloudflare-personal-website/issues/1071) later for twin mouths; tall ~36dvh stage still live).
+Product order stays on labeled `roadmap` / `now` / `next` issues and [#617](https://github.com/alehar9320/astro-cloudflare-personal-website/issues/617). This page is not a queue. **Queue now:** `now` = [#1769](https://github.com/alehar9320/astro-cloudflare-personal-website/issues/1769) (LinkedIn share preview names Alexander) and [#1659](https://github.com/alehar9320/astro-cloudflare-personal-website/issues/1659) (What's New continues to the IFS Design System case; draft PR stalled since 2026-10-13); `next` = [#1663](https://github.com/alehar9320/astro-cloudflare-personal-website/issues/1663) (/okr/ live Currents), [#1117](https://github.com/alehar9320/astro-cloudflare-personal-website/issues/1117) (count chat LinkedIn taps as hire), [#890](https://github.com/alehar9320/astro-cloudflare-personal-website/issues/890) (tiny chat avatar), [#828](https://github.com/alehar9320/astro-cloudflare-personal-website/issues/828) (earlier case tappable in /work/ first view). Live tip `3daa72cd` (dependency bumps only since 2026-10-12); [#1703](https://github.com/alehar9320/astro-cloudflare-personal-website/issues/1703) shipped: the IFS case now ends with “Next: Internal AI coding copilots”. Blueprint gaps 1–3 still lack a `now`/`next` owner ([#1093](https://github.com/alehar9320/astro-cloudflare-personal-website/issues/1093) later for Live badge; tall ~36dvh stage still live); gap 4 is only partly covered by [#828](https://github.com/alehar9320/astro-cloudflare-personal-website/issues/828) (first view), not the twin mouths ([#1071](https://github.com/alehar9320/astro-cloudflare-personal-website/issues/1071) still later).
 
 ## Hard locks
 
@@ -36,7 +36,7 @@ Product order stays on labeled `roadmap` / `now` / `next` issues and [#617](http
 <details>
 <summary>Current journey (as-is) — full steps</summary>
 
-Verified against live https://me.alehar.workers.dev/ (2026-10-12; tip `73937408`; HTML + CSS walk — home, open-chat markup, `/work/`, IFS case, `/contact`, `/whats-new/`).
+Verified against live https://me.alehar.workers.dev/ (2026-11-02; tip `3daa72cd`; HTML + CSS walk — home, open-chat markup, `/work/`, IFS case, `/contact`, `/whats-new/`).
 
 ### Cold land on Home
 
@@ -53,6 +53,7 @@ Verified against live https://me.alehar.workers.dev/ (2026-10-12; tip `73937408`
 1. **Read the case** → `/work/ifs-design-system/` (or via `/work/`).
 2. `/work/` features one case card (IFS Design System) and quieter “Earlier work” (copilots, analytics, thesis).
 3. Case page is a PM narrative (problem / approach / outcome + metrics) with LinkedIn hire (aside hint “LinkedIn · replies from me”).
+   IFS case ends with one on-site next read: “Next: Internal AI coding copilots” → `/work/ai-coding-copilots/` ([#1703](https://github.com/alehar9320/astro-cloudflare-personal-website/issues/1703)).
 4. **Gap:** no outbound Zeroheight (or other) proof link on the case itself; award/metrics remain text-only; case HTML still references stock-2.
 5. **Gap:** `/work/` (and IFS/thesis bodies) still offer loud body “Get in touch on LinkedIn” plus aside ContactCTA “Get in touch” — twin mouths.
 
