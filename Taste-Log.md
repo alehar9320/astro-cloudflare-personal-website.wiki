@@ -4,9 +4,13 @@
 
 ## Exec summary
 
-Latest: **2026-11-02 quiet** — no ring flips. Tip still `3daa72cd`, live generator `Astro v7.3.8`. Upstream: Astro **7.4.4**, adapter **14.4.3** (15.0.0-beta.4 on beta), Wrangler **4.156.1** patch. Still red: collapsed-dock clearance + AI label, stock case art, identical chips, sitewide aurora. No Alexander brief.
+Latest: **2026-11-03 quiet** — no ring flips. Tip still `3daa72cd`, live generator `Astro v7.3.8`. Upstream patches: Astro **7.4.5**, adapter **14.4.4** (15.0.0-beta.5 on beta), Wrangler **4.156.2**. Still red: collapsed-dock clearance + AI label, stock case art, identical chips, sitewide aurora. No Alexander brief.
 
 ## Entries
+
+### 2026-11-03 — quiet
+
+No ring flips. No new commits on main since `3daa72cd` (20 Oct); live HTML still on Astro v7.3.8, no mailto. Upstream patches: Astro 7.4.4→7.4.5 (malformed percent-encoded paths now return 400; stricter string tag-name rendering; `import.meta.env` values with `$` no longer corrupted at build — hardening worth taking at Ben/Dan's next bump, no queue jump), adapter 14.4.3→14.4.4 (dev dep-scan fix), Wrangler 4.156.1→4.156.2 (default compat date/workerd bump). Debt and max-3 unchanged. No Alexander brief.
 
 ### 2026-11-02 — quiet
 
