@@ -4,14 +4,14 @@ Weekly production PostHog snapshot. Not a roadmap. Not tickets.
 
 ## Exec summary
 
-As of 30 Oct 2026 CEST, last 7d on [`me.alehar.workers.dev`](https://me.alehar.workers.dev/): **4 pageviews**, **2 persons**. Get in touch 0 · LinkedIn 0 · Chat 0. `/contact` 0 views.
+As of 6 Nov 2026 CET, last 7d on [`me.alehar.workers.dev`](https://me.alehar.workers.dev/): **107 pageviews**, **100 persons**. Get in touch 0 · LinkedIn 0 · Chat 0. `/contact` 12 views / 12 persons.
 
-Second near-empty week in a row (23 Oct: 4 / 4). One visitor on 23 Oct went `/` then `/biography/` then `/work/ifs-design-system/`, yet no `$autocapture` click was logged, and prod has logged none since 12 Oct. Pageviews and web vitals still arrive (last 28 Oct), so click tracking looks broken on prod even if traffic is also low. Named hire events still do not fire.
+Numbers rebounded after two near-empty weeks, but almost all of it is a 2 Nov crawl spike (101 / 99, including `/this-page-does-not-exist` and broken `/assets/portrait.png…` paths). One real visitor on 4 Nov left five nav `$autocapture` clicks (Work → Biography → What's New → Contact → Home) — first prod autocapture since 12 Oct. Named hire events still do not fire.
 
 | | 7d | 30d |
 | --- | ---: | ---: |
-| Pageviews | 4 | 229 |
-| Unique persons | 2 | 92 |
+| Pageviews | 107 | 256 |
+| Unique persons | 100 | 147 |
 
 ## Hard locks
 
@@ -22,13 +22,14 @@ Second near-empty week in a row (23 Oct: 4 / 4). One visitor on 23 Oct went `/` 
 <details>
 <summary>Query notes and prior weeks</summary>
 
-Source: PostHog EU project 171414. Host filter: `me.alehar.workers.dev`. Window: 7d = 23–30 Oct 2026 CEST (rolling, to 09:12).
+Source: PostHog EU project 171414. Host filter: `me.alehar.workers.dev`. Window: 7d = 30 Oct – 6 Nov 2026 CET (rolling, to 09:21).
 
 Expected named events (not in taxonomy as of this snapshot): `hire_cta_click`, `contact_page_view`, `cv_download`, `linkedin_click`, `chat_opened`, `chat_message_sent`. Click counts are `$autocapture` only (elements chain for Get in touch, Chat and Available; LinkedIn href or `$external_click_url` for LinkedIn). Custom event `Contact card — Get in touch / LinkedIn hire` last fired 9 Oct.
 
-Prod pageviews (CEST): 23 Oct 17:24 `/`, `/biography/`, `/work/ifs-design-system/` (one person, direct) · 28 Oct 09:07 `/` (direct). No other days. Last prod `$autocapture` 12 Oct, last `$pageleave` 20 Oct, last `$web_vitals` 28 Oct. Preview host `d479d2f5-me.alehar.workers.dev` logs about one `/` pageview a day (excluded).
+Prod pageviews (CET): 2 Nov ~08:02–09:xx crawl across `/`, `/work/`, `/whats-new/`, `/okr/`, `/contact/`, `/this-page-does-not-exist`, broken portrait assets (~101 views / 99 persons, 0 autocapture) · 4 Nov 21:41 one person `/` → `/work/` → `/biography/` → `/whats-new/` → `/contact/` (5 nav `$autocapture`). No other days this week. Last prod `$autocapture` 4 Nov, last `$pageleave` 4 Nov, last `$web_vitals` 2 Nov. Top paths (7d): `/` 15 · `/whats-new/` 13 · `/this-page-does-not-exist` 13 · `/okr/` 12 · `/work/` 12 · `/contact/` 12.
 
 Prior weeks:
+- 30 Oct 2026: 4 pageviews / 2 persons (7d); Get in touch 0 · LinkedIn 0 · Chat 0; `/contact` 0; 30d 229 / 92. Second near-empty week; `$autocapture` silent since 12 Oct.
 - 23 Oct 2026: 4 pageviews / 4 persons (7d), all on `/`; Get in touch 0 · LinkedIn 0 · Chat 0; `/contact` 0.
 - 16 Oct 2026: 132 pageviews / 35 persons (7d); Get in touch 0 · LinkedIn 0 · Chat 6 (loose match on chat elements); `/contact` 11 / 5 persons. Top paths `/` 32 · `/whats-new/` 27 · `/work/` 17 · `/okr/` 15 · `/biography/` 15.
 - 9 Oct 2026: 80 pageviews / 51 persons (7d); Get in touch 3 · LinkedIn 3 · Chat 1; `/contact` 3 / 3 persons.
@@ -41,4 +42,4 @@ Prior weeks:
 
 </details>
 
-Last updated: 30 October 2026, CEST. Owner: Vicky. Cadence: Friday 09:12 CEST.
+Last updated: 6 November 2026, CET. Owner: Vicky · Analyst. Cadence: Friday 09:12 CET.
