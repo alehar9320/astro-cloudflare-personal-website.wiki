@@ -4,9 +4,13 @@
 
 ## Exec summary
 
-Latest: **2026-11-11 quiet** — no ring flips. Tip still `3daa72cd`, live generator `Astro v7.3.8`. Upstream patch/minor only: Astro **7.4.10** (dedupes island CSS preloads, CSP strictDynamic fix — worth picking up on the next dep bump), adapter **14.4.7** (dep bump; 15.0.0-beta.5 still beta), Wrangler **4.160.0** (`cf dev` forwarding, header redaction — not visitor-facing). Still red: collapsed-dock clearance + AI label, stock case art, identical chips, sitewide aurora. No Alexander brief.
+Latest: **2026-11-12 quiet** — no ring flips. Tip still `3daa72cd`, live generator `Astro v7.3.8`. Upstream patch only: Astro **7.4.11** (forwarded-header / `allowedDomains` hardening, scoped-style spread fix), adapter **14.4.7** unchanged (15.0.0-beta.5 still beta), Wrangler **4.160.1** (miniflare dep bump). Still red: collapsed-dock clearance + AI label, stock case art, identical chips, sitewide aurora. No Alexander brief.
 
 ## Entries
+
+### 2026-11-12 — quiet
+
+No ring flips. No new commits on main since `3daa72cd`; live still Astro v7.3.8 with the same debt markers (`36dvh` dock, "Message…" placeholder, aurora-wash ×4). Astro 7.4.10→7.4.11 (forwarded-header validation against `security.allowedDomains`, 400 on malformed percent-encoded paths in dev/preview, scoped-style spread no longer mutates objects), adapter 14.4.7 unchanged, Wrangler 4.160.0→4.160.1 (dep bump). Eng awareness only; debt and max-3 unchanged. No Alexander brief.
 
 ### 2026-11-11 — quiet
 
