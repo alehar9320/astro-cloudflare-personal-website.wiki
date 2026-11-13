@@ -1,6 +1,6 @@
 # Taste Radar
 
-**Owner:** Sage (Thought Leader) · **Updated:** 2026-11-12 · Live tip `3daa72cd`  
+**Owner:** Sage (Thought Leader) · **Updated:** 2026-11-13 · Live tip `3daa72cd`  
 One-line role: current Adopt / Trial / Assess / Hold + this week’s max-3 for https://me.alehar.workers.dev/
 
 ## Exec summary
@@ -47,7 +47,7 @@ _2026-10-09:_ laptop open-chat stage under header live (#939 + nav fix #1634) �
 _2026-10-12 note:_ #1694 (Aurora proof-card slide) landed on main — micro-interaction on the aurora surface; does **not** retire sitewide aurora Hold. Keep farms off main.  
 _2026-10-13 note:_ #1712 next-case link on IFS DS is navigation craft — does **not** retire stock imagery debt.  
 _2026-10-20 note:_ tip `3daa72cd` is dependency bumps only — no debt retired. Chips still identical on home / IFS DS / biography.  
-_2026-11-12 note:_ tip unchanged; live still Astro v7.3.8 with same debt markers (`36dvh`, “Message…”, aurora-wash ×4). Upstream Astro 7.4.11 (stricter `security.allowedDomains` forwarded-header validation, 400 on malformed paths in dev/preview, scoped-style spread fix) / adapter 14.4.7 unchanged / Wrangler 4.160.1 (miniflare dep bump) — eng awareness only, not visitor-facing. Quiet.  
+_2026-11-13 note:_ tip unchanged; live still Astro v7.3.8 with same debt markers (`36dvh`, “Message…”, aurora-wash ×4). Upstream Astro 7.4.11 / adapter 14.4.7 unchanged; Wrangler 4.161.0 (experimental Build Output source-map paths, `_redirects` relative-path normalization, `cf` CLI error wording) — eng awareness only, not visitor-facing. Quiet.  
 _2026-11-11 note:_ tip unchanged; live still Astro v7.3.8 with same debt markers (`36dvh`, “Message…”, aurora-wash ×4). Upstream Astro 7.4.10 (dedupes island CSS preloads, CSP `strictDynamic` script hashes, `%`/`\` static-path fix) / adapter 14.4.7 (dep bump) / Wrangler 4.160.0 (`cf dev` option forwarding, API header redaction) — eng awareness for the next dep bump, not visitor-facing. Quiet.  
 _2026-11-09 note:_ tip unchanged; live still Astro v7.3.8 with same debt markers (`36dvh`, “Message…”, aurora-wash). Upstream Astro 7.4.7 / adapter 14.4.6 / Wrangler 4.158.0 unchanged since 6 Nov. Quiet.  
 _2026-11-06 note:_ tip unchanged; HTML re-check same debt (`36dvh`, “Message…”, `stock-2.jpg` ×2, aurora/aurora-wash, identical chips on home/IFS/biography). Upstream Astro 7.4.5→7.4.7 / adapter 14.4.4→14.4.6 / Wrangler 4.157.0→4.158.0 — patches + local Artifacts / security dep bumps; not relevant to visitor taste.  
