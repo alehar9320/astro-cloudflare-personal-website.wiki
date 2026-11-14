@@ -2,13 +2,13 @@
 
 Johan · Lead UX · Series: `Weekly-UX-Heuristic-YYYY-MM-DD` · For Matt (product discovery) · **Do not file eng issues from this page**
 
-Live: https://me.alehar.workers.dev/ · SENTRY `3daa72cd` (`3daa72cd595e7b99642a03fc61f6ac311feed143`) · Previous: [Weekly UX heuristic 10 Oct](Weekly-UX-Heuristic-2026-10-10) (17 Oct run did not publish)
+Live: https://me.alehar.workers.dev/ · SENTRY `3daa72cd` (`3daa72cd595e7b99642a03fc61f6ac311feed143`) · Previous: [Weekly UX heuristic 10 Oct](Weekly-UX-Heuristic-2026-10-10) (17 Oct run did not publish) · Rechecked 31 Oct, 7 Nov, 14 Nov: prod unchanged
 
 ## Exec summary
 
 **SYNTHETIC.** Material visitor change since 10 Oct (39 commits, `7df528c1` → `3daa72cd`; visitor work all landed 10–12 Oct, nothing visitor-facing since). Last week's #1 rec is **mostly fixed**: `/whats-new/` no longer leaks PR jargon or "scrape" language. But it now reads as **a changelog about itself** ("What's New now describes each update in plain language" under a "What's New" group) and has only 3 lines, so a hiring visitor still learns nothing about Alexander. Cases got real wayfinding (copilots → IFS DS → next case). The **case bodies are still the biggest weakness**: IFS DS says "first version to IFS Cloud" four times, and the copilots case is the same sentence written five ways with no actual approach or outcome. Two tasteful, reduced-motion-guarded micro-interactions shipped (card image zoom, proof arrow slide); twin "Live" label and `stock-2.jpg` remain.
 
-**One-line recommendation:** Densify the two case bodies by subtraction (one claim once, then real approach and footprint), and let `/whats-new/` show visitor-relevant work, not site-meta. Keep LinkedIn-only hire; twin quiet still next.
+**One-line recommendation:** Densify the two case bodies by subtraction (one claim once, then real approach and footprint), and let `/whats-new/` show visitor-relevant work, not site-meta. Keep LinkedIn-only hire (bare `LinkedIn` hint, #761); twin quiet still next.
 
 ## Current recommendation
 
@@ -17,7 +17,7 @@ Live: https://me.alehar.workers.dev/ · SENTRY `3daa72cd` (`3daa72cd595e7b99642a
 | 1 | IFS DS + copilots cases: cut repeated sentences, then add one real Approach paragraph and one footprint line each | IFS DS TL;DR, lead, Problem and Approach repeat the same claim; copilots Problem/Approach/Outcome restate the dek with zero substance. This is the proof a hiring visitor came for |
 | 2 | `/whats-new/`: drop or fold self-referential lines (page talking about itself); rename the in-page "What's New" group; consider an honest empty state over thin meta | 1 of 3 lines is about the What's New page, 1 about This site linking to it. Voice fixed, content still inward |
 | 3 | Full twin quiet (drop the **Live** label; keep bottom dock) | `chat-live-label` still on all 8 routes checked |
-| 4 | Decide: restore "LinkedIn · replies from me" quiet line, or retire it on record | Still bare `LinkedIn` everywhere; `/contact/` sets no expectation |
+| Settled | Hire hint stays bare `LinkedIn` (do not restore "LinkedIn · replies from me") | Locked in [#761](https://github.com/alehar9320/astro-cloudflare-personal-website/issues/761) copy locks: pill + quiet `LinkedIn`. Retired on record 14 Nov |
 | Hold | Sitewide aurora calm; replace `stock-2.jpg` on IFS DS case | Unchanged |
 | Do not | Email/CV, undo overlay `69ca717`, add more micro-interactions before case substance, invent a #617 queue from this page | Locks + taste |
 
