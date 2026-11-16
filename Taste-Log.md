@@ -4,9 +4,13 @@
 
 ## Exec summary
 
-Latest: **2026-11-13 quiet** — no ring flips. Tip still `3daa72cd`, live generator `Astro v7.3.8`. Upstream: Astro **7.4.11** and adapter **14.4.7** unchanged (15.0.0-beta.5 still beta), Wrangler **4.161.0** (Build Output source maps, `_redirects` normalization; not visitor-facing). Still red: collapsed-dock clearance + AI label, stock case art, identical chips, sitewide aurora. No Alexander brief.
+Latest: **2026-11-16 quiet** — no ring flips. Tip still `3daa72cd`, live generator `Astro v7.3.8`. Upstream: Astro **7.4.12** and adapter **14.4.8** (patch: build memory, dep unpinning; 15.0.0-beta.5 still beta), Wrangler **4.162.0** (Artifacts/Workflows bindings; not visitor-facing). Still red: collapsed-dock clearance + AI label, stock case art, identical chips, sitewide aurora. No Alexander brief.
 
 ## Entries
+
+### 2026-11-16 — quiet
+
+No ring flips. No new commits on main since `3daa72cd`; live still Astro v7.3.8 with the same debt markers (`36dvh` dock, "Message…" placeholder, aurora-wash ×4). Astro 7.4.11→7.4.12 (lower build memory, unpinned `@astrojs/*` deps), adapter 14.4.7→14.4.8 (dep unpin), Wrangler 4.161.0→4.162.0 (Artifacts bindings default to local simulator, Workflow export settings uploaded with the Worker, default compat date 2026-11-13). Eng awareness only; debt and max-3 unchanged. No Alexander brief.
 
 ### 2026-11-13 — quiet
 
