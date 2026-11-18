@@ -4,9 +4,13 @@
 
 ## Exec summary
 
-Latest: **2026-11-17 quiet** — no ring flips. Tip still `3daa72cd`, live generator `Astro v7.3.8`. Upstream: Astro **7.4.12** and adapter **14.4.8** unchanged (15.0.0-beta.5 still beta), Wrangler **4.163.0** (Build Output v1, Artifacts→Workflows local events, dev config-watch fix; not visitor-facing). Still red: collapsed-dock clearance + AI label, stock case art, identical chips, sitewide aurora. No Alexander brief.
+Latest: **2026-11-18 quiet** — no ring flips. Tip still `3daa72cd`, live generator `Astro v7.3.8`. Upstream: Astro **7.4.12** and adapter **14.4.8** unchanged (15.0.0-beta.6 still beta), Wrangler **4.164.0** (Workers VPC TLS settings; not visitor-facing). Still red: collapsed-dock clearance + AI label, stock case art, identical chips, sitewide aurora. No Alexander brief.
 
 ## Entries
+
+### 2026-11-18 — quiet
+
+No ring flips. No new commits on main since `3daa72cd`; live still Astro v7.3.8 with the same debt markers (`36dvh` dock, "Message…" placeholder, aurora-wash ×4). Astro 7.4.12 and adapter 14.4.8 unchanged; adapter 15.0.0-beta.5→beta.6 (`@cloudflare/vite-plugin` 2.0.0-rc.0, build output to `.cloudflare/output/v1/`; still beta). Wrangler 4.163.0→4.164.0 (custom CA / client-certificate references for Workers VPC services). Eng awareness only; debt and max-3 unchanged. No Alexander brief.
 
 ### 2026-11-17 — quiet
 
