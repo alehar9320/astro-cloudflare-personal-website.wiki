@@ -4,9 +4,13 @@
 
 ## Exec summary
 
-Latest: **2026-11-18 quiet** — no ring flips. Tip still `3daa72cd`, live generator `Astro v7.3.8`. Upstream: Astro **7.4.12** and adapter **14.4.8** unchanged (15.0.0-beta.6 still beta), Wrangler **4.164.0** (Workers VPC TLS settings; not visitor-facing). Still red: collapsed-dock clearance + AI label, stock case art, identical chips, sitewide aurora. No Alexander brief.
+Latest: **2026-11-19 quiet** — no ring flips. Tip still `3daa72cd`, live generator `Astro v7.3.8`. Upstream: Astro **7.4.13** (Font preload + dev-toolbar a11y audit fixes), adapter **14.4.9** (15.0.0-beta.6 still beta), Wrangler **4.165.0** (D1 `--force`; not visitor-facing). Still red: collapsed-dock clearance + AI label, stock case art, identical chips, sitewide aurora. No Alexander brief.
 
 ## Entries
+
+### 2026-11-19 — quiet
+
+No ring flips. No new commits on main since `3daa72cd`; live still Astro v7.3.8 with the same debt markers (`36dvh` dock, "Message…" placeholder, aurora-wash ×4). Astro 7.4.12→7.4.13 (`<Font preload>` now emits links for weight ranges inside a variable font's range; dev-toolbar `a11y-missing-content` skips hidden / `aria-hidden` subtrees and no longer refetches `loading="lazy"` images; server bundles skip unrendered content entries). Adapter 14.4.8→14.4.9 (spurious `CLOUDFLARE_ENV` prerender warning). Wrangler 4.164.0→4.165.0 (`d1 migrations apply --force`, compat date 2026-11-18). Live home emits no font preloads, so eng awareness only; debt and max-3 unchanged. No Alexander brief.
 
 ### 2026-11-18 — quiet
 
