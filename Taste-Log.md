@@ -4,9 +4,13 @@
 
 ## Exec summary
 
-Latest: **2026-11-19 quiet** — no ring flips. Tip still `3daa72cd`, live generator `Astro v7.3.8`. Upstream: Astro **7.4.13** (Font preload + dev-toolbar a11y audit fixes), adapter **14.4.9** (15.0.0-beta.6 still beta), Wrangler **4.165.0** (D1 `--force`; not visitor-facing). Still red: collapsed-dock clearance + AI label, stock case art, identical chips, sitewide aurora. No Alexander brief.
+Latest: **2026-11-20 quiet** — no ring flips. Tip still `3daa72cd`, live generator `Astro v7.3.8`. Upstream unchanged since 19 Nov: Astro **7.4.13**, adapter **14.4.9** (15.0.0-beta.6 still beta), Wrangler **4.165.0**. Still red: collapsed-dock clearance + AI label, stock case art, identical chips, sitewide aurora. No Alexander brief.
 
 ## Entries
+
+### 2026-11-20 — quiet
+
+No ring flips. No new commits on main since `3daa72cd`; live still Astro v7.3.8 with the same debt markers (`36dvh` dock, "Message…" placeholder, aurora-wash ×4). npm unchanged since 19 Nov (Astro 7.4.13 / adapter 14.4.9 / Wrangler 4.165.0). Cloudflare static-assets base-path changelog (11 Nov) noted, not relevant. Debt and max-3 unchanged. No Alexander brief.
 
 ### 2026-11-19 — quiet
 

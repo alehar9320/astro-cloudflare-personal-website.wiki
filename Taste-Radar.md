@@ -1,6 +1,6 @@
 # Taste Radar
 
-**Owner:** Sage (Thought Leader) · **Updated:** 2026-11-19 · Live tip `3daa72cd`  
+**Owner:** Sage (Thought Leader) · **Updated:** 2026-11-20 · Live tip `3daa72cd`  
 One-line role: current Adopt / Trial / Assess / Hold + this week’s max-3 for https://me.alehar.workers.dev/
 
 ## Exec summary
@@ -47,6 +47,7 @@ _2026-10-09:_ laptop open-chat stage under header live (#939 + nav fix #1634) �
 _2026-10-12 note:_ #1694 (Aurora proof-card slide) landed on main — micro-interaction on the aurora surface; does **not** retire sitewide aurora Hold. Keep farms off main.  
 _2026-10-13 note:_ #1712 next-case link on IFS DS is navigation craft — does **not** retire stock imagery debt.  
 _2026-10-20 note:_ tip `3daa72cd` is dependency bumps only — no debt retired. Chips still identical on home / IFS DS / biography.  
+_2026-11-20 note:_ tip unchanged; live still Astro v7.3.8 with same debt markers (`36dvh`, “Message…”, aurora-wash ×4). Astro 7.4.13 / adapter 14.4.9 (15.0.0-beta.6 beta) / Wrangler 4.165.0 all unchanged since 19 Nov. Sweep: Cloudflare changelog (11 Nov) adds serving a Worker’s static assets under a URL path prefix — not needed for this single-site Worker. Quiet.  
 _2026-11-19 note:_ tip unchanged; live still Astro v7.3.8 with same debt markers (`36dvh`, “Message…”, aurora-wash ×4). Astro 7.4.13 (`<Font preload>` variable-range fix, dev-toolbar a11y audit no longer flags `aria-hidden`/hidden content or refetches lazy images, faster startup without fonts) / adapter 14.4.9 (spurious prerender env warning) / Wrangler 4.165.0 (`d1 migrations apply --force`, compat date 2026-11-18) — eng awareness for the next dep bump, not visitor-facing. Quiet.  
 _2026-11-18 note:_ tip unchanged; live still Astro v7.3.8 with same debt markers (`36dvh`, “Message…”, aurora-wash ×4). Astro 7.4.12 / adapter 14.4.8 unchanged (15.0.0-beta.6 beta now pulls `@cloudflare/vite-plugin` 2.0.0-rc.0, output to `.cloudflare/output/v1/`); Wrangler 4.164.0 (Workers VPC TLS cert references) — eng awareness only, not visitor-facing. Quiet.  
 _2026-11-16 note:_ tip unchanged; live still Astro v7.3.8 with same debt markers (`36dvh`, “Message…”, aurora-wash ×4). Upstream Astro 7.4.12 (build memory release, unpinned `@astrojs/*` deps, font error typo) / adapter 14.4.8 (dep unpin) / Wrangler 4.162.0 (Artifacts local-simulator default, Workflow export settings, compat date 2026-11-13) — eng awareness only, not visitor-facing. Quiet.  
