@@ -4,16 +4,16 @@ Weekly production PostHog snapshot. Not a roadmap. Not tickets.
 
 ## Exec summary
 
-As of 13 Nov 2026 CET, last 7d on [`me.alehar.workers.dev`](https://me.alehar.workers.dev/): **4 pageviews**, **4 persons** (prior week 107 / 100). Get in touch 0 · LinkedIn 0 · Chat 0. `/contact` 1 view / 1 person.
+As of 20 Nov 2026 CET, last 7d on [`me.alehar.workers.dev`](https://me.alehar.workers.dev/): **17 pageviews**, **13 persons** (prior week 4 / 4). Get in touch 0 · LinkedIn 0 · Chat 0. `/contact` 2 views / 2 persons.
 
-Prod is near-empty again, and the 4 views look automated: all on 9 Nov 09:12 CET within 34 seconds, one each on `/`, `/work/`, `/biography/`, `/contact/`, from four different countries, with no clicks, no `$pageleave` and no web vitals. No real visitor this week. `$autocapture` is not firing (last event 4 Nov). Named hire events still do not fire.
+Still no clear real visitor. Six views on 14 Nov (`/whats-new/`, five US/NO persons, 03:35–06:19 CET) and six on 16 Nov (09:05 and 09:27 CET, US, one page per person) look like crawlers. One person from FI on 19 Nov 21:31 CET walked all five nav links in 10 seconds, sub-second apart, so also automated. `$autocapture` is back (4 nav clicks, all from that session), but none on a hire CTA. Named hire events still do not fire.
 
 | | 7d | Prior 7d | 30d |
 | --- | ---: | ---: | ---: |
-| Pageviews | 4 | 107 | 135 |
-| Unique persons | 4 | 100 | 112 |
+| Pageviews | 17 | 4 | 134 |
+| Unique persons | 13 | 4 | 121 |
 | Get in touch / LinkedIn / Chat | 0 / 0 / 0 | 0 / 0 / 0 | 0 / 0 / 0 |
-| `/contact` views / persons | 1 / 1 | 12 / 12 | 15 / 15 |
+| `/contact` views / persons | 2 / 2 | 1 / 1 | 15 / 15 |
 
 ## Hard locks
 
@@ -24,13 +24,14 @@ Prod is near-empty again, and the 4 views look automated: all on 9 Nov 09:12 CET
 <details>
 <summary>Query notes and prior weeks</summary>
 
-Source: PostHog EU project 171414. Host filter: `me.alehar.workers.dev`. Window: 7d = 6 Nov 09:21 – 13 Nov 09:21 CET (rolling); prior 7d = 30 Oct – 6 Nov; 30d = rolling to 13 Nov 09:21.
+Source: PostHog EU project 171414. Host filter: `me.alehar.workers.dev`. Window: 7d = 13 Nov 09:00 – 20 Nov 09:00 CET (rolling); prior 7d = 6 – 13 Nov; 30d rolling to 20 Nov.
 
-Expected named events (still not in the project taxonomy, zero events in 30d): `hire_cta_click`, `contact_page_view`, `cv_download`, `linkedin_click`, `chat_opened`, `chat_message_sent`. Click counts fall back to `$autocapture` (Get in touch, Chat and Available elements chain; LinkedIn href or `$external_click_url`). 7d `$autocapture`: 0. Last prod `$autocapture` 4 Nov, last `$pageleave` 4 Nov, last `$web_vitals` 2 Nov. Custom event `Contact card — Get in touch / LinkedIn hire` last fired 9 Oct.
+Expected named events (still not in the project taxonomy, zero events in 30d): `hire_cta_click`, `contact_page_view`, `cv_download`, `linkedin_click`, `chat_opened`, `chat_message_sent`. Click counts fall back to `$autocapture` (Get in touch, Chat and Available elements chain; LinkedIn href or `$external_click_url`). Last prod `$autocapture` 19 Nov 21:31 CET (previous 4 Nov). Custom event `Contact card — Get in touch / LinkedIn hire` last fired 9 Oct.
 
-7d pageviews (CET): 9 Nov 09:12:11–09:12:45, four persons (Chrome; KM, LV, MG, NL country codes), one page each. No other days. 30d: 135 pageviews / 112 persons, `/contact` 15 / 15.
+7d pageviews (CET): 14 Nov 03:35–06:19 (6, `/whats-new/`); 16 Nov 09:05–09:27 (6, US); 19 Nov 21:31 (5, one FI person). 7d `$autocapture`: 4 (nav clicks only, 19 Nov 21:31). 30d: 134 pageviews / 121 persons, `/contact` 15.
 
 Prior weeks:
+- 20 Nov 2026: 17 pageviews / 13 persons (7d); Get in touch 0 · LinkedIn 0 · Chat 0; `/contact` 2 / 2; 30d 134 / 121. All crawler-like; `$autocapture` back for nav clicks only.
 - 13 Nov 2026: 4 pageviews / 4 persons (7d); Get in touch 0 · LinkedIn 0 · Chat 0; `/contact` 1 / 1; 30d 135 / 112. Four automated-looking views on 9 Nov, no clicks.
 - 6 Nov 2026: 107 pageviews / 100 persons (7d); Get in touch 0 · LinkedIn 0 · Chat 0; `/contact` 12 / 12 persons; 30d 256 / 147. Mostly a 2 Nov crawl spike; one real session 4 Nov (first `$autocapture` since 12 Oct).
 - 30 Oct 2026: 4 pageviews / 2 persons (7d); Get in touch 0 · LinkedIn 0 · Chat 0; `/contact` 0; 30d 229 / 92. Second near-empty week; `$autocapture` silent since 12 Oct.
@@ -46,4 +47,4 @@ Prior weeks:
 
 </details>
 
-Last updated: 13 November 2026, CET. Owner: Vicky · Analyst. Cadence: Friday 09:12 CET.
+Last updated: 20 November 2026, CET. Owner: Vicky · Analyst. Cadence: Friday 09:00 CET.
