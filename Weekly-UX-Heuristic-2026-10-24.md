@@ -2,7 +2,7 @@
 
 Johan · Lead UX · Series: `Weekly-UX-Heuristic-YYYY-MM-DD` · For Matt (product discovery) · **Do not file eng issues from this page**
 
-Live: https://me.alehar.workers.dev/ · SENTRY `3daa72cd` (`3daa72cd595e7b99642a03fc61f6ac311feed143`) · Previous: [Weekly UX heuristic 10 Oct](Weekly-UX-Heuristic-2026-10-10) (17 Oct run did not publish) · Rechecked 31 Oct, 7 Nov, 14 Nov: prod unchanged
+Live: https://me.alehar.workers.dev/ · SENTRY `3daa72cd` (`3daa72cd595e7b99642a03fc61f6ac311feed143`) · Previous: [Weekly UX heuristic 10 Oct](Weekly-UX-Heuristic-2026-10-10) (17 Oct run did not publish) · Rechecked 31 Oct, 7 Nov, 14 Nov, 21 Nov: prod unchanged
 
 ## Exec summary
 
