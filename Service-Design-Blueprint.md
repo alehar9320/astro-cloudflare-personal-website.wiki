@@ -3,7 +3,7 @@
 Visitor journey SoT for the personal site: **current (as-is)** and **end-state (to-be)**. Owned by Josephine.
 
 **Live:** https://me.alehar.workers.dev/  
-**Last verified:** 2026-11-16 (Europe/Stockholm)
+**Last verified:** 2026-11-23 (Europe/Stockholm)
 
 ## Exec summary
 
