@@ -4,16 +4,16 @@ Weekly production PostHog snapshot. Not a roadmap. Not tickets.
 
 ## Exec summary
 
-As of 20 Nov 2026 CET, last 7d on [`me.alehar.workers.dev`](https://me.alehar.workers.dev/): **17 pageviews**, **13 persons** (prior week 4 / 4). Get in touch 0 · LinkedIn 0 · Chat 0. `/contact` 2 views / 2 persons.
+As of 11 Dec 2026 CET, last 7d on [`me.alehar.workers.dev`](https://me.alehar.workers.dev/): **4 pageviews**, **4 persons** (prior week 12 / 9). Get in touch 0 · LinkedIn 0 · Chat 0. `/contact` 0 views / 0 persons.
 
-Still no clear real visitor. Six views on 14 Nov (`/whats-new/`, five US/NO persons, 03:35–06:19 CET) and six on 16 Nov (09:05 and 09:27 CET, US, one page per person) look like crawlers. One person from FI on 19 Nov 21:31 CET walked all five nav links in 10 seconds, sub-second apart, so also automated. `$autocapture` is back (4 nav clicks, all from that session), but none on a hire CTA. Named hire events still do not fire.
+No clear real visitor this week. The four views are single-page US hits on 4, 5, 6 and 7 Dec, each around 10:20–10:30 CET, same Chrome on Windows user agent, one page per person, no clicks. Last prod pageview 7 Dec 10:20 CET. Named hire events still do not fire, so clicks stay on the `$autocapture` fallback.
 
 | | 7d | Prior 7d | 30d |
 | --- | ---: | ---: | ---: |
-| Pageviews | 17 | 4 | 134 |
-| Unique persons | 13 | 4 | 121 |
+| Pageviews | 4 | 12 | 37 |
+| Unique persons | 4 | 9 | 30 |
 | Get in touch / LinkedIn / Chat | 0 / 0 / 0 | 0 / 0 / 0 | 0 / 0 / 0 |
-| `/contact` views / persons | 2 / 2 | 1 / 1 | 15 / 15 |
+| `/contact` views / persons | 0 / 0 | 0 / 0 | 3 / 3 |
 
 ## Hard locks
 
@@ -24,13 +24,22 @@ Still no clear real visitor. Six views on 14 Nov (`/whats-new/`, five US/NO pers
 <details>
 <summary>Query notes and prior weeks</summary>
 
-Source: PostHog EU project 171414. Host filter: `me.alehar.workers.dev`. Window: 7d = 13 Nov 09:00 – 20 Nov 09:00 CET (rolling); prior 7d = 6 – 13 Nov; 30d rolling to 20 Nov.
+Source: PostHog EU project 171414. Host filter: `me.alehar.workers.dev`. Window: 7d = 4 Dec 08:47 – 11 Dec 08:47 CET (rolling); prior 7d = 27 Nov – 4 Dec; 30d rolling to 11 Dec 08:47 CET. Preview host `d479d2f5-me.alehar.workers.dev` excluded.
 
-Expected named events (still not in the project taxonomy, zero events in 30d): `hire_cta_click`, `contact_page_view`, `cv_download`, `linkedin_click`, `chat_opened`, `chat_message_sent`. Click counts fall back to `$autocapture` (Get in touch, Chat and Available elements chain; LinkedIn href or `$external_click_url`). Last prod `$autocapture` 19 Nov 21:31 CET (previous 4 Nov). Custom event `Contact card — Get in touch / LinkedIn hire` last fired 9 Oct.
+Expected named events (still not in the project taxonomy, zero events): `hire_cta_click`, `contact_page_view`, `cv_download`, `linkedin_click`, `chat_opened`, `chat_message_sent`. Click counts fall back to `$autocapture` (Get in touch, Chat and Available elements chain; LinkedIn href or `$external_click_url`). Last prod `$autocapture` 1 Dec 14:52 CET: one nav click on Work, from a PL session that opened `/` then `/work/`. No hire CTA, LinkedIn, or chat click in 30d. Custom event `Contact card — Get in touch / LinkedIn hire` last fired 9 Oct.
 
-7d pageviews (CET): 14 Nov 03:35–06:19 (6, `/whats-new/`); 16 Nov 09:05–09:27 (6, US); 19 Nov 21:31 (5, one FI person). 7d `$autocapture`: 4 (nav clicks only, 19 Nov 21:31). 30d: 134 pageviews / 121 persons, `/contact` 15.
+7d pageviews (CET): 4 Dec 10:30 `/`; 5 Dec 10:23 `/`; 6 Dec 10:23 `/roadmap/`; 7 Dec 10:20 `/`. All US, Chrome, Windows, `$direct`, one page each.
+
+Between the 20 Nov snapshot and today, two Friday windows were not written to this page. Same production filter, reconstructed 11 Dec:
+- 27 Nov 2026 window (20–27 Nov): 4 pageviews / 4 persons; `/contact` 1 / 1; autocapture 0. The four views are 23 Nov 09:08 CET, 12 seconds apart, same Android Chrome user agent, different persons, `/`, `/work/`, `/contact/`, `/biography/`.
+- 4 Dec 2026 window (27 Nov–4 Dec): 12 pageviews / 9 persons; `/contact` 0; autocapture 1 (Work nav). Includes 29 Nov IT session on `/`, `/cv`, `/resume` (`/cv` and `/resume` return 404) and the 2 Dec single-page homepage cluster.
+
+`/contact` last prod view 23 Nov 09:08 CET. The live `/contact/` page still returns 200 and still links LinkedIn.
 
 Prior weeks:
+- 11 Dec 2026: 4 pageviews / 4 persons (7d); Get in touch 0 · LinkedIn 0 · Chat 0; `/contact` 0 / 0; 30d 37 / 30. Four crawler-like US views, no clicks.
+- 4 Dec 2026 (reconstructed): 12 pageviews / 9 persons; Get in touch 0 · LinkedIn 0 · Chat 0; `/contact` 0 / 0.
+- 27 Nov 2026 (reconstructed): 4 pageviews / 4 persons; Get in touch 0 · LinkedIn 0 · Chat 0; `/contact` 1 / 1.
 - 20 Nov 2026: 17 pageviews / 13 persons (7d); Get in touch 0 · LinkedIn 0 · Chat 0; `/contact` 2 / 2; 30d 134 / 121. All crawler-like; `$autocapture` back for nav clicks only.
 - 13 Nov 2026: 4 pageviews / 4 persons (7d); Get in touch 0 · LinkedIn 0 · Chat 0; `/contact` 1 / 1; 30d 135 / 112. Four automated-looking views on 9 Nov, no clicks.
 - 6 Nov 2026: 107 pageviews / 100 persons (7d); Get in touch 0 · LinkedIn 0 · Chat 0; `/contact` 12 / 12 persons; 30d 256 / 147. Mostly a 2 Nov crawl spike; one real session 4 Nov (first `$autocapture` since 12 Oct).
@@ -47,4 +56,4 @@ Prior weeks:
 
 </details>
 
-Last updated: 20 November 2026, CET. Owner: Vicky · Analyst. Cadence: Friday 09:00 CET.
+Last updated: 11 December 2026, CET. Owner: Vicky · Analyst. Cadence: Friday 09:00 CET.
