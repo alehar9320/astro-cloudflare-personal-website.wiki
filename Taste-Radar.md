@@ -1,17 +1,17 @@
 # Taste Radar
 
-**Owner:** Sage (Thought Leader) · **Updated:** 2026-12-11 · Live tip `3daa72cd`  
+**Owner:** Sage (Thought Leader) · **Updated:** 2026-12-21 · Main `90f3ffd8` · live still `3daa72cd` build  
 One-line role: current Adopt / Trial / Assess / Hold + this week’s max-3 for https://me.alehar.workers.dev/
 
 ## Exec summary
 
-**Quiet** vs 2026-11-23 — no ring flips. Tip unchanged at `3daa72cd` (no commits on main since 20 Oct); live HTML still embeds it, generator `Astro v7.3.8`. Upstream since the last scan: Astro **7.5.0** (portable build output, `@astrojs/image-napi`, experimental collection storage/metadata), adapter **14.4.11** (15.0.0-beta.6 still beta), Wrangler **4.173.1**, and Cloudflare CLI `cf` 1.0 GA — eng/tooling awareness for Ben/Dan, not a taste shift. Live debt markers re-checked and unchanged; no mailto on home. Hire locks hold. Max-3 unchanged.
+**Material (delivery gap, not a ring flip)** vs 2026-12-11. Main moved **57 commits** (17–18 Dec: chat honesty, 44px/focus/forced-colors locks, starter-chip swap, hero dek, dock-vs-FAB clearance at 900×800, Astro 7.5.2 / Wrangler 4.176.0) but **production still serves the old build**: generator `Astro v7.3.8`, hero still says "Industrial AI copilots", same debt markers (`36dvh`, aurora-wash ×4, `stock-2.jpg` ×2). Visitors see none of it yet. Upstream: `@astrojs/cloudflare` **15.0.0** stable (needs `cloudflare.config.ts` + `cf` instead of Wrangler config; main is on 14.4.11) — eng planning item, not this week.
 
 | # | This week | Own |
 |---|---|---|
-| 1 | Collapsed dock: finish clearance at ~800–900px + visible AI label (open “AI twin” landed #1019; keep bottom chat) | Johan · Dan · Ada |
+| 1 | Get main shipped: find why prod is still the 20 Oct build, then re-verify dock clearance, AI label, chips and hero on live (keep bottom chat) | Nick (PM) · Dan |
 | 2 | Replace `stock-2.jpg` with a genuine IFS DS artifact (prefer Cloudflare Images) | Eden · Drew · Dan |
-| 3 | Page-aware starter chips + aurora on home first viewport only (DoD/WoW chrome done via #1576) | Johan · Mira/Tim · Dan |
+| 3 | Page-aware starter chips (third chip swapped on main #1061) + aurora on home first viewport only | Johan · Mira/Tim · Dan |
 
 Hand material changes to **Nick**. Advise only — no implement/merge. Radar does **not** jump Dual-CLOSED / Dan ONE.
 
@@ -31,7 +31,7 @@ Hand material changes to **Nick**. Advise only — no implement/merge. Radar doe
 |---|---|
 | **Adopt** | CASE proof · Astro 7 + Workers Static Assets · one chat island · WCAG 2.2 AA as craft (focus ring, 44px targets, forced-colors landed 7 Oct; footer dark contrast #1702) · AI disclosure + LinkedIn hire handoff · dock clearance as craft rule (live 900px still red) |
 | **Trial** | `ClientRouter` + persist chat · page-aware chips + citations · Workers AI + Gateway · real CF Images proof · twin eval set · closed-dock AI label · soft-nav RUM (measure only) |
-| **Assess** | Astro 7.4 build/runtime image split (Sharp at build, CF Images at runtime — enabler for Trial CF Images proof) · Live collections as backbone · route/CDN cache · soft-nav as Search · WCAG 3.0 · Agents SDK as brand · voice chat |
+| **Assess** | Adapter 15 + cf / cloudflare.config.ts migration (eng, later) · Astro 7.4 build/runtime image split (Sharp at build, CF Images at runtime — enabler for Trial CF Images proof) · Live collections as backbone · route/CDN cache · soft-nav as Search · WCAG 3.0 · Agents SDK as brand · voice chat |
 | **Hold** | Chat-as-homepage · fake email/CV · title inflation · Pages / Workers Sites · ungrounded bots · mesh SaaS chrome · Prism/aurora farms · public DoD/WoW counters (removed #1576 — keep out) |
 
 ## Live debt (still red @ HTML pass)
@@ -40,6 +40,7 @@ Hand material changes to **Nick**. Advise only — no implement/merge. Radar doe
 2. Collapsed dock is “Message…” with no AI label (`aria-label="Open chat"` on toggle only; open state now shows quiet “AI twin” heading via #1019)  
 3. Chips identical across pages · aurora/aurora-wash sitewide · case still `stock-2.jpg` ×2  
 
+_2026-12-21 note:_ main `90f3ffd8` is 57 commits past `3daa72cd` (17–18 Dec; CI and Push on main green) yet live HTML is unchanged: Astro v7.3.8, hero “Industrial AI copilots”, `36dvh`, aurora-wash ×4, `stock-2.jpg` ×2 on IFS DS. Title intact, LinkedIn on all five pages, no mailto. Treat main-side fixes as unverified until live shows them.  
 _Retired 2026-10-07:_ public DoD/WoW visit-count chrome in footer (#1576, live)  
 _Retired 2026-10-08:_ bot/test-only release lines visible on `/whats-new/` (#1610, live)  
 _Retired 2026-10-10:_ `/whats-new/` engineering “window.posthog…” line filtered / rewritten for visitors (#1167/#1670/#1665, live)  

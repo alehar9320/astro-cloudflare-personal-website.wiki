@@ -4,9 +4,13 @@
 
 ## Exec summary
 
-Latest: **2026-12-11 quiet** — no ring flips. Tip still `3daa72cd`, live generator `Astro v7.3.8`. Since 23 Nov: Astro **7.4.13→7.5.0**, adapter **14.4.9→14.4.11** (15.0.0-beta.6 still beta), Wrangler **4.166.0→4.173.1**; Cloudflare `cf` CLI 1.0 GA. None visitor-facing. Still red: collapsed-dock clearance + AI label, stock case art, identical chips, sitewide aurora. No Alexander brief.
+Latest: **2026-12-21 material (delivery gap)**. Main is 57 commits past `3daa72cd` but live still serves the old build (Astro v7.3.8, same debt markers). Adapter 15.0.0 stable needs a `cf` migration (later). Rings unchanged. Brief to Alexander; Nick pointed at Taste-Radar.
 
 ## Entries
+
+### 2026-12-21 — material
+
+No ring flips. Main `90f3ffd8` (18 Dec) holds 57 commits since the last scan, CI green: chat honesty, focus/44px/forced-colors locks, chip swap, dock clearance. Live HTML shows none of them: v7.3.8, hero “Industrial AI copilots”, `36dvh`, aurora-wash ×4, `stock-2.jpg` ×2. Max-3 #1 is now “ship main, then re-verify live”. Astro 7.5.2, Wrangler 4.176.0, adapter 15.0.0 stable. Brief sent to Alexander.
 
 ### 2026-12-11 — quiet
 
