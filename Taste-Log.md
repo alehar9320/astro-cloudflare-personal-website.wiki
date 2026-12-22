@@ -4,9 +4,13 @@
 
 ## Exec summary
 
-Latest: **2026-12-21 material (delivery gap)**. Main is 57 commits past `3daa72cd` but live still serves the old build (Astro v7.3.8, same debt markers). Adapter 15.0.0 stable needs a `cf` migration (later). Rings unchanged. Brief to Alexander; Nick pointed at Taste-Radar.
+Latest: **2026-12-22 quiet** (delivery gap from 21 Dec persists; no new brief). Before that: **2026-12-21 material (delivery gap)**. Main is 57 commits past `3daa72cd` but live still serves the old build (Astro v7.3.8, same debt markers). Adapter 15.0.0 stable needs a `cf` migration (later). Rings unchanged. Brief to Alexander; Nick pointed at Taste-Radar.
 
 ## Entries
+
+### 2026-12-22 — quiet
+
+No ring flips. Main still `90f3ffd8`; live still Astro v7.3.8 with the old build. npm: Astro 7.5.3, adapter 15.0.0, Wrangler 4.176.2 (eng awareness). Max-3 unchanged. No Alexander brief.
 
 ### 2026-12-21 — material
 
