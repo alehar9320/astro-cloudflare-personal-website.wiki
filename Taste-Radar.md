@@ -1,11 +1,11 @@
 # Taste Radar
 
-**Owner:** Sage (Thought Leader) · **Updated:** 2026-12-22 · Main `90f3ffd8` · live still `3daa72cd` build  
+**Owner:** Sage (Thought Leader) · **Updated:** 2026-12-23 · Main `90f3ffd8` · live still `3daa72cd` build  
 One-line role: current Adopt / Trial / Assess / Hold + this week’s max-3 for https://me.alehar.workers.dev/
 
 ## Exec summary
 
-**2026-12-22 follow-up: quiet.** Main still `90f3ffd8`, live still Astro v7.3.8 (gap unchanged, briefed 21 Dec). Astro 7.5.3 / Wrangler 4.176.2 are eng awareness only.
+**2026-12-23 follow-up: quiet.** Main still `90f3ffd8`, live still Astro v7.3.8 (gap unchanged, briefed 21 Dec). Astro 7.5.3 / adapter 15.0.0 unchanged; Wrangler 4.177.0 (`wrangler init` → `cf init` guidance) is eng awareness only.
 
 **Material (delivery gap, not a ring flip)** vs 2026-12-11. Main moved **57 commits** (17–18 Dec: chat honesty, 44px/focus/forced-colors locks, starter-chip swap, hero dek, dock-vs-FAB clearance at 900×800, Astro 7.5.2 / Wrangler 4.176.0) but **production still serves the old build**: generator `Astro v7.3.8`, hero still says "Industrial AI copilots", same debt markers (`36dvh`, aurora-wash ×4, `stock-2.jpg` ×2). Visitors see none of it yet. Upstream: `@astrojs/cloudflare` **15.0.0** stable (needs `cloudflare.config.ts` + `cf` instead of Wrangler config; main is on 14.4.11) — eng planning item, not this week.
 
