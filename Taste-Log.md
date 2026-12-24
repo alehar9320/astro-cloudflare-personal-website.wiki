@@ -4,9 +4,13 @@
 
 ## Exec summary
 
-Latest: **2026-12-23 quiet** (delivery gap from 21 Dec persists; no new brief). Before that: **2026-12-21 material (delivery gap)**. Main is 57 commits past `3daa72cd` but live still serves the old build (Astro v7.3.8, same debt markers). Adapter 15.0.0 stable needs a `cf` migration (later). Rings unchanged. Brief to Alexander; Nick pointed at Taste-Radar.
+Latest: **2026-12-24 quiet** (delivery gap from 21 Dec persists; no new brief). Before that: **2026-12-21 material (delivery gap)**. Main is 57 commits past `3daa72cd` but live still serves the old build (Astro v7.3.8, same debt markers). Adapter 15.0.0 stable needs a `cf` migration (later). Rings unchanged. Brief to Alexander; Nick pointed at Taste-Radar.
 
 ## Entries
+
+### 2026-12-24 — quiet
+
+No ring flips. Main still `90f3ffd8`; live still Astro v7.3.8 with the old build (same debt markers: hero “Industrial AI copilots”, `36dvh`, aurora-wash ×4, `stock-2.jpg` ×2; hard locks hold). npm unchanged (Astro 7.5.3, adapter 15.0.0, Wrangler 4.177.0). Industry sweep: Cloudflare Workers gRPC (23 Dec, not relevant here) and Firefox 162 cross-document view transitions (17 Dec, cross-browser zero-JS MPA transitions; bottom chat persistence still keeps `ClientRouter` + `transition:persist` in Trial). Max-3 unchanged. No Alexander brief.
 
 ### 2026-12-23 — quiet
 
