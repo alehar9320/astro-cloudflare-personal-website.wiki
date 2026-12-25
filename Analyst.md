@@ -4,16 +4,16 @@ Weekly production PostHog snapshot. Not a roadmap. Not tickets.
 
 ## Exec summary
 
-As of 18 Dec 2026 CET, last 7d on [`me.alehar.workers.dev`](https://me.alehar.workers.dev/): **8 pageviews**, **1 person** (prior week 4 / 4). Get in touch 0 · LinkedIn 0 · Chat 0. `/contact` 1 view / 1 person.
+As of 25 Dec 2026 CET, last 7d on [`me.alehar.workers.dev`](https://me.alehar.workers.dev/): **16 pageviews**, **14 persons** (prior week 8 / 1). Get in touch 0 · LinkedIn 0 · Chat 0. `/contact` 0 views / 0 persons.
 
-No real visitor this week. All eight views are one 15-second session on 17 Dec 22:42 CET: Chrome on Linux, referred from github.com, clicking straight through the nav (Work, Biography, What's New, Contact, Home) and toggling the theme. No hire click. The Contact nav link it clicked carries `data-hire-event="hire_cta_click"`, yet no named hire event arrived, so named events still do not fire and clicks stay on the `$autocapture` fallback.
+No real visitor this week. All 16 views landed on 21 Dec 07:47–07:52 CET: direct traffic from Stockholm, alternating an Android Chrome (Moto G Power, 412 px) and a Mac Chrome about every 12 seconds, mostly one page per person, with no clicks and no `/contact` view. Named hire events still do not fire, so clicks stay on the `$autocapture` fallback.
 
 | | 7d | Prior 7d | 30d |
 | --- | ---: | ---: | ---: |
-| Pageviews | 8 | 4 | 33 |
-| Unique persons | 1 | 4 | 19 |
+| Pageviews | 16 | 8 | 40 |
+| Unique persons | 14 | 1 | 28 |
 | Get in touch / LinkedIn / Chat | 0 / 0 / 0 | 0 / 0 / 0 | 0 / 0 / 0 |
-| `/contact` views / persons | 1 / 1 | 0 / 0 | 3 / 3 |
+| `/contact` views / persons | 0 / 0 | 1 / 1 | 1 / 1 |
 
 ## Hard locks
 
@@ -24,17 +24,17 @@ No real visitor this week. All eight views are one 15-second session on 17 Dec 2
 <details>
 <summary>Query notes and prior weeks</summary>
 
-Source: PostHog EU project 171414. Host filter: `me.alehar.workers.dev`. Window: 7d = 11 Dec 08:53 – 18 Dec 08:53 CET (rolling); prior 7d = 4 Dec – 11 Dec; 30d rolling to 18 Dec 08:53 CET. Preview host `d479d2f5-me.alehar.workers.dev` excluded (no preview pageviews since 24 Nov).
+Source: PostHog EU project 171414. Host filter: `me.alehar.workers.dev`. Window: 7d = 18 Dec 08:48 – 25 Dec 08:48 CET (rolling); prior 7d = 11 Dec – 18 Dec; 30d rolling to 25 Dec 08:48 CET. Preview host `d479d2f5-me.alehar.workers.dev` excluded (no preview pageviews this week; last preview pageview 24 Nov). No localhost host in the last 35 days.
 
-Expected named events (still not in the project taxonomy, zero events on any host in 60d): `hire_cta_click`, `contact_page_view`, `cv_download`, `linkedin_click`, `chat_opened`, `chat_message_sent`. Click counts fall back to `$autocapture` (Get in touch, Chat and Available elements chain; LinkedIn href or `$external_click_url`).
+Expected named events (still not in the project taxonomy, zero events on any host in 90d): `hire_cta_click`, `contact_page_view`, `cv_download`, `linkedin_click`, `chat_opened`, `chat_message_sent`. Click counts fall back to `$autocapture` (Get in touch, Chat and Available elements chain; LinkedIn href or `$external_click_url`).
 
-Instrumentation note: live `/contact/` markup carries `data-hire-event="hire_cta_click"` and `data-hire-event="linkedin_click"`, and the Contact nav link carries `data-hire-event="hire_cta_click"` with `data-hire-surface="nav"`. Prod `$autocapture` recorded clicks on that Contact nav link on 4 Nov, 19 Nov and 17 Dec 22:42 CET, but no `hire_cta_click` event was ingested for any of them. The attributes are present; the named event is not sent or not captured. No LinkedIn-href click on prod in 30d. Custom event `Contact card — Get in touch / LinkedIn hire` last fired 9 Oct.
+Instrumentation note: live `/contact/` markup still carries `data-hire-event="hire_cta_click"` and `data-hire-event="linkedin_click"`. No named hire event was ingested. No `$autocapture` on prod this week (last prod autocapture 17 Dec 22:43 CET, nav and theme only). Custom event `Contact card — Get in touch / LinkedIn hire` last fired 9 Oct.
 
-7d session (CET, 17 Dec, one person, SE, Chrome 159 on Linux, 1480 px wide, referrer github.com): 22:42:47 `/`; 22:42:48 `/` again; clicks on the site title, theme toggle twice; 22:42:55 `/work/`; 22:42:56 `/biography/`; 22:42:58 `/whats-new/`; 22:42:59 `/contact/`; 22:43:00 `/`; 22:43:02 `/`. Eight pageviews, nine autocaptures, all nav or theme, no hire CTA.
+7d (CET, 21 Dec, Stockholm, direct, Chrome 136): 07:47:23 `/` Android moto g power 412 px; 07:47:37 `/` Mac 800 px; 07:47:49 `/work/` Android; 07:48:01 `/work/` Mac; 07:48:14 `/work/ifs-design-system/` Android; 07:48:26 `/work/ifs-design-system/` Mac; 07:48:38 `/biography/` Android; 07:48:49 `/biography/` Mac; 07:49:01 and 07:49:06 `/whats-new/` same Android person; 07:49:13 and 07:49:18 `/whats-new/` same Mac person; then 07:51:57 `/`, 07:52:09 `/work/ifs-design-system/`, 07:52:20 `/`, 07:52:32 `/work/ifs-design-system/`, all Android. Sixteen pageviews, 14 persons, separate sessions, no clicks. Pattern matches a scripted mobile/desktop pass, not a hiring visit. No prod pageviews after 21 Dec 07:52 CET.
 
-Prior 7d (4–11 Dec): the four single-page US (Ashburn) hits on 4, 5, 6 and 7 Dec around 10:20–10:30 CET, one page per person, no clicks. No prod pageviews between 7 Dec 10:20 and 17 Dec 22:42 CET.
+Prior 7d (11–18 Dec): 8 pageviews / 1 person, the 17 Dec 22:42 CET nav walk from github.com that reached `/contact/`. No hire click.
 
-`/contact` last prod view 17 Dec 22:42 CET (previous 23 Nov 09:08 CET). The live `/contact/` page returns 200, links LinkedIn, and has no mailto.
+`/contact` last prod view 17 Dec 22:42 CET. This week 0 / 0. The live `/contact/` page returns 200, links LinkedIn, and has no mailto.
 
 Reconstructed windows from 11 Dec, same production filter:
 - 27 Nov 2026 window (20–27 Nov): 4 pageviews / 4 persons; `/contact` 1 / 1; autocapture 0. The four views are 23 Nov 09:08 CET, 12 seconds apart, same Android Chrome user agent, different persons, `/`, `/work/`, `/contact/`, `/biography/`.
@@ -61,4 +61,4 @@ Prior weeks:
 
 </details>
 
-Last updated: 18 December 2026, CET. Owner: Vicky · Analyst. Cadence: Friday 09:00 CET.
+Last updated: 25 December 2026, CET. Owner: Vicky · Analyst. Cadence: Friday 09:00 CET.
